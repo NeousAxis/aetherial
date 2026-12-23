@@ -86,8 +86,10 @@ VT is not only backed by a fund; its value is actively managed through a **sover
 - A valued VT means the data it represents has real value.
 - The policy is citizen-managed (after the bootstrap phase), not left to a central issuer's discretion.
 
-**Open design question:**
-- What is the direct benefit to the person who burns VT? (To be decided by the DAO.)
+**The benefit — a central act, not an open question:**
+- The burn creates value for those who accept that their data serves humanity.
+- It encourages others to enter the system to benefit from this same privilege.
+- This is a core principle of Ætherial: value is created by contributing to the commons, and the burn mechanism rewards that contribution.
 
 ---
 
@@ -220,9 +222,8 @@ This assumes AI becomes the dominant productive force and the fund captures a su
 4. **Is the demand factor piloted by the DAO or by the market?**
 5. **Should the grid be global or local?**
 6. **How to prevent grid pollution** (fake contributions)?
-7. **What is the direct benefit to the person who burns VT?** (The burn mechanism needs a clear incentive for the burner.)
-8. **What is the exact burn schedule?** (Amount burnable at the start, and how it decreases as the community grows.)
-9. **What are the constitutional rules that can never be changed?** (The framework that protects the project's mission from drift.)
+7. **What is the exact burn schedule?** (Amount burnable at the start, and how it decreases as the community grows.)
+8. **What are the constitutional rules that can never be changed?** (The framework that protects the project's mission from drift.)
 
 ---
 

@@ -74,8 +74,10 @@ VT n'est pas seulement adossé à un fonds ; sa valeur est activement gérée pa
 - Un VT valorisé signifie que les données qu'il représente ont une valeur réelle.
 - La politique est gérée par les citoyens (après la phase de bootstrap), pas laissée au discrétionnaire d'un émetteur central.
 
-**Question de design ouverte :**
-- Quel est le bénéfice direct pour celui qui brûle du VT ? (À trancher par la DAO.)
+**Le bénéfice — un acte central, pas une question ouverte :**
+- Le burn crée de la valeur pour ceux qui acceptent que leurs données servent à l'humanité.
+- Il encourage les autres à entrer dans le système pour bénéficier de ce même privilège.
+- C'est un principe fondamental d'Ætherial : la valeur est créée par la contribution au commun, et le mécanisme de burn récompense cette contribution.
 
 ---
 
@@ -168,9 +170,8 @@ Ces décisions structurelles restent ouvertes — elles seront tranchées collec
 1. **VT stable ou flottant ?** Adossé à l'or + revenus, VT pourrait viser une valeur stable (comme un stablecoin) ou flotter selon la demande.
 2. **Comment obtient-on VT ?** Versé directement par le fonds (revenu de base), ou converti à partir du RT (la contribution décide du montant) ?
 3. **La grille de valorisation** — voir [valuation-grid.md](valuation-grid.md). C'est le nerf de la boeuf : comment price-t-on un clic, une œuvre, une donnée ?
-4. **Quel est le bénéfice direct pour celui qui brûle du VT ?** (Le mécanisme de burn a besoin d'un incentive clair pour le brûleur.)
-5. **Quel est le calendrier exact de burn ?** (Montant brûlable au démarrage, et comment il réduit à mesure que la communauté grossit.)
-6. **Quelles sont les règles constitutionnelles qui ne peuvent jamais être changées ?** (Le cadre qui protège la mission du projet contre la dérive.)
+4. **Quel est le calendrier exact de burn ?** (Montant brûlable au démarrage, et comment il réduit à mesure que la communauté grossit.)
+5. **Quelles sont les règles constitutionnelles qui ne peuvent jamais être changées ?** (Le cadre qui protège la mission du projet contre la dérive.)
 
 ---
 
