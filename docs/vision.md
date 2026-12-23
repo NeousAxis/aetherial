@@ -1,74 +1,84 @@
-# La vision Ætherial
+# The Ætherial Vision
 
-## Le constat : la valeur est collective à la source
+## The observation: value is collective at the source
 
-Une œuvre n'a pas de valeur en elle-même. Un manuscrit dans un tiroir : zéro valeur. La valeur naît **au moment de la résonance** — quand quelqu'un lit, écoute, regarde, circule.
+A work has no value in itself. A manuscript in a drawer: zero value. Value is born **at the moment of resonance** — when someone reads, listens, watches, circulates.
 
-Donc :
+So:
 
-- L'auteur apporte la **matière** (le geste de création).
-- Le monde apporte la **résonance** (le geste de réception, de circulation, de culture).
-- La valeur est le **produit des deux**, indivisible.
+- The author brings the **material** (the act of creation).
+- The world brings the **resonance** (the act of reception, circulation, culture).
+- Value is the **product of both**, indivisible.
 
-Dissocier les deux — « la valeur de l'auteur » d'un côté, « le dividend du public » de l'autre — c'est trancher le vivant en deux et appeler « valeur » la moitié qu'on a gardée. **L'un n'existe pas sans l'autre.**
+To separate the two — "the author's value" on one side, "the public's dividend" on the other — is to cut the living thing in two and call "value" the half we kept. **One does not exist without the other.**
 
-## Ce que ça implique pour l'IA
+## What this implies for AI
 
-L'IA n'a pas été entraînée sur des « données » : elle a été entraînée sur **des milliards de résonances humaines**. Chaque texte, image, chanson, savoir qui a nourri les modèles est le dépôt accumulé de ce geste collectif de création-et-réception.
+AI was not trained on "data": it was trained on **billions of human resonances**. Every text, image, song, and body of knowledge that fed the models is the accumulated deposit of this collective act of creation-and-reception.
 
-> **La valeur que l'IA génère ne vient pas des entreprises, ni des seuls auteurs — elle vient du monde.** Du capital de résonance accumulé de l'humanité.
+> **The value AI generates does not come from companies, nor from authors alone — it comes from the world.** From humanity's accumulated resonance capital.
 
-C'est pourquoi la réclamation d'Ætherial n'est pas une demande de redistribution après coup. C'est une **revendication de droits sur la matière première** : la valeur appartient déjà, à la source, à ceux qui l'ont produite — auteurs et monde réunis.
+This is why Ætherial's claim is not a request for after-the-fact redistribution. It is a **claim of rights over the raw material**: value already belongs, at the source, to those who produced it — authors and world together.
 
-## La définition de la résonance
+## The definition of resonance
 
-> **La résonance est l'acte par lequel un humain met en vie la matière commune.** La donnée stockée est inertes ; elle ne devient *valeur* que lorsqu'elle est lue, écoutée, validée, propagée, transformée. La résonance est la mesure de cet engagement : tout ce qu'une personne apporte au cycle — les données qu'elle produit, la culture qu'elle consomme et diffuse, la validation qu'elle donne, l'œuvre qu'elle crée.
+> **Resonance is the act by which a human brings common matter to life.** Stored data is inert; it becomes *value* only when it is read, heard, validated, propagated, transformed. Resonance is the measure of this engagement: everything a person brings to the cycle — the data they produce, the culture they consume and spread, the validation they give, the work they create.
 
-Sans résonance, pas de valeur. C'est pourquoi elle est le fondement du droit au revenu : sans elle, ni l'IA ni les entreprises n'auraient de matière.
+Without resonance, no value. This is why it is the foundation of the right to income: without it, neither AI nor companies would have any material.
 
-## Le principe fondateur
+## The founding principle
 
-> L'IA n'est pas un produit : elle est un **collectif** — le capital de données, de création et de résonance de toute l'humanité, mis en commun par le simple fait de vivre. Donc sa valeur appartient au monde. Ætherial existe pour **restituer cette valeur à chacun**, sans condition.
+> AI is not a product: it is a **collective** — the data, creation, and resonance capital of all humanity, put in common by the simple fact of living. Therefore its value belongs to the world. Ætherial exists to **return this value to each person**, unconditionally.
 
-Trois axiomes en découlent :
+Three axioms follow:
 
-1. **Appartenance** — chaque être humain est membre du fonds par le seul fait d'exister et d'accepter de le rejoindre.
-2. **Contribution** — chaque membre contribue (données, création, résonance) ; cette contribution est reconnue et donne du poids, mais ne conditionne pas le revenu de base.
-3. **Redevance** — toute valeur tirée de l'IA (entraînement, usage, logiciel) reverse une part au fonds, parce qu'elle vit de la matière commune.
+1. **Belonging** — every human being is a member of the fund by the mere fact of existing and accepting to join it.
+2. **Contribution** — each member contributes (data, creation, resonance); this contribution is recognized and gives weight, but does not condition the base income.
+3. **Royalty** — any value drawn from AI (training, usage, software) pays a share to the fund, because it lives off common matter.
 
-## Le cycle que Ætherial inverse
+## The cycle Ætherial reverses
 
 ```
-AVANT (le pillage)                      ÆTHERIAL (la restitution)
-─────────────────                       ─────────────────────────
-Monde produit (donnée, culture)         Monde produit (donnée, culture)
-        ↓                                       ↓
-Entreprises récoltent sans payer         Chaque personne contribue (consenti, traçable)
-        ↓                                       ↓
-IA entraînée sur la matière commune             ↓
-        ↓                               Données vendues aux acteurs de l'IA
-Valeur captée par quelques-uns                   ↓
-        ↓                               Revenu adosse un token de valeur
-On nous vend le résultat                   ↓
-                                          Revenu versé à chaque membre
-                                       (+ prime aux créateurs originaux)
+BEFORE (the plunder)                     ÆTHERIAL (the restitution)
+─────────────────                         ─────────────────────────
+World produces (data, culture)            World produces (data, culture)
+        ↓                                         ↓
+Companies harvest without paying          Each person contributes (consented, traceable)
+        ↓                                         ↓
+AI trained on common matter               Identity grants the vote token (never sold)
+        ↓                                         ↓
+Value captured by a few                   Demographic profile sold (anonymized, no name)
+        ↓                                         ↓
+We are sold the result                    Revenue backs a value token
+                                                   ↓
+                                          Income paid to each member
+                                       (+ premium to original creators)
 ```
 
-## L'objectif
+## Identity, vote, and the demographic profile
 
-> **Atteindre 1 500 $ par habitant sur Terre**, financés par la redevance de résonance que l'IA doit au monde.
+Ætherial separates two things that are usually confused:
 
-Cet objectif suppose que l'IA devienne la force productive dominante **et** que le fonds en capte une part substantielle. C'est un objectif de plusieurs décennies — la trajectoire honnête est dans [la roadmap](roadmap.md).
+- **Identity** (name, biometrics) — proves "one unique human", grants the **vote token**. It is **never sold**. It is the anchor of "1 person = 1 vote".
+- **Demographic profile** (sex, age, place of birth, nationality) — this is the **data contributed and sold**, anonymized (no name).
 
-## Ce qui n'est pas ça
+This separation resolves the anonymity question: **transparency for the contribution, protection for the name.** The vote is anchored to identity (so it cannot be captured by the rich), but what is sold is a demographic profile (so the name is protected).
 
-Ætherial n'est pas :
+## The goal
 
-- Un produit à vendre — c'est un **bien commun**, non privatizable.
-- Une redistribution after-coup via l'impôt — c'est une **revendication de droits sur la source**.
-- Un système anonyme — c'est un système **transparent et consenti** (la transparence prime sur l'anonymat, mais le consentement est explicite).
-- Une élite déguisée — la gouvernance est **1 personne = 1 voix**, pas 1 token = 1 voix.
+> **Reach $1,500 per inhabitant on Earth**, financed by the resonance royalty that AI owes the world.
+
+This goal assumes that AI becomes the dominant productive force **and** that the fund captures a substantial share. It is a multi-decade goal — the honest trajectory is in [the roadmap](roadmap.md).
+
+## What this is not
+
+Ætherial is not:
+
+- A product to sell — it is a **commons**, non-privatizable.
+- An after-the-fact redistribution via tax — it is a **claim of rights over the source**.
+- An anonymous system — it is a **transparent and consented** system (transparency prevails over anonymity, but consent is explicit).
+- A disguised elite — governance is **1 person = 1 vote**, not 1 token = 1 vote.
 
 ---
 
-*La vision est publique. Elle évolue par la décision collective de la DAO.*
+*The vision is public. It evolves through the collective decision of the DAO.*

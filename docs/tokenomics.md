@@ -1,142 +1,148 @@
-# La tokenomics Ætherial
+# The Ætherial Tokenomics
 
-Ætherial repose sur **deux tokens** aux rôles distincts mais complémentaires. Cette séparation (option B) évite que la spéculation d'un côté ne contamine la gouvernance de l'autre.
+Ætherial rests on **two tokens** with distinct but complementary roles. This separation (option B) prevents speculation on one side from contaminating the governance of the other.
 
 ---
 
-## Vue d'ensemble
+## Overview
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│  CONSUMER (la personne)                                      │
-│  utilise le logiciel → produit de la donnée (consentie)      │
+│  CONSUMER (the person)                                        │
+│  uses the software → produces data (consented)               │
 └──────────────────────────┬──────────────────────────────────┘
                            ↓
 ┌─────────────────────────────────────────────────────────────┐
-│  RT — RÉSONANCE  (token de contribution + gouvernance)       │
-│  émis à chaque contribution · 1 personne = 1 voix · non     │
-│  dépensable · représente la part et le droit de cité        │
+│  RT — RESONANCE  (contribution + governance token)           │
+│  issued at each contribution · 1 person = 1 vote · not      │
+│  spendable · represents the share and the right of citizenship│
 └──────────────────────────┬──────────────────────────────────┘
-                           ↓  (la donnée est vendue)
+                           ↓  (the data is sold)
 ┌─────────────────────────────────────────────────────────────┐
-│  LE FONDS  (le collatéral réel)                               │
-│  revenus de la vente de donnée  +  OR (réserve de valeur)    │
+│  THE FUND  (the real collateral)                              │
+│  data-sale revenue  +  GOLD (store of value)                 │
 └──────────────────────────┬──────────────────────────────────┘
-                           ↓  (le fonds adosse)
+                           ↓  (the fund backs)
 ┌─────────────────────────────────────────────────────────────┐
-│  VT — VALEUR  (token de revenu + d'échange)                  │
-│  adossé au fonds · échangeable contre monnaie réelle ·       │
-│  plus tard dépensable dans le monde réel · le revenu        │
+│  VT — VALUE  (income + exchange token)                       │
+│  backed by the fund · exchangeable for real currency ·       │
+│  later spendable in the real world · the income              │
 └─────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## Token 1 — RT « Résonance » : contribution + gouvernance
+## Token 1 — RT "Resonance": contribution + governance
 
-**Rôle.** RT est le token de **contribution** et de **gouvernance**. Il matérialise la participation de chaque personne au bien commun.
+**Role.** RT is the **contribution** and **governance** token. It materializes each person's participation in the commons.
 
-**Attributs :**
-- **Émis** à chaque contribution de donnée (proof of contribution — pas de proof of work).
-- **Donne le droit de vote** dans la DAO : **1 personne = 1 voix** (jamais 1 token = 1 voix — sinon les riches capturent le système).
-- **Non dépensable** directement : RT n'est pas une monnaie, c'est la part et le droit de cité de chacun.
-- **Traçable** : chaque contribution est visible (transparence), sous consentement explicite.
+**Attributes:**
+- **Issued** at each data contribution (proof of contribution — not proof of work).
+- **Grants the right to vote** in the DAO: **1 person = 1 vote** (never 1 token = 1 vote — otherwise the rich capture the system).
+- **Not directly spendable**: RT is not a currency, it is each person's share and right of citizenship.
+- **Traceable**: each contribution is visible (transparency), under explicit consent.
 
-**Ce que RT représente :** la résonance de la personne — tout ce qu'elle apporte au cycle (données, culture, validation, œuvres).
+**What RT represents:** the person's resonance — everything they bring to the cycle (data, culture, validation, works).
 
----
-
-## Token 2 — VT « Valeur » : revenu + d'échange
-
-**Rôle.** VT est le token de **valeur** et d'**échange**. C'est le revenu que les membres reçoivent, et l'actif qui circule dans le monde réel.
-
-**Attributs :**
-- **Adossé à un fonds réel** (le collatéral) — voir plus bas.
-- **Échangeable** contre une monnaie réelle (fiat).
-- **Dépensable** dans le monde réel (objectif à terme).
-- **Représente le revenu** : c'est ce que chaque membre touche.
-
-**Ce que VT représente :** la valeur que le monde récolte de l'IA, matérialisée dans un actif tangible.
+**The identity anchor.** The vote token is granted at registration, because **identity is already data**. But the system **does not sell the name** — it sells a **demographic profile** (sex, age, place of birth, nationality). So the vote is anchored to identity (guaranteeing "1 person = 1 vote"), while what is sold is an anonymized profile, not a named identity. This is the mechanism that resolves the capture problem: the rich cannot buy more votes, because the vote is tied to verified unique humanity, not to capital.
 
 ---
 
-## Le fonds et le collatéral
+## Token 2 — VT "Value": income + exchange
 
-Le fonds qui adosse VT détient **deux piliers** :
+**Role.** VT is the **value** and **exchange** token. It is the income members receive, and the asset that circulates in the real world.
 
-### Pilier 1 — Les revenus de la donnée (le flux)
-La donnée contribuée et vendue aux acteurs de l'IA génère un **revenu récurrent**. Ce flux finance le versement du revenu et nourrit le fonds.
+**Attributes:**
+- **Backed by a real fund** (the collateral) — see below.
+- **Exchangeable** for a real currency (fiat).
+- **Spendable** in the real world (long-term goal).
+- **Represents the income**: it is what each member receives.
 
-### Pilier 2 — L'or (le stock)
-L'or sert de **réserve de valeur stable** et de collatéral tangible. Il apporte :
-- **Stabilité** — une valeur qui traverse les crises.
-- **Crédibilité** — un actif tangible, pas seulement une promesse.
-- **Indépendance** — ça ne dépend pas d'une seule monnaie.
-
-**Limits de l'or à connaître :** l'or ne rapporte pas d'intérêt (contrairement aux revenus de la donnée), sa volatilité propre, et sa sécurité de stockage. Donc **l'or est un complément du collatéral, pas le seul pilier** — les revenus de la donnée sont le flux, l'or est le stock.
-
-### Mécanismes d'adossement de VT
-Le fonds adosse VT par trois leviers combinés :
-1. **Rachat (buyback)** — la réserve rachète des VT → soutient le prix, réduit l'offre.
-2. **Plancher de rachat** — un prix plancher garanti par la réserve.
-3. **Rendement** — une part des revenus reversée aux détenteurs de VT.
+**What VT represents:** the value the world harvests from AI, materialized in a tangible asset.
 
 ---
 
-## La boucle complète
+## The fund and the collateral
+
+The fund that backs VT holds **two pillars**:
+
+### Pillar 1 — Data revenue (the flow)
+The contributed and sold data generates **recurring revenue**. This flow finances the income payment and nourishes the fund.
+
+### Pillar 2 — Gold (the stock)
+Gold serves as a **stable store of value** and tangible collateral. It brings:
+- **Stability** — a value that survives crises.
+- **Credibility** — a tangible asset, not just a promise.
+- **Independence** — it does not depend on a single currency.
+
+**Limits of gold to know:** gold does not pay interest (unlike data revenue), it has its own volatility, and its storage security is a concern. So **gold is a complement to the collateral, not the only pillar** — data revenue is the flow, gold is the stock.
+
+### VT backing mechanisms
+The fund backs VT through three combined levers:
+1. **Buyback** — the reserve buys back VT → supports the price, reduces supply.
+2. **Buyback floor** — a guaranteed floor price by the reserve.
+3. **Yield** — a share of revenue returned to VT holders.
+
+---
+
+## The complete loop
 
 ```
-1. La personne contribue sa donnée (consentement explicite)
+1. The person contributes their data (explicit consent)
         ↓
-2. RT émis (contribution + gouvernance)
+2. RT issued (contribution + governance)
         ↓
-3. La donnée, valorisée selon la grille DAO, est vendue aux acteurs de l'IA
+3. The data, valued according to the DAO grid, is sold to AI actors
         ↓
-4. Le revenu récolté entre dans le fonds (flux) + l'or (stock)
+4. The revenue collected enters the fund (flow) + gold (stock)
         ↓
-5. Le fonds adosse VT
+5. The fund backs VT
         ↓
-6. VT est versé aux membres → revenu, échangeable, dépensable
+6. VT is paid to members → income, exchangeable, spendable
         ↓
-7. Les créateurs originaux reçoivent EN PLUS une prime
+7. Original creators receive ON TOP a premium
 ```
 
-**La valeur circule dans les deux sens :** du monde vers l'IA (la matière), de l'IA vers le monde (le revenu).
+**Value flows in both directions:** from the world to AI (the material), from AI to the world (the income).
 
 ---
 
-## La gouvernance — la DAO
+## Governance — the DAO
 
-- **1 personne = 1 voix** (pas 1 token = 1 voix).
-- La DAO vote : la grille de valorisation, la vente des données, la gestion du fonds, la répartition, le taux d'émission.
-- **Proposals et vote on-chain** : les membres proposent, délibèrent, votent.
-- **Garde-fou anti-capture** : aucune entreprise, aucun État, aucune élite ne peut détenir une part disproportionnée.
+- **1 person = 1 vote** (not 1 token = 1 vote).
+- The DAO votes: the valuation grid, data sales, fund management, distribution, emission rate.
+- **Proposals and on-chain vote**: members propose, deliberate, vote.
+- **Anti-capture safeguard**: no company, no state, no elite can hold a disproportionate share.
 
----
-
-## Le consentement et la transparence
-
-Ætherial n'est **pas anonyme** — c'est un système **transparent et consenti** :
-
-> Tu utilises le système → tu acceptes que tes données soient utilisées et traçables (pour la transparence). Sinon, pas de revenu.
-
-La protection ne vient pas de l'anonymat mais de :
-1. **Le consentement explicite** — tu sais ce que tu donnes.
-2. **La traçabilité assumée** — chacun voit ce que vaut sa donnée (l'anti-pillage).
-3. **La gouvernance DAO** — ceux qui décident, c'est les membres.
-
-Le trade-off est réel : **moins d'anonymat, plus de confiance et de transparence.** C'est un choix assumé.
+**Built on an existing blockchain.** Ætherial does not invent a new chain. It builds on an existing L2 (e.g. Base) and existing DAO tooling (ERC-20 tokens, Gnosis Safe, Snapshot). The real innovation is **"1 person = 1 vote" + proof of humanity**, not the chain itself. The chain is infrastructure; the governance mechanism is the invention.
 
 ---
 
-## Questions ouvertes (à trancher par la DAO)
+## Consent and transparency
 
-Ces décisions structurelles restent ouvertes — elles seront tranchées collectivement :
+Ætherial is **not anonymous** — it is a **transparent and consented** system:
 
-1. **VT stable ou flottant ?** Adossé à l'or + revenus, VT pourrait viser une valeur stable (comme un stablecoin) ou flotter selon la demande.
-2. **Comment obtient-on VT ?** Versé directement par le fonds (revenu de base), ou converti à partir du RT (la contribution décide du montant) ?
-3. **La grille de valorisation** — voir [valuation-grid.md](valuation-grid.md). C'est le nerf de la boeuf : comment price-t-on un clic, une œuvre, une donnée ?
+> You use the system → you accept that your data is used and traceable (for transparency). Otherwise, no income.
+
+The protection does not come from anonymity but from:
+1. **Explicit consent** — you know what you give.
+2. **Assumed traceability** — everyone sees what their data is worth (the anti-plunder).
+3. **DAO governance** — those who decide are the members.
+
+The trade-off is real: **less anonymity, more trust and transparency.** This is an assumed choice.
+
+**The demographic profile is sold, not the name.** The data that is contributed and sold is a **demographic profile** (sex, age, place of birth, nationality) — anonymized, without name. The identity (name, biometrics) is used only to grant the vote token and is **never sold**. So "anonymized" means "without name", not "inviolable" — demographic attributes can still be re-identified through cross-referencing. This is stated honestly.
 
 ---
 
-*La tokenomics est publique. Elle évolue par la décision collective de la DAO.*
+## Open questions (to be decided by the DAO)
+
+These structural decisions remain open — they will be decided collectively:
+
+1. **VT stable or floating?** Backed by gold + revenue, VT could aim for a stable value (like a stablecoin) or float according to demand.
+2. **How is VT obtained?** Paid directly by the fund (basic income), or converted from RT (the contribution decides the amount)?
+3. **The valuation grid** — see [valuation-grid.md](valuation-grid.md). This is the crux: how do we price a click, a work, a piece of data?
+
+---
+
+*The tokenomics is public. It evolves through the collective decision of the DAO.*

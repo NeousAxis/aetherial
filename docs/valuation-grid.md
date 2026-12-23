@@ -1,115 +1,117 @@
-# La grille de valorisation de la donnée — proposition de base
+# The Data Valuation Grid — Base Proposal
 
-> **Statut : PROPOSITION.** Cette grille est un point de départ inventé pour amorcer la discussion. Elle est soumise à la DAO, qui la débat, la vote et l'ajuste. Rien n'est figé — c'est précisément l'objet de la gouvernance collective.
-
----
-
-## Le principe
-
-La valeur d'une contribution de donnée reflète la **résonance** qu'elle porte — combien elle « met en vie » la matière commune. Une œuvre porte plus de résonance qu'un clic. Une contribution scientifique porte plus qu'une donnée sociale.
-
-La grille propose donc :
-
-```
-valeur = valeur_de_base  ×  multiplicateur_qualité  ×  multiplicateur_rareté
-         ×  multiplicateur_consentement  ×  facteur_demande
-```
-
-Chaque composant est **voté par la DAO**. Les valeurs ci-dessous sont des propositions de départ.
+> **Status: PROPOSAL.** This grid is a starting point invented to kickstart the discussion. It is submitted to the DAO, which debates, votes on, and adjusts it. Nothing is fixed — this is precisely the object of collective governance.
 
 ---
 
-## 1. Les catégories de contribution et leur valeur de base
+## The principle
 
-| Catégorie | Exemples | Valeur de base (PR) | Logique |
+The value of a data contribution reflects the **resonance** it carries — how much it "brings to life" common matter. A work carries more resonance than a click. A scientific contribution carries more than social data.
+
+The grid therefore proposes:
+
+```
+value = base_value  ×  quality_multiplier  ×  rarity_multiplier
+        ×  consent_multiplier  ×  demand_factor
+```
+
+Each component is **voted on by the DAO**. The values below are starting proposals.
+
+---
+
+## 1. Contribution categories and their base value
+
+| Category | Examples | Base value (PR) | Logic |
 |---|---|---:|---|
-| **Données d'usage passif** | clics, navigation, comportement | **1** | Faible valeur unitaire, grand volume |
-| **Données sociales / relationnelles** | connexions, interactions | **5** | Valeur moyenne |
-| **Données contextuelles** | localisation, environnement | **10** | Valeur moyenne, sensible à la vie privée |
-| **Créations techniques** | code, logiciels, outils | **50** | Valeur élevée |
-| **Créations scientifiques / philosophiques** | recherches, théories, savoirs | **100** | Valeur élevée |
-| **Créations artistiques** | art, musique, écriture, image | **100** | Valeur élevée |
+| **Passive usage data** | clicks, browsing, behavior | **1** | Low unit value, large volume |
+| **Social / relational data** | connections, interactions | **5** | Medium value |
+| **Contextual data** | location, environment | **10** | Medium value, privacy-sensitive |
+| **Technical creations** | code, software, tools | **50** | High value |
+| **Scientific / philosophical creations** | research, theories, knowledge | **100** | High value |
+| **Artistic creations** | art, music, writing, image | **100** | High value |
 
-*PR = « point de résonance », unité neutre que la DAO convertit en tokens (RT/VT).*
+*PR = "resonance point", a neutral unit that the DAO converts into tokens (RT/VT).*
 
-**Note importante — données d'identité vs données de contribution :** la donnée biométrique utilisée pour l'**enregistrement** (l'identité) **n'est pas une contribution vendue**. Elle sert uniquement à prouver « un humain unique, non déjà enrôlé ». Seules les données de **contribution** (celles du tableau) sont valorisées et vendues. Cette distinction est un garde-fou éthique majeur.
+**Important note — identity data vs contribution data:** the biometric data used for **registration** (identity) **is not a sold contribution**. It serves only to prove "one unique human, not already enrolled" and to grant the vote token. Only **contribution** data (those in the table) are valued and sold. This distinction is a major ethical safeguard.
 
----
-
-## 2. Les multiplicateurs
-
-### Multiplicateur de qualité (×1 à ×5)
-Reflette la qualité et l'unicité de la contribution.
-- ×1 — contribution standard.
-- ×2 — contribution soignée, vérifiée.
-- ×3 — contribution originale de bonne qualité.
-- ×4 — contribution remarquable.
-- ×5 — contribution exceptionnelle.
-
-### Multiplicateur de rareté (×1 à ×3)
-Reflette la rareté / l'unicité.
-- ×1 — commune, abondante.
-- ×2 — peu commune.
-- ×3 — rare ou unique.
-
-### Multiplicateur de consentement (×1 à ×2)
-Reflette l'étendue du consentement explicite.
-- ×1 — consentement standard (usage pour l'entraînement IA).
-- ×2 — consentement étendu (usage large, revente multiple).
-
-### Facteur de demande (×0.5 à ×3)
-Reflette la demande du marché (pilote par la DAO, pas par le marché seul).
-- ×0.5 — faible demande.
-- ×1 — demande standard.
-- ×3 — forte demande.
+**The demographic profile.** What is sold is a **demographic profile** drawn from the fields of the person's ID — sex, age, place of birth, nationality — but **without the name**. So the data contributed is anonymized (no name), yet still traceable (for transparency). "Anonymized" means "without name", not "inviolable" — demographic attributes can still be re-identified through cross-referencing. This is stated honestly.
 
 ---
 
-## 3. Exemple de calcul
+## 2. The multipliers
 
-> Une illustration originale, de qualité élevée, rare, avec consentement étendu, en forte demande :
+### Quality multiplier (×1 to ×5)
+Reflects the quality and uniqueness of the contribution.
+- ×1 — standard contribution.
+- ×2 — careful, verified contribution.
+- ×3 — original, good-quality contribution.
+- ×4 — remarkable contribution.
+- ×5 — exceptional contribution.
+
+### Rarity multiplier (×1 to ×3)
+Reflects rarity / uniqueness.
+- ×1 — common, abundant.
+- ×2 — uncommon.
+- ×3 — rare or unique.
+
+### Consent multiplier (×1 to ×2)
+Reflects the extent of explicit consent.
+- ×1 — standard consent (use for AI training).
+- ×2 — extended consent (broad use, multiple resale).
+
+### Demand factor (×0.5 to ×3)
+Reflects market demand (piloted by the DAO, not by the market alone).
+- ×0.5 — low demand.
+- ×1 — standard demand.
+- ×3 — high demand.
+
+---
+
+## 3. Calculation example
+
+> An original illustration, high quality, rare, with extended consent, in high demand:
 
 ```
-valeur = 100 (base artistique)
-       × 4  (qualité remarquable)
-       × 3  (rareté unique)
-       × 2  (consentement étendu)
-       × 3  (forte demande)
-       = 7 200 PR
+value = 100 (artistic base)
+       × 4  (remarkable quality)
+       × 3  (unique rarity)
+       × 2  (extended consent)
+       × 3  (high demand)
+       = 7,200 PR
 ```
 
-> Un clic standard, qualité standard, commune, consentement standard, demande standard :
+> A standard click, standard quality, common, standard consent, standard demand:
 
 ```
-valeur = 1 × 1 × 1 × 1 × 1 = 1 PR
+value = 1 × 1 × 1 × 1 × 1 = 1 PR
 ```
 
 ---
 
-## 4. Le mécanisme de décision DAO
+## 4. The DAO decision mechanism
 
-La DAO détient le pouvoir sur la grille :
+The DAO holds power over the grid:
 
-1. **Vote des valeurs de base** — les catégories et leurs valeurs initiales.
-2. **Vote des multiplicateurs** — les plages et les règles.
-3. **Ajustement par retour du marché** — la DAO observe les ventes réelles et ajuste la grille.
-4. **Proposition de nouvelles catégories** — de nouveaux types de contribution peuvent être ajoutés.
-5. **Transparence totale** — chaque décision est publique et on-chain.
+1. **Vote on base values** — the categories and their initial values.
+2. **Vote on multipliers** — the ranges and rules.
+3. **Adjustment by market feedback** — the DAO observes real sales and adjusts the grid.
+4. **Proposal of new categories** — new types of contribution can be added.
+5. **Full transparency** — every decision is public and on-chain.
 
-**Garde-fou :** la grille ne peut pas être capturée par un acteur unique. Tout changement passe par un vote DAO, avec un quorum et un délai de réflexion (pour éviter les décisions impulsionnelles).
-
----
-
-## 5. Ce qui reste à trancher (honnêtement)
-
-Cette grille est une **esquisse**. Plusieurs questions ouvertes :
-
-1. **Les PR sont-ils convertibles en VT directement**, ou passent-ils par le fonds ?
-2. **Comment vérifier la « qualité » et la « rareté »** sans centralisation ni surveillance ? (Piste : preuve à divulgation nulle + évaluation par les pairs.)
-3. **Le facteur de demande est-il piloté par la DAO ou par le marché ?** (Tension entre transparence et réalité du marché.)
-4. **La grille doit-elle être mondiale** (mêmes valeurs partout) ou **locale** (ajustée par région) ?
-5. **Comment empêcher la pollution de la grille** (fausses contributions pour multiplier les PR) ? (Piste : preuve d'unicité + réputation.)
+**Safeguard:** the grid cannot be captured by a single actor. Any change goes through a DAO vote, with a quorum and a reflection delay (to avoid impulsive decisions).
 
 ---
 
-* Cette grille est une proposition. Sa valeur finale est celle que la DAO lui donnera.*
+## 5. What remains to be decided (honestly)
+
+This grid is a **sketch**. Several open questions:
+
+1. **Are PR directly convertible into VT**, or do they pass through the fund?
+2. **How to verify "quality" and "rarity"** without centralization or surveillance? (Lead: zero-knowledge proof + peer evaluation.)
+3. **Is the demand factor piloted by the DAO or by the market?** (Tension between transparency and market reality.)
+4. **Should the grid be global** (same values everywhere) or **local** (adjusted by region)?
+5. **How to prevent grid pollution** (fake contributions to multiply PR)? (Lead: proof of uniqueness + reputation.)
+
+---
+
+*This grid is a proposal. Its final value is the one the DAO will give it.*
