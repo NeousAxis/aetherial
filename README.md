@@ -54,11 +54,14 @@ Phase-by-phase trajectory in [docs/roadmap.md](docs/roadmap.md). Honest calibrat
 
 ## What this repository contains
 
+- [The whitepaper](docs/whitepaper.md) — the technical source of truth: the mechanism, the tokens, the governance.
+- [The one-pager](docs/one-pager.md) — the 30-second pitch.
 - [The vision](docs/vision.md) — why value is collective at the source.
 - [The tokenomics](docs/tokenomics.md) — the two tokens, the fund, the collateral.
 - [The valuation grid](docs/valuation-grid.md) — the base proposal, submitted to the DAO.
 - [The roadmap](docs/roadmap.md) — the phases toward $1,500/inhabitant.
 - [The call for projects](docs/appel-a-projet.md) — foundations, developers, crypto enthusiasts.
+- [The first task](docs/first-task.md) — the pinned task: the vote token skeleton. **Grab it.**
 
 ## French version
 
