@@ -72,6 +72,23 @@ The vote is anchored to identity (guaranteeing "1 person = 1 vote"), but what is
 - **Spendable** in the real world (long-term goal).
 - **Represents the income** — what each member receives.
 
+### 3.3 The sovereign monetary policy — burning VT
+
+VT is not only backed by a fund; its value is actively managed through a **sovereign monetary policy**. The goal is to valorize VT so that the data it represents has real value.
+
+**The mechanism:**
+- Each verified human can **voluntarily burn VT**.
+- The burnable amount is **calibrated**: large at the start, decreasing as the community grows.
+- The burn is anchored to **verified citizenship** (proof-of-humanity), so only real humans participate — anti-sybil by construction.
+
+**Why this matters:**
+- Burning VT reduces supply, which (if demand holds) increases VT's value.
+- A valued VT means the data it represents has real value.
+- The policy is citizen-managed (after the bootstrap phase), not left to a central issuer's discretion.
+
+**Open design question:**
+- What is the direct benefit to the person who burns VT? (To be decided by the DAO.)
+
 ---
 
 ## 4. The fund and the collateral
@@ -101,8 +118,21 @@ Gold serves as a stable store of value and tangible collateral:
 
 ## 5. Governance — the DAO
 
+### 5.1 The bootstrap phase
+
+At the start, Ætherial is built by a **central issuer** (the founding team). This phase exists only to build the project and the organization. Its purpose is temporary: to establish the mechanism, the tokens, and the initial community.
+
+### 5.2 The transition to the DAO
+
+As the community grows, governance transitions to the **DAO**. The DAO decides collectively: the valuation grid, data sales, fund management, distribution, emission rate, and the monetary policy.
+
+### 5.3 The constitutional framework
+
+All collective decisions must stay within the **constitutional framework fixed at the start**. This framework is the project's mission and cannot be changed by the DAO. Its purpose is to prevent mission drift: the project must never deviate from its initial goal — returning AI's value to the world.
+
+### 5.4 The core rules
+
 - **1 person = 1 vote** (not 1 token = 1 vote).
-- The DAO votes: the valuation grid, data sales, fund management, distribution, emission rate.
 - **Proposals and on-chain vote**: members propose, deliberate, vote.
 - **Anti-capture safeguard**: no company, no state, no elite can hold a disproportionate share.
 
@@ -190,6 +220,9 @@ This assumes AI becomes the dominant productive force and the fund captures a su
 4. **Is the demand factor piloted by the DAO or by the market?**
 5. **Should the grid be global or local?**
 6. **How to prevent grid pollution** (fake contributions)?
+7. **What is the direct benefit to the person who burns VT?** (The burn mechanism needs a clear incentive for the burner.)
+8. **What is the exact burn schedule?** (Amount burnable at the start, and how it decreases as the community grows.)
+9. **What are the constitutional rules that can never be changed?** (The framework that protects the project's mission from drift.)
 
 ---
 

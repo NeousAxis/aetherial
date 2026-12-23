@@ -60,6 +60,25 @@
 
 ---
 
+## La politique monétaire souveraine — le burn de VT
+
+VT n'est pas seulement adossé à un fonds ; sa valeur est activement gérée par une **politique monétaire souveraine**. L'objectif est de valoriser VT pour que les données qu'il représente aient une valeur réelle.
+
+**Le mécanisme :**
+- Chaque humain vérifié peut **volontairement brûler du VT**.
+- Le montant brûlable est **calibré** : grand au démarrage, réduit à mesure que la communauté grossit.
+- Le burn est ancré à la **citoyenneté vérifiée** (proof-of-humanity), donc seuls les humains réels participent — anti-sybil par construction.
+
+**Pourquoi c'est important :**
+- Brûler du VT réduit l'offre, ce qui (si la demande tient) augmente la valeur de VT.
+- Un VT valorisé signifie que les données qu'il représente ont une valeur réelle.
+- La politique est gérée par les citoyens (après la phase de bootstrap), pas laissée au discrétionnaire d'un émetteur central.
+
+**Question de design ouverte :**
+- Quel est le bénéfice direct pour celui qui brûle du VT ? (À trancher par la DAO.)
+
+---
+
 ## Le fonds et le collatéral
 
 Le fonds qui adosse VT détient **deux piliers** :
@@ -107,8 +126,21 @@ Le fonds adosse VT par trois leviers combinés :
 
 ## La gouvernance — la DAO
 
+### La phase de bootstrap
+
+Au démarrage, Ætherial est construit par un **émetteur central** (l'équipe fondatrice). Cette phase existe uniquement pour construire le projet et l'organisation. Son but est temporaire : établir le mécanisme, les tokens, et la communauté initiale.
+
+### La transition vers la DAO
+
+À mesure que la communauté grossit, la gouvernance transitionne vers la **DAO**. La DAO décide collectivement : la grille de valorisation, la vente des données, la gestion du fonds, la répartition, le taux d'émission, et la politique monétaire.
+
+### Le cadre constitutionnel
+
+Toutes les décisions collectives doivent rester dans le **cadre constitutionnel fixé au démarrage**. Ce cadre est la mission du projet et ne peut pas être changé par la DAO. Son but est d'empêcher la dérive de mission : le projet ne doit jamais s'écarter de son objectif initial — rendre la valeur de l'IA au monde.
+
+### Les règles fondamentales
+
 - **1 personne = 1 voix** (pas 1 token = 1 voix).
-- La DAO vote : la grille de valorisation, la vente des données, la gestion du fonds, la répartition, le taux d'émission.
 - **Proposals et vote on-chain** : les membres proposent, délibèrent, votent.
 - **Garde-fou anti-capture** : aucune entreprise, aucun État, aucune élite ne peut détenir une part disproportionnée.
 
@@ -136,6 +168,9 @@ Ces décisions structurelles restent ouvertes — elles seront tranchées collec
 1. **VT stable ou flottant ?** Adossé à l'or + revenus, VT pourrait viser une valeur stable (comme un stablecoin) ou flotter selon la demande.
 2. **Comment obtient-on VT ?** Versé directement par le fonds (revenu de base), ou converti à partir du RT (la contribution décide du montant) ?
 3. **La grille de valorisation** — voir [valuation-grid.md](valuation-grid.md). C'est le nerf de la boeuf : comment price-t-on un clic, une œuvre, une donnée ?
+4. **Quel est le bénéfice direct pour celui qui brûle du VT ?** (Le mécanisme de burn a besoin d'un incentive clair pour le brûleur.)
+5. **Quel est le calendrier exact de burn ?** (Montant brûlable au démarrage, et comment il réduit à mesure que la communauté grossit.)
+6. **Quelles sont les règles constitutionnelles qui ne peuvent jamais être changées ?** (Le cadre qui protège la mission du projet contre la dérive.)
 
 ---
 
