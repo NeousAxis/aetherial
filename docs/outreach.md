@@ -4,6 +4,25 @@
 
 ---
 
+## Status des envois
+
+**Emails envoyés (décembre 2024) :**
+- ✓ Fondation Ethereum (`info@ethereum.org`)
+- ✓ Gitcoin (`support@gitcoin.co`)
+- ✓ ETHGlobal (`hello@ethglobal.com`)
+- ✓ Public Good Crypto (`info@publicgoodcrypto.org`)
+- ✓ Crypto Commons Association (`contact@crypto-commons.org`)
+- ✓ CNRS Centre Internet et Société (`cis@cnrs.fr`)
+- ✓ IREDIC (`danielle.bougrat@univ-amu.fr`)
+
+**Cibles non trouvées / defunctes :**
+- ✗ Nouvelle(A) / Fondation Internet de demain — aucune présence publique indexée
+- ✗ Fondation Chirac — defuncte, fusionnée avec Fondation OPALS
+- ✗ Fondation pour le droit numérique — non trouvée sous ce nom
+- ✗ The Optimistic Commons — aucune présence publique indexée
+
+---
+
 ## 1. Aux fondations (interest general, justice, development)
 
 **Cibles concrètes :**
