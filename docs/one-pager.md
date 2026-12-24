@@ -14,7 +14,7 @@
 
 ## The solution
 
-Ætherial is a digital commons that returns AI's value to each person:
+Ætherial is a digital commons that turns each person's data into value for AI, returning income to each person:
 
 1. **You register** (biometric ID) → you prove you are one unique human → you get a **vote token**. Your identity is never sold.
 2. **You contribute** your data → a **demographic profile** (sex, age, place, nationality) is valued and sold — anonymized, without name.

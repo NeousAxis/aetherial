@@ -7,7 +7,7 @@
 
 ## Ce qu'on construit
 
-Ætherial est un **bien commun numérique** qui transforme la valeur générée par l'intelligence artificielle en un **revenu pour chaque être humain**.
+Ætherial est un **bien commun numérique** qui transforme les données en valeur générée pour l'intelligence artificielle afin d'en générer un **revenu pour chaque être humain**.
 
 L'IA a été entraînée sur tout ce que l'humanité a produit — connaissances, art, culture, données. Cette matière première **appartient au monde**, mais sa valeur est captée par quelques entreprises, puis nous est revendue. Ætherial renverse ce cycle : **la donnée de chacun devient un actif, adossé par le revenu réel de sa vente, qui revient à chacun.**
 
