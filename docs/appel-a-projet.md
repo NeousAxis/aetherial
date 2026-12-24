@@ -7,11 +7,11 @@
 
 ## What we are building
 
-Ætherial is a **digital commons** that transforms data into the value it generates for artificial intelligence, in order to produce **income for every human being**.
+Ætherial is a **digital commons** that returns the value of artificial intelligence to every human being.
 
-AI was trained on everything humanity has produced — knowledge, art, culture, data. This raw material **belongs to the world**, yet its value is captured by a few companies, then sold back to us. Ætherial reverses this cycle: **each person's data becomes an asset, backed by the real revenue of its sale, which returns to each person.**
+AI was trained on everything humanity has produced — knowledge, art, culture, data. This raw material **belongs to the world**, yet its value is captured by a few companies, then sold back to us. Ætherial reverses this cycle: **the value of AI is returned to the world, through the burn.**
 
-**The goal: $1,500 per inhabitant on Earth**, financed by the royalty that AI owes the world.
+**The goal: $1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
 
 This is not a product to sell. It is a **collective to build** — each step is decided by the DAO (1 person = 1 vote).
 
@@ -29,10 +29,11 @@ You have a mission of public interest, justice, or development. Ætherial offers
 
 ### To developers (blockchain, crypto, security)
 The technical loop must be built:
-- The **contribution software** (capture of consented data, issuance of RT).
-- The **smart contracts** for the two tokens (RT + VT).
+- The **contribution software** (capture of consented data, issuance of the vote token).
+- The **smart contracts** for the two tokens (the vote token + the value token).
+- The **burn mechanism** (the central act of value creation).
 - The **DAO framework** (governance 1 person = 1 vote).
-- The **zero-knowledge proof** for biometric identity (unique but anonymous).
+- The **zero-knowledge proof** for identity (unique humanity, without exposing biometric data).
 
 **What we seek**: blockchain developers, crypto engineers, security and privacy specialists.
 
@@ -40,7 +41,7 @@ The technical loop must be built:
 
 ### To crypto enthusiasts
 You believe crypto can be more than a casino. Ætherial is:
-- A **token backed by a real asset** (data revenue + gold), not a promise.
+- A **mechanism where the burn creates value**, not a promise.
 - A **democratic governance** (1 person = 1 vote).
 - A **commons** that cannot be privatized.
 
@@ -56,7 +57,7 @@ The mechanism raises fundamental questions (valuation of data, governance, sover
 ## What we offer in return
 
 - **A voice** in the DAO — your contribution counts, and you decide.
-- **A share** of the commons — members receive the income.
+- **A share** of the commons — members receive the value.
 - **A meaningful project** — build something that returns value to the world, not just to shareholders.
 
 ---

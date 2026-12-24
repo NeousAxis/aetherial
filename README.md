@@ -2,11 +2,9 @@
 
 > **AI is fed by the whole world — so the whole world harvests its income.**
 
-Ætherial is a digital commons that transforms data into the value it generates for artificial intelligence, in order to produce **income for every human being**.
+Ætherial is a digital commons that returns the value of artificial intelligence to every human being. AI was not created out of nothing. It was trained on everything humanity has produced: knowledge, art, culture, data. This raw material **belongs to the world**. Yet its value is captured by a few companies, then sold back to us as products.
 
-AI was not created out of nothing. It was trained on everything humanity has produced: knowledge, art, culture, data, resonances. This raw material **belongs to the world**. Yet its value is captured by a few companies, then sold back to us as products.
-
-Ætherial reverses this cycle: **each person's data becomes an asset, backed by the real revenue of its sale, which returns to each person.**
+Ætherial reverses this cycle: **the value of AI is returned to the world, through the burn.**
 
 ---
 
@@ -19,45 +17,36 @@ AI was not created out of nothing. It was trained on everything humanity has pro
 
 ## The solution
 
-A common fund, governed by a **democratic DAO** (1 person = 1 vote), where:
+Ætherial rests on **two tokens** and **one central act**:
 
-1. Each person **contributes** their data (explicit consent, traceable for transparency).
-2. The data is **valued** according to a grid submitted to the DAO, then sold to AI actors.
-3. The revenue collected **backs a value token**, which becomes an income paid to each member.
-4. Original creators receive **on top** a premium proportional to their contribution.
+1. **The vote token** — obtained at registration, **never burned**. It grants the right to vote: 1 person = 1 vote. It is not spendable.
+2. **The value token (VT)** — **created, then burned**. The burn is the central act of value creation: registration triggers the ability to burn a certain number of tokens, and burning is what creates value.
 
-**Everyone is a member (receiver) AND a collaborator (contributor).** Value flows in both directions: from the world to AI (the material), from AI to the world (the income).
+Data is sold to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project. But the true value is in the burn.
 
 ## The two tokens
 
-| Token | Role | Backed by |
-|---|---|---|
-| **RT — Resonance** | Contribution + governance (1 person = 1 vote) | Each person's contribution |
-| **VT — Value** | Income, exchangeable, spendable | A real fund (data revenue + gold) |
+| Token | Role |
+|---|---|
+| **The vote token** | Governance (1 person = 1 vote). Never burned. Not spendable. |
+| **The value token (VT)** | Carries the value. Created, then burned. The burn is the central act. |
 
 Details in [docs/tokenomics.md](docs/tokenomics.md).
 
-## Identity, vote, and the demographic profile
-
-Ætherial separates two things that are usually confused:
-
-- **Identity** (name, biometrics) — proves "one unique human", grants the **vote token**. It is **never sold**.
-- **Demographic profile** (sex, age, place of birth, nationality) — this is the **data contributed and sold**, anonymized (no name).
-
-So the vote is anchored to identity (which guarantees "1 person = 1 vote"), but what is sold is a demographic profile, not a named identity. This resolves the anonymity question left open in earlier designs: **transparency for the contribution, protection for the name.**
-
 ## The goal
 
-> **Reach $1,500 per inhabitant on Earth**, financed by the resonance royalty that AI owes the world.
+> **Reach $1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
 
 Phase-by-phase trajectory in [docs/roadmap.md](docs/roadmap.md). Honest calibration: this is a multi-decade goal, not an immediate product.
 
 ## What this repository contains
 
+- [The constitution](docs/CONSTITUTION.md) — the single source of truth.
+- [The decision log](docs/DECISIONS.md) — every decision, with dates and status.
 - [The whitepaper](docs/whitepaper.md) — the technical source of truth: the mechanism, the tokens, the governance.
 - [The one-pager](docs/one-pager.md) — the 30-second pitch.
 - [The vision](docs/vision.md) — why value is collective at the source.
-- [The tokenomics](docs/tokenomics.md) — the two tokens, the fund, the collateral.
+- [The tokenomics](docs/tokenomics.md) — the two tokens, the burn, the data sale.
 - [The valuation grid](docs/valuation-grid.md) — the base proposal, submitted to the DAO.
 - [The roadmap](docs/roadmap.md) — the phases toward $1,500/inhabitant.
 - [The call for projects](docs/appel-a-projet.md) — foundations, developers, crypto enthusiasts.

@@ -2,6 +2,8 @@
 
 > **Status: PROPOSAL.** This grid is a starting point invented to kickstart the discussion. It is submitted to the DAO, which debates, votes on, and adjusts it. Nothing is fixed — this is precisely the object of collective governance.
 
+> **Note:** this grid prices the **data that is sold**. It is distinct from the **burn grid** (the number of burnable tokens according to the community size), which is to be created with the community. See [tokenomics.md](tokenomics.md).
+
 ---
 
 ## The principle
@@ -30,11 +32,9 @@ Each component is **voted on by the DAO**. The values below are starting proposa
 | **Scientific / philosophical creations** | research, theories, knowledge | **100** | High value |
 | **Artistic creations** | art, music, writing, image | **100** | High value |
 
-*PR = "resonance point", a neutral unit that the DAO converts into tokens (RT/VT).*
+*PR = "resonance point", a neutral unit that the DAO uses to value contributions.*
 
-**Important note — identity data vs contribution data:** the biometric data used for **registration** (identity) **is not a sold contribution**. It serves only to prove "one unique human, not already enrolled" and to grant the vote token. Only **contribution** data (those in the table) are valued and sold. This distinction is a major ethical safeguard.
-
-**The demographic profile.** What is sold is a **demographic profile** drawn from the fields of the person's ID — sex, age, place of birth, nationality — but **without the name**. So the data contributed is anonymized (no name), yet still traceable (for transparency). "Anonymized" means "without name", not "inviolable" — demographic attributes can still be re-identified through cross-referencing. This is stated honestly.
+**Important note — identity data vs contribution data:** the data used for **registration** (identity) **is not a sold contribution**. It serves only to prove "one unique human, not already enrolled" and to grant the vote token. Only **contribution** data (those in the table) are valued and sold. This distinction is a major ethical safeguard.
 
 ---
 
@@ -106,7 +106,7 @@ The DAO holds power over the grid:
 
 This grid is a **sketch**. Several open questions:
 
-1. **Are PR directly convertible into VT**, or do they pass through the fund?
+1. **How does the valued data translate into the value created by the burn?** (The link between the data sale and the burn.)
 2. **How to verify "quality" and "rarity"** without centralization or surveillance? (Lead: zero-knowledge proof + peer evaluation.)
 3. **Is the demand factor piloted by the DAO or by the market?** (Tension between transparency and market reality.)
 4. **Should the grid be global** (same values everywhere) or **local** (adjusted by region)?

@@ -1,12 +1,16 @@
 # Outreach — Ready-to-Send Messages
 
 > Messages prêts à copier-coller et envoyer depuis `neousaxis@gmail.com`. Chaque message est adapté à sa cible. Les cibles concrètes sont listées avec leur angle d'approche.
+>
+> **⚠️ RÈGLE (décision D5) : chaque template doit être validé par Cyrille avant tout envoi. Une fois validé, l'envoi peut être fait de manière autonome (jusqu'à 100 fondations). Aucun envoi sans validation explicite du template.**
 
 ---
 
 ## Status des envois
 
-**Emails envoyés (décembre 2026) :**
+**⚠️ Note importante (24 décembre 2026) :** les templates ci-dessous ont été **réécrits avec le nouveau mécanisme validé (D1)** : deux tokens (token de vote jamais brûlé + token de valeur brûlé), le burn comme acte central de création de valeur, la vente des données comme revenu de la fondation. Les emails envoyés en décembre 2026 utilisaient l'**ancien mécanisme** (identitaire/démographique, fonds adossé), désormais rejeté (D3). Ces templates ne doivent être envoyés qu'après validation de Cyrille.
+
+**Emails envoyés (décembre 2026, ancien mécanisme) :**
 - ✓ Fondation Ethereum (`info@ethereum.org`)
 - ✓ Gitcoin (`support@gitcoin.co`)
 - ✓ ETHGlobal (`hello@ethglobal.com`)
@@ -18,8 +22,6 @@
 **Emails de précision envoyés (décembre 2026)** — redefinition correcte : données → valeur pour l'IA → revenu pour l'humain :
 - ✓ Fondation Ethereum, Gitcoin, ETHGlobal, Public Good Crypto, Crypto Commons (anglais)
 - ✓ CNRS, IREDIC (français)
-
-**Note :** le premier email contenait la définition inversée (« transforme la valeur générée par l'IA en revenu »). La bonne définition est : « transforme les données en valeur générée pour l'IA afin d'en générer un revenu pour chaque être humain ». Les docs sont corrigés. **Aucun nouvel envoi sans accord explicite de Cyrille.**
 
 **Cibles non trouvées / defunctes :**
 - ✗ Nouvelle(A) / Fondation Internet de demain — aucune présence publique indexée
@@ -34,26 +36,28 @@
 **Cibles concrètes :**
 - **Fondation Internet de demain / Nouvelle(A)** — soutiennent les communs numériques.
 - **Open Technology Fund** — finance les technologies pour l'intérêt public.
-- **Fondation de solidarité internationale / Fondation Chirac** — mission de justice.
+- **Fondation de solidarité internationale** — mission de justice.
 - **Ethereum Foundation** — a déjà financé des projets de communs et de proof-of-humanity.
 - **Gitcoin GG** — financé des projets de biens publics.
 
 **Message type (anglais) :**
 
-> Subject: Ætherial — a commons that returns AI's value to the world
+> Subject: Ætherial: a commons that returns AI's value to the world
 >
 > Hello,
 >
-> Ætherial is a digital commons that transforms data into the value it generates for artificial intelligence, in order to produce income for every human being. AI was trained on everything humanity produced — knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies. Ætherial reverses this cycle.
+> Ætherial is a digital commons that turns AI-generated value into income for every human being. AI was trained on everything humanity produced: knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies. Ætherial reverses this cycle.
 >
-> The mechanism rests on three pillars:
-> 1. Identity grants the vote, never the sale (biometric ID → vote token).
-> 2. The demographic profile is what is sold (anonymized, no name).
-> 3. The fund backs the income (data revenue + gold → value token).
+> The mechanism rests on two tokens and one central act:
+> 1. You register and obtain the **vote token**, never burned, not spendable: 1 person = 1 vote, anchored to verified unique humanity.
+> 2. Registration triggers the ability to **burn** a certain number of tokens. The burn is the central act of value creation. The number is large at the start (small community) and decreases as the community grows.
+> 3. **Data is sold** to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project.
 >
-> Governance is 1 person = 1 vote — the core innovation that existing DAOs do not solve.
+> The true value is in the burn.
 >
-> We are gathering an international collective: developers, marketers, ethical-crypto people, jurists. We would welcome your support — financial, legal, or strategic — to kickstart the project.
+> Governance is 1 person = 1 vote, the core innovation that existing DAOs do not solve.
+>
+> We are gathering an international collective: developers, marketers, ethical-crypto people, jurists. We would welcome your support: financial, legal, or strategic, to kickstart the project.
 >
 > The vision is public: https://github.com/NeousAxis/aetherial
 >
@@ -62,20 +66,22 @@
 
 **Message type (français, pour les fondations FR) :**
 
-> Objet : Ætherial — un commun qui rend la valeur de l'IA au monde
+> Objet : Ætherial, un commun qui rend la valeur de l'IA au monde
 >
 > Bonjour,
 >
-> Ætherial est un bien commun numérique qui transforme les données en valeur générée pour l'intelligence artificielle afin d'en générer un revenu pour chaque être humain. L'IA a été entraînée sur tout ce que l'humanité a produit — cette matière première appartient au monde, mais sa valeur est captée par quelques entreprises. Ætherial renverse ce cycle.
+> Ætherial est un bien commun numérique qui transforme la valeur générée par l'IA en revenu pour chaque être humain. L'IA a été entraînée sur tout ce que l'humanité a produit : connaissances, art, culture. Cette matière première appartient au monde, mais sa valeur est captée par quelques entreprises. Ætherial renverse ce cycle.
 >
-> Le mécanisme repose sur trois piliers :
-> 1. L'identité accorde le vote, jamais la vente (ID biométrique → token de vote).
-> 2. Le profil démographique est ce qui se vend (anonymisé, sans nom).
-> 3. Le fonds adosse le revenu (revenus de la donnée + or → token de valeur).
+> Le mécanisme repose sur deux tokens et un acte central :
+> 1. Vous vous inscrivez et obtenez le **token de vote**, jamais brûlé, non dépensable : 1 personne = 1 voix, ancré sur l'humanité unique vérifiée.
+> 2. L'inscription déclenche la possibilité de **brûler** un certain nombre de tokens. Le burn est l'acte central de création de valeur. Ce nombre est grand au début (communauté petite) et diminue à mesure que la communauté grandit.
+> 3. Les **données sont vendues** aux organisations et entreprises qui gèrent l'IA et entraînent des modèles. Cela génère un revenu pour la fondation, qui soutient le projet.
 >
-> La gouvernance est 1 personne = 1 voix — l'innovation centrale que les DAO existantes ne résolvent pas.
+> La vraie valeur est dans le burn.
 >
-> Nous réunissons un collectif international : développeurs, marketeurs, passionnés de crypto éthique, juristes. Nous serions honorés de votre soutien — financier, juridique ou stratégique — pour amorcer le projet.
+> La gouvernance est 1 personne = 1 voix, l'innovation centrale que les DAO existantes ne résolvent pas.
+>
+> Nous réunissons un collectif international : développeurs, marketeurs, passionnés de crypto éthique, juristes. Nous serions honorés de votre soutien : financier, juridique ou stratégique, pour amorcer le projet.
 >
 > La vision est publique : https://github.com/NeousAxis/aetherial
 >
@@ -95,23 +101,23 @@
 
 **Message type (anglais) :**
 
-> Subject: Ætherial — build the "1 person = 1 vote" mechanism
+> Subject: Ætherial: build the "1 person = 1 vote" mechanism
 >
 > Hi,
 >
-> Ætherial needs one thing built first: the vote token skeleton with proof-of-humanity. This is the core innovation — "1 person = 1 vote" — that existing DAOs do not solve.
+> Ætherial needs one thing built first: the vote token skeleton with proof-of-humanity. This is the core innovation, "1 person = 1 vote", that existing DAOs do not solve.
 >
 > The task is pinned: https://github.com/NeousAxis/aetherial/issues/1
 >
 > What the skeleton must do:
-> 1. Mint RT only upon proof of humanity (ZK proof, no biometric data leaves the device).
+> 1. Mint the vote token only upon proof of humanity (ZK proof, no biometric data leaves the device).
 > 2. Enforce 1 person = 1 vote.
-> 3. Make RT non-spendable (citizenship token, not currency).
-> 4. Keep RT traceable (transparency).
+> 3. Make the vote token never burnable and non-spendable (citizenship token, not currency). Only the value token is burned.
+> 4. Keep the vote token traceable (transparency).
 >
 > Built on an existing L2 (e.g. Base), using existing tooling (OpenZeppelin, Gnosis Safe, Snapshot). The proof of humanity is the only novel part.
 >
-> If you're a blockchain dev, crypto engineer, or security/privacy specialist — this is the task. Grab it, comment, build.
+> If you're a blockchain dev, crypto engineer, or security/privacy specialist, this is the task. Grab it, comment, build.
 >
 > The vision is public: https://github.com/NeousAxis/aetherial
 >
@@ -130,16 +136,16 @@
 
 **Message type (anglais) :**
 
-> Subject: Ætherial — crypto that returns value to the world, not to shareholders
+> Subject: Ætherial: crypto that returns value to the world, not to shareholders
 >
 > Hi,
 >
 > You believe crypto can be more than a casino. Ætherial is:
-> - A token backed by a real asset (data revenue + gold), not a promise.
+> - A mechanism where the burn creates value, not a promise.
 > - A democratic governance (1 person = 1 vote).
 > - A commons that cannot be privatized.
 >
-> The mechanism: each person registers (biometric ID) → gets a vote token (never sold). Their demographic profile (sex, age, place, nationality) is what's sold — anonymized, no name. The revenue backs a value token, paid as income.
+> The mechanism: each person registers (biometric ID) and gets the vote token, never burned, not spendable. Registration triggers the ability to burn a certain number of tokens: the burn is the central act of value creation. Data is sold to the organizations and companies that manage AI, generating revenue for the foundation. The true value is in the burn.
 >
 > We're gathering an international collective: devs, marketers, ethical-crypto people, jurists. Join us.
 >
@@ -159,11 +165,13 @@
 
 **Message type (français) :**
 
-> Objet : Ætherial — des questions fondamentales à trancher
+> Objet : Ætherial, des questions fondamentales à trancher
 >
 > Bonjour,
 >
-> Ætherial est un bien commun numérique qui transforme les données en valeur générée pour l'intelligence artificielle afin d'en générer un revenu pour chaque être humain. Le mécanisme soulève des questions fondamentales : valorisation de la donnée, gouvernance (1 personne = 1 voix), souveraineté, vie privée, consentement.
+> Ætherial est un bien commun numérique qui transforme la valeur générée par l'IA en revenu pour chaque être humain. Le mécanisme repose sur deux tokens (le token de vote, jamais brûlé, et le token de valeur, créé puis brûlé) et sur un acte central : le burn, qui crée la valeur. Les données sont vendues aux organisations et entreprises qui gèrent l'IA, ce qui génère un revenu pour la fondation.
+>
+> Le mécanisme soulève des questions fondamentales : valorisation de la donnée, gouvernance (1 personne = 1 voix), souveraineté, vie privée, consentement.
 >
 > Nous réunissons un collectif international pour y répondre : juristes (droit des données, droit financier), chercheurs, philosophes.
 >
@@ -180,14 +188,16 @@
 
 > 🚀 **Ætherial is live.**
 >
-> AI was trained on everything humanity produced — knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies.
+> AI was trained on everything humanity produced: knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies.
 >
 > Ætherial reverses this cycle: a digital commons that turns AI's value into income for every human being.
 >
 > The mechanism:
-> 1. You register (biometric ID) → you get a vote token. Your identity is never sold.
-> 2. Your demographic profile (sex, age, place, nationality) is what's sold — anonymized, no name.
-> 3. The revenue backs a value token → paid to you as income.
+> 1. You register (biometric ID) and get the **vote token**: never burned, not spendable. Your identity is never sold.
+> 2. Registration triggers the ability to **burn** a certain number of tokens. The burn is the central act of value creation. The number is large at the start and decreases as the community grows.
+> 3. **Data is sold** to the organizations and companies that manage AI and train models. This generates revenue for the foundation.
+>
+> The true value is in the burn.
 >
 > Governance: **1 person = 1 vote.** Not 1 token = 1 vote. This is the core innovation.
 >

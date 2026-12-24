@@ -14,14 +14,13 @@
 
 ## The solution
 
-Ætherial is a digital commons that turns each person's data into value for AI, returning income to each person:
+Ætherial is a digital commons that returns the value of AI to every human being. It rests on **two tokens** and **one central act**:
 
-1. **You register** (biometric ID) → you prove you are one unique human → you get a **vote token**. Your identity is never sold.
-2. **You contribute** your data → a **demographic profile** (sex, age, place, nationality) is valued and sold — anonymized, without name.
-3. **The revenue** backs a **value token (VT)** → paid to you as income.
-4. **Original creators** receive a premium on top.
+1. **You register** → you obtain a **vote token** (never burned). It grants the right to vote: 1 person = 1 vote. It is not spendable.
+2. **The burn** — registration triggers the ability to burn a certain number of tokens. The burn is the central act of value creation. The number is large at the start (small community) and decreases as the community grows.
+3. **The data sale** — data is sold to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project.
 
-**Everyone is a member (receiver) AND a collaborator (contributor).**
+**The true value is in the burn.**
 
 ## The governance
 
@@ -29,7 +28,7 @@
 
 ## The goal
 
-> **$1,500 per inhabitant on Earth**, financed by the resonance royalty that AI owes the world.
+> **$1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
 
 A multi-decade trajectory. Honest calibration in the [roadmap](roadmap.md).
 

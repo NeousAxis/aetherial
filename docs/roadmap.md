@@ -12,8 +12,9 @@ Two clocks coexist: **the collective's clock** (what we build now, step by step)
 - 🎯 **Goal**: gather the founding collective and validate the vision collectively.
 
 ### Phase 1 — The technical prototype
-- The **contribution software** (the one that captures consented data and issues RT).
-- The **smart contract** for the two tokens (RT + VT).
+- The **contribution software** (the one that captures consented data and issues the vote token).
+- The **smart contract** for the two tokens (the vote token + the value token).
+- The **burn mechanism** (the central act of value creation).
 - The **DAO framework** (governance 1 person = 1 vote).
 - The **first version of the valuation grid**, submitted to vote.
 - 🎯 **Goal**: prove that the loop works technically.
@@ -22,35 +23,35 @@ Two clocks coexist: **the collective's clock** (what we build now, step by step)
 
 ### Phase 2 — The pilot
 - A **restricted group of members** (a few thousand) test the complete loop.
-- Contribution → RT → data sale → fund → VT → income.
-- Honest measure: does the real income match the valuation?
+- Registration → vote token → burn → data sale → foundation revenue.
+- Honest measure: does the real value created by the burn match the expectation?
 - 🎯 **Goal**: validate the economic mechanism at small scale.
 
 ### Phase 3 — The foundation and the launch
 - The **common-law foundation in Switzerland** (Stiftung) — the legal entity carrying the project.
-- The **token launch** (RT + VT), backed by the fund.
-- The **first income paid** to pilot members.
+- The **token launch** (vote token + value token).
+- The **first value paid** to pilot members.
 - 🎯 **Goal**: move from pilot to an operational system.
 
 ### Phase 4 onward — The extension
 - The widening of coverage (more members).
-- The continuous adjustment of the grid and tokenomics by the DAO.
+- The continuous adjustment of the burn grid and tokenomics by the DAO.
 - 🎯 **Goal**: grow toward the target.
 
 ---
 
 ## Clock 2 — The target: the trajectory toward $1,500/inhabitant
 
-> **Honest reminder**: reaching $1,500/inhabitant for 10 billion assumes that AI becomes the dominant productive force **and** that the fund captures a substantial share. It is a multi-decade goal.
+> **Honest reminder**: reaching $1,500/inhabitant for 10 billion assumes that AI becomes the dominant productive force **and** that the community captures a substantial share of its value. It is a multi-decade goal.
 
-| Phase | Horizon | Fund revenue | Coverage | **Per person** |
+| Phase | Horizon | Foundation revenue | Coverage | **Per person** |
 |---|---|---|---|---|
 | **1. Pilot** | ~2030 | ~$100B | ~100M members | **~$1,000/year** |
 | **2. Extension** | 2035–2040 | ~$1,500B | ~1–3B | **~$500–1,000/year** |
 | **3. Quasi-universal** | 2045–2055 | ~$6,000B | ~6–8B | **~$800–1,000/year** |
 | **4. Target** | 2055–2070 | **~$15,000B** | ~10B | **~$1,500/year** ✓ |
 
-**The logic of the phases**: we start **narrow but rich** (few members, high income per head — to prove the model and attract), then we **widen coverage** as the AI economy grows and the fund accumulates assets. Income per head rises slowly; it is **coverage** that grows first.
+**The logic of the phases**: we start **narrow but rich** (few members, high income per head — to prove the model and attract), then we **widen coverage** as the AI economy grows and the foundation accumulates resources. Income per head rises slowly; it is **coverage** that grows first.
 
 ---
 
@@ -58,7 +59,7 @@ Two clocks coexist: **the collective's clock** (what we build now, step by step)
 
 1. **AI must become the dominant force.** If AI stagnates, the ceiling is far below $1,500.
 2. **Real political capture is needed.** Will states and companies accept to cede a share of AI value? This is the central fight.
-3. **Composition is vital.** The fund must reinvest a share of revenue to compound.
+3. **Composition is vital.** The foundation must reinvest a share of revenue to compound.
 4. **Master inflation.** Paying out masses has monetary effects; it must be calibrated.
 
 ---

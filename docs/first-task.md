@@ -6,16 +6,17 @@
 
 ## The task
 
-Design and draft the **smart contract skeleton** for the **vote token (RT — Resonance)**, with the proof-of-humanity mechanism at its core.
+Design and draft the **smart contract skeleton** for the **vote token**, with the proof-of-humanity mechanism at its core.
 
 This is the heart of Ætherial's innovation: **"1 person = 1 vote"** — a governance token that cannot be captured by capital, because the vote is anchored to verified unique humanity, not to holdings.
 
 ## What the skeleton must do
 
-1. **Mint RT only upon proof of humanity** — a zero-knowledge proof that the registrant is one unique human, not already enrolled. No biometric data leaves the device.
-2. **Enforce 1 person = 1 vote** — each verified human gets exactly one vote, regardless of how much RT they hold or contribute.
-3. **Make RT non-spendable** — RT is a citizenship token, not a currency. It cannot be transferred as payment.
-4. **Keep RT traceable** — each contribution is visible on-chain, under explicit consent.
+1. **Mint the vote token only upon proof of humanity** — a zero-knowledge proof that the registrant is one unique human, not already enrolled. No biometric data leaves the device.
+2. **Enforce 1 person = 1 vote** — each verified human gets exactly one vote, regardless of how much they hold or contribute.
+3. **Make the vote token non-spendable** — it is a citizenship token, not a currency. It cannot be transferred as payment.
+4. **Make it never burnable** — the vote token is never burned. Only the value token is burned.
+5. **Keep it traceable** — each registration is visible on-chain, under explicit consent.
 
 ## Constraints
 
@@ -32,7 +33,7 @@ This is the heart of Ætherial's innovation: **"1 person = 1 vote"** — a gover
 
 ## Why this first
 
-Because everything else — the fund, the VT, the valuation grid, the income — depends on this one mechanism working. If "1 person = 1 vote" is solid, the rest can be built on top. If it's not, nothing else matters.
+Because everything else — the value token, the burn grid, the valuation grid, the income — depends on this one mechanism working. If "1 person = 1 vote" is solid, the rest can be built on top. If it's not, nothing else matters.
 
 ---
 

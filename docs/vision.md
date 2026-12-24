@@ -28,7 +28,7 @@ Without resonance, no value. This is why it is the foundation of the right to in
 
 ## The founding principle
 
-> AI is not a product: it is a **collective** — the data, creation, and resonance capital of all humanity, put in common by the simple fact of living. Therefore its value belongs to the world. Ætherial exists to **return this value to each person**, unconditionally.
+> AI is not a product: it is an **extension of human knowledge set in motion by a technology** — the data, creation, and resonance capital of all humanity, put in common by the simple fact of living. Therefore its value belongs to the world. Ætherial exists to **return this value to each person**, unconditionally.
 
 Three axioms follow:
 
@@ -43,26 +43,23 @@ BEFORE (the plunder)                     ÆTHERIAL (the restitution)
 ─────────────────                         ─────────────────────────
 World produces (data, culture)            World produces (data, culture)
         ↓                                         ↓
-Companies harvest without paying          Each person contributes (consented, traceable)
+Companies harvest without paying          Each person registers → vote token (never burned)
         ↓                                         ↓
-AI trained on common matter               Identity grants the vote token (never sold)
+AI trained on common matter               Registration triggers the burn (central act)
         ↓                                         ↓
-Value captured by a few                   Demographic profile sold (anonymized, no name)
+Value captured by a few                   Data sold to AI actors → revenue for the foundation
         ↓                                         ↓
-We are sold the result                    Revenue backs a value token
-                                                   ↓
-                                          Income paid to each member
-                                       (+ premium to original creators)
+We are sold the result                    The burn creates value
 ```
 
-## Identity, vote, and the demographic profile
+## The two tokens
 
-Ætherial separates two things that are usually confused:
+Ætherial rests on two tokens:
 
-- **Identity** (name, biometrics) — proves "one unique human", grants the **vote token**. It is **never sold**. It is the anchor of "1 person = 1 vote".
-- **Demographic profile** (sex, age, place of birth, nationality) — this is the **data contributed and sold**, anonymized (no name).
+- **The vote token** — obtained at registration, **never burned**. It grants the right to vote: 1 person = 1 vote. It is not spendable. It is anchored to verified unique humanity, so it cannot be captured by capital.
+- **The value token** — **created, then burned**. The burn is the central act of value creation. Registration triggers the ability to burn a certain number of tokens; this number is large at the start (small community) and decreases as the community grows. The burn grid is to be created with the community.
 
-This separation resolves the anonymity question: **transparency for the contribution, protection for the name.** The vote is anchored to identity (so it cannot be captured by the rich), but what is sold is a demographic profile (so the name is protected).
+Data is sold to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project. But the true value is in the burn.
 
 ## The goal
 
