@@ -1,157 +1,137 @@
-# Ætherial Whitepaper
+# Ætherial Project
 
-> **AI is fed by the whole world — so the whole world harvests its income.**
+Whitepaper, version of 24 December 2026
 
----
+> **AI feeds on us. It is up to us to set our terms.**
 
-## Abstract
+## In short
 
-Ætherial is a digital commons that returns the value of artificial intelligence to every human being. AI was trained on the accumulated production of humanity — knowledge, art, culture, data. That raw material belongs to the world, yet its value is captured by a few companies and sold back to us as products. Ætherial reverses this cycle.
+Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. A few companies capture the value, then sell the result back to us.
 
-The mechanism rests on two tokens:
+Ætherial turns the relationship around. Humans stop being the product and become the actors again. **We set the terms, and companies accept them or do without our data.**
 
-1. **The vote token** — obtained at registration, never burned. It grants the right to vote: 1 person = 1 vote.
-2. **The value token** — created, then burned. The burn is the central act of value creation: registration triggers the ability to burn a certain number of tokens, and burning is what creates value.
+This digital commons works as follows:
 
-Data is sold to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project. But the true value is in the burn.
+1. Anyone can install **a script** on their computer, and later on their phone. The script serves them: it collects their data and keeps it under their control.
+2. Together, we set **our terms**: the price, the permitted uses, the refusals. Companies that train AI reach the data only by accepting them.
+3. **Two tokens** organise the system: one gives a vote, the other carries the value.
+4. One rule never changes: **one person, one vote**.
 
-Governance is **1 person = 1 vote**, not 1 token = 1 vote. This is the core innovation that existing DAOs do not solve.
-
----
+The goal: **$1,500 a year for every human being.**
 
 ## 1. The problem
 
-AI is trained on the production of all humanity — often without consent or compensation. The value generated is captured by a few companies, not by those who produced it. We are then sold software built on our own data. The result: an immense technology, a concentrated income.
+AI was trained on our collective knowledge, mostly without consent or compensation. To benefit from what it drew from that knowledge, we have to pay. The world supplies the raw material, then buys the finished product. Nobody asked us for our terms.
 
-This is not a request for after-the-fact redistribution. It is a claim of rights over the raw material: value already belongs, at the source, to those who produced it — authors and world together.
+Ætherial asks for neither charity nor favours. Without us, these AIs would not exist. What everyone produced should pay everyone, and those who produced it should decide how it is used.
 
----
+## 2. The script
 
-## 2. The core mechanism
+Public text has already been widely used. AI is now learning to **operate a computer and carry a piece of work from start to finish**. To do so, it needs to see how people really work. We are the ones who hold this material. The script lets us keep it in our hands and decide who gets access.
 
-### 2.1 Registration → the vote token (never burned)
+**What it does**
 
-Each person registers and obtains a **vote token**. This token is **never burned**. It grants the right to vote: 1 person = 1 vote.
+- It records the steps of a task: the actions, their order, the mistakes and the corrections.
+- It runs only for the applications and the moments the person chooses.
+- It shows what is about to be sent. Nothing leaves without consent.
+- It can be stopped and uninstalled at any time.
 
-- The vote token is anchored to verified unique humanity — so it **cannot be captured by capital**. The rich cannot buy more votes.
-- The vote token is **not spendable**. It is each person's share and right of citizenship.
+**What it must never take**
 
-### 2.2 The burn → the central act of value creation
+- Passwords, banking data and health data.
+- Messages and information belonging to other people, who have agreed to nothing.
+- An employer's or a client's documents, unless they agree in writing.
 
-Registration triggers the ability to burn a certain number of tokens. The burn is the central act of the system:
+Filtering happens **on the device, before anything is sent**. The script's code is public, so anyone can check what it does.
 
-- The system rests on creating a very large number of tokens and burning them to increase value.
-- At the start, the community is small, so each person can burn a **large** number of tokens.
-- This number decreases as the community grows.
-- Burning reduces supply, which (if demand holds) increases value.
-- **The true value of the system resides in the burn.**
+**Computers first.** The iPhone prevents an app from freely observing other apps. The first script is therefore planned for computers. Phones will follow, within the limits each system allows.
 
-### 2.3 The data sale → the foundation's revenue
+## 3. Our terms
 
-Data is sold to the organizations and companies that manage AI and train models. This sale generates revenue for the foundation, which supports the project.
+Platforms already offer $12 to $60 an hour to people who record their work to train AI. This proves that companies need us. But there, they choose the people, set the price and dictate the rules. **The human remains the product. Ætherial rejects that model.**
 
-But this revenue is not the primary source of value: it supports the structure. The true value is in the burn.
+| | Today | With Ætherial |
+|---|---|---|
+| Who sets the price? | The company | The community |
+| Who decides the uses? | The company | The community |
+| Who can say no? | One person alone, with no weight | All members, together |
+| Who benefits from the result? | A few companies | Everyone |
 
----
+**First terms, to be debated and voted on:**
 
-## 3. The tokens
+1. **A price set by us**, not an offer to take or leave.
+2. **Chosen uses.** The community says what its data may be used for, and what it will never be used for.
+3. **No resale** without fresh consent.
+4. **Transparency.** The company states publicly what it uses, and for what purpose.
+5. **Time-limited access**, renewed with our agreement.
+6. **The right to refuse.** A company that breaks the rules loses access to new data.
 
-### 3.1 The vote token (governance, never burned)
+## 4. The two tokens
 
-- Obtained at registration.
-- **Never burned.**
-- Grants the right to vote: 1 person = 1 vote.
-- Not spendable. It is the share and right of citizenship.
+**The vote token.** It is obtained at registration, once the person is verified as unique. It is never burned, cannot be spent and cannot be bought. It gives one vote, and only one.
 
-### 3.2 The value token (VT) — created and burned
+**The value token.** It is created, then burned, meaning destroyed for good. The burn is the central act of value creation: it makes the token scarcer.
 
-- Created and then burned.
-- Carries the value.
-- The burn is the central act of value creation.
+Registration gives the ability to burn a certain number of tokens. The number is large at the start, while the community is small, then decreases as the community grows. The exact grid is still to be built with the community.
 
----
+## 5. The full journey
 
-## 4. The burn grid (to be created)
+1. The person registers and receives their vote token. Registration also lets them burn value tokens.
+2. They install the script and choose what they share.
+3. The script filters the data on the device, and the person gives consent.
+4. Members vote on the terms of access to the pooled data.
+5. A company accepts those terms and pays, or gets nothing.
+6. The proceeds support the foundation, which carries the project.
 
-The grid that determines the number of burnable tokens according to the size of the community does not yet exist. Its creation is work to be carried out with the community of developers and interested people who will join us.
+## 6. One person, one vote
 
----
+In many token-based organisations, whoever holds the most tokens decides. Here, money buys no votes.
 
-## 5. Governance — the DAO
+- **At first**, the founding team builds the project and sets the initial rules. This phase is temporary.
+- **Then** the community decides: the terms imposed on companies, the burn grid, sharing and token creation.
+- **Always**, the founding principles stay beyond the reach of any vote: the mission, the commons, one person one vote.
 
-### 5.1 The bootstrap phase
+Ætherial builds on an existing blockchain and existing tools. Verifying that a person is unique without exposing their private life is one of the hardest parts. Other projects are already working on it, and we will reuse what has proven itself.
 
-At the start, Ætherial is built by a **central issuer** (the founding team). This phase exists only to build the project and the organization. Its purpose is temporary: to establish the mechanism, the tokens, and the initial community.
+## 7. The goal: $1,500 a year for everyone
 
-### 5.2 The transition to the DAO
+For 8 billion people, that is about **$12 trillion a year**. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. One human alone carries no weight against an AI company. Millions of humans deciding together do.
 
-As the community grows, governance transitions to the **DAO**. The DAO decides collectively: the burn grid, data sales, fund management, distribution, emission rate, and the monetary policy.
+Going all the way requires two things: that AI takes a far larger place in the economy, and that everyone receives a share of the wealth it creates.
 
-### 5.3 The constitutional framework
+**There is a precedent.** Alaska placed part of its oil revenue in a common fund. Since 1982, that fund has paid a yearly dividend to eligible residents: $1,702 in 2024, $1,000 in 2025, $1,200 in 2026. The oil of AI is human knowledge.
 
-All collective decisions must stay within the **constitutional framework fixed at the start**. This framework is the project's mission and cannot be changed by the DAO. Its purpose is to prevent mission drift: the project must never deviate from its initial goal — returning AI's value to the world.
+How to obtain that share will be decided by the community, once it is large enough to carry weight. The $1,500 is **a goal over several decades, not a promise made to those who register**.
 
-### 5.4 The core rules
+## 8. What we are building now
 
-- **1 person = 1 vote** (not 1 token = 1 vote).
-- **Proposals and on-chain vote**: members propose, deliberate, vote.
-- **Anti-capture safeguard**: no company, no state, no elite can hold a disproportionate share.
+**A first trial, small and verifiable:**
 
-**Built on an existing blockchain.** Ætherial does not invent a new chain. It builds on an existing L2 (e.g. Base) and existing DAO tooling (ERC-20 tokens, Gnosis Safe, Snapshot). The real innovation is "1 person = 1 vote" + proof of humanity, not the chain itself.
+1. A script for computers, with public code.
+2. A few dozen volunteers and a single type of work.
+3. The first terms, written and voted by those volunteers.
+4. Those terms presented to AI companies, with a filtered sample. The question is not "what will you give us?" but **"here are our terms, do you accept them?"**
 
----
+Data protection rules and the status of the tokens will be reviewed by lawyers before any sale and before any token is issued.
 
-## 6. The complete loop
+**We are looking for:**
 
-```
-1. The person registers → obtains the vote token (never burned)
-        ↓
-2. Registration triggers the ability to burn a certain number of tokens
-        ↓
-3. The person burns tokens → creates value
-        ↓
-4. Data is sold to AI actors (organizations, companies)
-        ↓
-5. The revenue enters the foundation → supports the project
-```
+- **developers**, for the script, on-device filtering and the vote token;
+- **security and privacy specialists**, to attack the script before others do;
+- **lawyers and researchers**, on consent, data and tokens;
+- **foundations**, to fund this first trial and publish its results, good or bad.
 
-Value flows in both directions: from the world to AI (the material), from AI to the world (the value created by the burn).
+## 9. Open questions
 
----
+1. Which terms should come first, and which should never be negotiable?
+2. How many tokens should be created, and on what grid should they be burned?
+3. In what form, and when, do members receive their income?
+4. What share goes to the person who provides data, and what share to everyone?
+5. How do we include people who have neither a computer nor a phone?
+6. How do we keep out fake data without surveilling people?
+7. What happens to data already sold when a person withdraws consent?
 
-## 7. Consent and transparency
+## Sources
 
-Ætherial is not anonymous — it is a transparent and consented system:
-
-> You use the system → you accept that your data is used and traceable (for transparency). Otherwise, no income.
-
-The protection does not come from anonymity but from:
-1. **Explicit consent** — you know what you give.
-2. **Assumed traceability** — everyone sees what their data is worth.
-3. **DAO governance** — those who decide are the members.
-
-The trade-off is real: less anonymity, more trust and transparency. This is an assumed choice.
-
----
-
-## 8. The goal
-
-> **Reach $1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
-
-This assumes AI becomes the dominant productive force and the community captures a substantial share. It is a multi-decade goal. See [roadmap.md](roadmap.md) for the honest trajectory.
-
----
-
-## 9. Open questions (to be decided by the DAO)
-
-1. **What is the exact burn grid?** (Amount burnable at the start, and how it decreases as the community grows.)
-2. **What is the emission rate?** (How many tokens are created, and when.)
-3. **What are the constitutional rules that can never be changed?** (The framework that protects the project's mission from drift.)
-4. **How is the income paid to members?** (What form does the income take?)
-5. **How to verify "quality" and "rarity"** without centralization or surveillance?
-6. **Should the grid be global or local?**
-7. **How to prevent grid pollution** (fake contributions)?
-
----
-
-*This whitepaper is public. It evolves through the collective decision of the DAO.*
+- Platform rates: [HUMXN](https://humxn.io/get-paid-to-train-ai); [Origin Data Partners](https://origindatapartners.com/guides/get-paid-to-record-screen-ai-training), for Mercor. Rates advertised by players in this market, not independently checked.
+- Alaska: [Permanent Fund Dividend Division](https://pfd.alaska.gov/); [2024 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief); [2025 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount). The 2024 and 2026 amounts include energy relief.
