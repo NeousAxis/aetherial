@@ -5,33 +5,33 @@ Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape
 ## Ce que nous construisons
 
 ### Étape 0 : la vision et l'appel (aujourd'hui)
-- Le dépôt public : livre blanc, vision, tokenomics, grille des conditions et des prix.
+- Le dépôt public : livre blanc, vision, tokenomics, grille des règles et des prix.
 - L'appel à projet.
 - **But :** réunir le collectif fondateur.
 
 ### Étape 1 : un premier essai, petit et vérifiable
 - **Un script pour ordinateur**, au code public, avec un tri sur l'appareil et un accord avant tout envoi.
 - **Quelques dizaines de volontaires** et un seul type de travail.
-- **Les premières conditions**, écrites et votées par ces volontaires.
-- Ces conditions présentées à des entreprises d'IA, avec un échantillon trié : **« Voici nos conditions, les acceptez-vous ? »**
+- **Les premières règles communes**, écrites et votées par ces volontaires.
+- Un échange avec des entreprises d'IA à partir de ces règles, avec un échantillon trié.
 - En parallèle : la première version du **token de vote** et les premiers travaux sur la **grille de brûlage**.
-- **But :** montrer que des personnes peuvent poser ensemble leurs conditions, et publier les résultats, bons ou mauvais.
+- **But :** montrer que des personnes peuvent décider ensemble de leurs données, et publier les résultats, bons ou mauvais.
 
 ### Étape 2 : le pilote
-- Quelques milliers de membres testent le parcours complet : inscription, token de vote, script, vote des conditions, vente, brûlage.
+- Quelques milliers de membres testent le parcours complet : inscription, token de vote, script, vote des règles communes, vente, brûlage.
 - Le **token de valeur** est testé sans être émis auprès du public.
 - **But :** mesurer si la valeur créée par le brûlage correspond à ce que nous attendons.
 
 ### Étape 3 : la fondation et le lancement
 - Une **fondation en Suisse**, qui porte le projet.
 - Le lancement des deux tokens, après vérification par des juristes.
-- Les premières ventes à nos conditions, et le premier revenu versé aux membres.
+- Les premières ventes selon les règles communes, et le premier revenu versé aux membres.
 - **But :** passer d'un pilote à un système qui fonctionne.
 
 ### Étape 4 : la croissance
 - Plus de membres, plus de pays, et le script sur téléphone dans les limites permises par chaque système.
 - Les décisions passent à la communauté.
-- **But :** être assez nombreux pour peser face aux entreprises d'IA.
+- **But :** devenir une communauté mondiale, capable de faire durer ce modèle.
 
 ## Le cap : 1 500 $ par an pour chacun
 
@@ -49,8 +49,8 @@ Le tableau suivant n'est pas une prévision. Il montre **ce qu'il faudrait verse
 ## Ce que le cap exige
 
 1. **Que l'IA prenne une place bien plus grande dans l'économie.** Sinon, le cap reste hors de portée.
-2. **Que chacun reçoive une part de la richesse qu'elle crée.** La communauté décidera comment l'obtenir, quand elle sera assez nombreuse pour peser.
-3. **Que nous soyons nombreux et unis.** Un humain seul ne pèse rien. Des millions qui décident ensemble pèsent.
+2. **Que chacun reçoive une part de la richesse qu'elle crée.** La communauté décidera comment l'obtenir, à mesure qu'elle grandira.
+3. **Que nous soyons nombreux.** Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 4. **Que les versements soient bien dosés**, car distribuer de telles sommes a un effet sur les prix.
 
 Une ressource commune qui rapporte à tous, cela existe déjà : le dividende pétrolier de l'Alaska, décrit dans le [livre blanc](whitepaper.md).

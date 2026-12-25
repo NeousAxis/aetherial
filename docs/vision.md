@@ -1,6 +1,6 @@
 # The Ætherial Vision
 
-> **AI feeds on us. It is up to us to set our terms.**
+> **AI was born from humanity's knowledge. It should benefit everyone.**
 
 ## Value is collective at the source
 
@@ -16,7 +16,7 @@ AI was trained on **billions of human resonances**. Every text, image, song and 
 
 > **The value AI generates does not come from companies alone. It comes from the world.**
 
-Ætherial therefore asks for neither charity nor favours. Without us, these AIs would not exist. What everyone produced should pay everyone, and those who produced it should decide how it is used.
+This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity, and in time provide an income to every citizen of the world.
 
 ## What resonance is
 
@@ -24,26 +24,26 @@ AI was trained on **billions of human resonances**. Every text, image, song and 
 
 It includes everything a person brings: the data they produce, the culture they spread, the way they work, the work they create.
 
-## Becoming the actors again
+## Bringing people together
 
-Today, companies choose the people, set the price and dictate the rules. Even when they pay, the human remains the product.
+Today, a few companies decide how this revolution unfolds, and most people only look on.
 
-Ætherial rejects that model. **We set the terms, and companies accept them or do without our data.**
+Our first goal is to **bring together a community** of people who want to build this new model together. Everything else will follow from that: the more of us there are, the more this model can become real.
 
 Three principles follow:
 
 1. **Belonging.** Every human being can join the commons, by the mere fact of existing.
 2. **Contribution.** Each member can contribute. This is recognised, but it never gives more votes.
-3. **Return.** Those who draw value from our common matter do so on our terms, and return a share of it to the world.
+3. **Return.** Those who draw value from our common matter return a share of it to the world.
 
 ## The cycle Ætherial reverses
 
 | Today | With Ætherial |
 |---|---|
 | The world produces knowledge and culture | The world produces knowledge and culture |
-| Companies take it without asking | Each person keeps their data under their control, with the script |
-| They set the price and the rules | The community votes on its terms |
-| A few capture the value | Companies accept and pay, or get nothing |
+| AI is trained on it, mostly without consent | Each person keeps their data under their control, with the script |
+| A few companies decide | Members decide together, one vote each |
+| A few capture the value | The value is shared |
 | We buy back the result | The burn creates value, and the proceeds support the commons |
 
 ## The two tokens
@@ -62,7 +62,7 @@ This requires that AI takes a far larger place in the economy, and that everyone
 ## What Ætherial is not
 
 - **A product to sell.** It is a commons that nobody can privatize.
-- **A platform that pays people to train AI.** There, companies set the rules. Here, we do.
+- **A platform that pays people to train AI.** It is a community that decides together.
 - **A surveillance tool.** The script works for the person who installs it, and nothing leaves without consent.
 - **A disguised elite.** One person, one vote.
 

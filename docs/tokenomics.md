@@ -7,8 +7,8 @@
 1. The person registers and receives their **vote token**. Registration also lets them **burn value tokens**.
 2. They install **the script** and choose what they share.
 3. The script filters the data on the device, and the person gives consent.
-4. Members **vote on the terms** of access to the pooled data.
-5. A company accepts those terms and pays, or gets nothing.
+4. Members **decide together** how the pooled data may be used and at what price.
+5. AI companies that agree to these rules buy access to it.
 6. The proceeds support **the foundation**, which carries the project.
 
 ## Token 1: the vote token
@@ -38,16 +38,16 @@ The system rests on creating a very large number of tokens and burning them to i
 
 **The burn grid is still to be built.** It will set the number of burnable tokens according to the size of the community. This work will be done with the developers and the people who join us.
 
-## The data sale: on our terms
+## The data sale: shared rules
 
-Companies do not set the price or the rules. **The community does.** Members vote on the price, the permitted uses, the length of access and the refusals. The first terms up for debate are in the [whitepaper](whitepaper.md), and the price proposal is in the [terms and price grid](valuation-grid.md).
+**The community decides together.** Members vote on the price, the permitted uses and the length of access. The first rules up for debate are in the [whitepaper](whitepaper.md), and the price proposal is in the [shared rules and price grid](valuation-grid.md).
 
 The proceeds support the foundation. They are not the main source of value: the true value is in the burn.
 
 ## Governance
 
 - **At first**, the founding team builds the project and sets the initial rules. This phase is temporary.
-- **Then** the community decides through its DAO, the organisation in which members vote: the terms imposed on companies, the burn grid, sharing, token creation and monetary policy.
+- **Then** the community decides through its DAO, the organisation in which members vote: the shared rules on data, the burn grid, sharing, token creation and monetary policy.
 - **Always**, the founding principles stay beyond the reach of any vote: the mission, the commons, one person one vote.
 
 No company, state or elite can hold a disproportionate share of the power.

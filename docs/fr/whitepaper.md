@@ -2,18 +2,18 @@
 
 Livre blanc, version du 24 décembre 2026
 
-> **L'IA se nourrit de nous. C'est à nous de poser nos conditions.**
+> **L'IA est née des connaissances de l'humanité. Elle doit profiter à chacun.**
 
 ## En bref
 
 L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. Quelques entreprises en captent la valeur, puis nous revendent le résultat.
 
-Ætherial renverse le rapport. Les humains cessent d'être le produit et redeviennent les acteurs. **C'est nous qui posons les conditions, et les entreprises qui les acceptent, ou qui se passent de nos données.**
+Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle.
 
 Ce bien commun numérique fonctionne ainsi :
 
 1. Chacun peut installer **un script** sur son ordinateur, puis sur son téléphone. Ce script est à son service : il recueille ses données et les garde sous son contrôle.
-2. Ensemble, nous fixons **nos conditions** : le prix, les usages permis, les refus. Les entreprises qui entraînent les IA n'accèdent aux données qu'en les acceptant.
+2. Ensemble, les membres fixent des **règles communes** : à quoi les données peuvent servir, et à quel prix quand elles sont vendues aux entreprises qui entraînent des IA.
 3. **Deux tokens** organisent le système : l'un donne une voix, l'autre porte la valeur.
 4. Une règle ne change jamais : **une personne, une voix**.
 
@@ -21,13 +21,13 @@ Le cap : **1 500 $ par an pour chaque être humain.**
 
 ## 1. Le problème
 
-Les IA ont été entraînées sur notre savoir collectif, le plus souvent sans accord ni compensation. Et pour profiter de ce qu'elles en ont tiré, il faut payer. Le monde fournit la matière première, puis il achète le produit fini. Personne ne nous a demandé nos conditions.
+Les IA ont été entraînées sur notre savoir collectif, le plus souvent sans accord ni compensation. Et pour profiter de ce qu'elles en ont tiré, il faut payer. Le monde fournit la matière première, puis il achète le produit fini. La plupart des gens n'ont pas leur mot à dire sur la suite de cette révolution.
 
-Ætherial ne demande ni charité ni faveur. Sans nous, ces IA n'existeraient pas. Ce que tous ont produit doit rapporter à tous, et ceux qui l'ont produit doivent décider de son usage.
+Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité.
 
 ## 2. Le script
 
-Les textes publics ont déjà été largement exploités. Les IA apprennent maintenant à **se servir d'un ordinateur et à mener un travail du début à la fin**. Pour cela, il leur faut voir comment les gens s'y prennent réellement. Cette matière, c'est nous qui la détenons. Le script nous permet de la garder en main et de décider qui y accède.
+Les textes publics ont déjà été largement exploités. Les IA apprennent maintenant à **se servir d'un ordinateur et à mener un travail du début à la fin**. Pour cela, il leur faut voir comment les gens s'y prennent réellement. Chacun de nous détient une part de cette matière. Le script nous permet de la garder en main et de décider qui y accède.
 
 **Ce qu'il fait**
 
@@ -46,25 +46,25 @@ Le tri se fait **sur l'appareil, avant tout envoi**. Le code du script est publi
 
 **L'ordinateur d'abord.** L'iPhone empêche une application d'observer librement les autres. Le premier script est donc prévu pour l'ordinateur. Le téléphone viendra ensuite, dans les limites permises par chaque système.
 
-## 3. Nos conditions
+## 3. Des règles communes
 
-Des plateformes proposent déjà 12 à 60 $ de l'heure à des personnes qui enregistrent leur travail pour entraîner des IA. Cela prouve que les entreprises ont besoin de nous. Mais là-bas, elles choisissent les personnes, fixent le prix et dictent les règles. **L'humain y reste le produit. Ætherial refuse ce modèle.**
+Des plateformes proposent déjà 12 à 60 $ de l'heure à des personnes qui enregistrent leur travail pour entraîner des IA. Cela montre que le savoir-faire humain a une vraie valeur pour l'IA. Mais chacun y est seul, et la valeur créée n'est pas partagée. **Ætherial propose une autre voie : décider ensemble, pour que chacun en profite.**
 
 | | Aujourd'hui | Avec Ætherial |
 |---|---|---|
 | Qui fixe le prix ? | L'entreprise | La communauté |
 | Qui décide des usages ? | L'entreprise | La communauté |
-| Qui peut dire non ? | Une personne seule, sans poids | Tous les membres, ensemble |
+| Qui participe aux décisions ? | Quelques personnes | Tous les membres, une voix chacun |
 | Qui profite du résultat ? | Quelques entreprises | Tous |
 
-**Premières conditions, à débattre et à voter :**
+**Premières règles, à débattre et à voter :**
 
-1. **Un prix fixé par nous**, et non une offre à prendre ou à laisser.
+1. **Un prix juste**, décidé par la communauté.
 2. **Des usages choisis.** La communauté dit à quoi ses données peuvent servir, et à quoi elles ne serviront jamais.
 3. **Pas de revente** sans un nouvel accord.
 4. **La transparence.** L'entreprise dit publiquement ce qu'elle utilise, et pour quoi.
 5. **Un accès limité dans le temps**, à renouveler avec notre accord.
-6. **Le droit de refuser.** Une entreprise qui ne respecte pas les règles perd l'accès aux nouvelles données.
+6. **Le respect des règles.** L'accès aux nouvelles données en dépend.
 
 ## 4. Les deux tokens
 
@@ -79,8 +79,8 @@ L'inscription donne la possibilité de brûler un certain nombre de tokens. Ce n
 1. La personne s'inscrit et reçoit son token de vote. Son inscription lui permet aussi de brûler des tokens de valeur.
 2. Elle installe le script et choisit ce qu'elle partage.
 3. Le script trie les données sur l'appareil, et la personne donne son accord.
-4. Les membres votent les conditions d'accès aux données réunies.
-5. Une entreprise accepte ces conditions et paie, ou n'obtient rien.
+4. Les membres décident ensemble à quoi les données réunies peuvent servir, et à quel prix.
+5. Les entreprises d'IA qui adhèrent à ces règles en achètent l'accès.
 6. Le produit de la vente soutient la fondation, qui porte le projet.
 
 ## 6. Une personne, une voix
@@ -88,20 +88,20 @@ L'inscription donne la possibilité de brûler un certain nombre de tokens. Ce n
 Dans beaucoup d'organisations fondées sur des tokens, celui qui en possède le plus décide. Ici, l'argent n'achète aucune voix.
 
 - **Au départ**, l'équipe fondatrice construit le projet et pose les premières règles. Cette phase est temporaire.
-- **Ensuite**, la communauté décide : les conditions imposées aux entreprises, la grille de brûlage, le partage et la création de tokens.
+- **Ensuite**, la communauté décide : les règles communes sur les données, la grille de brûlage, le partage et la création de tokens.
 - **Toujours**, les principes fondateurs restent hors de portée d'un vote : la mission, le bien commun, une personne une voix.
 
 Ætherial s'appuie sur une blockchain et des outils existants. Vérifier qu'une personne est unique sans exposer sa vie privée est l'un des chantiers les plus difficiles. D'autres projets y travaillent déjà, et nous réutiliserons ce qui a fait ses preuves.
 
 ## 7. Le cap : 1 500 $ par an pour chacun
 
-Pour 8 milliards de personnes, cela représente environ **12 000 milliards de dollars par an**. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Un humain seul ne pèse rien face à une entreprise d'IA. Des millions d'humains qui décident ensemble pèsent.
+Pour 8 milliards de personnes, cela représente environ **12 000 milliards de dollars par an**. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 
 Aller jusqu'au bout suppose deux choses : que l'IA prenne une place bien plus grande dans l'économie, et que chacun reçoive une part de la richesse qu'elle crée.
 
 **Un exemple existe.** L'Alaska a placé une partie de ses revenus pétroliers dans un fonds commun. Depuis 1982, ce fonds verse chaque année un dividende aux habitants qui remplissent les conditions : 1 702 $ en 2024, 1 000 $ en 2025, 1 200 $ en 2026. Le pétrole de l'IA, c'est le savoir humain.
 
-La façon d'obtenir cette part sera décidée par la communauté, quand elle sera assez nombreuse pour peser. Les 1 500 $ sont **un cap sur plusieurs décennies, pas une promesse faite aux inscrits**.
+La façon d'obtenir cette part sera décidée par la communauté, à mesure qu'elle grandira. Les 1 500 $ sont **un cap sur plusieurs décennies, pas une promesse faite aux inscrits**.
 
 ## 8. Ce que nous construisons maintenant
 
@@ -109,21 +109,21 @@ La façon d'obtenir cette part sera décidée par la communauté, quand elle ser
 
 1. Un script pour ordinateur, au code public.
 2. Quelques dizaines de volontaires et un seul type de travail.
-3. Les premières conditions, écrites et votées par ces volontaires.
-4. Ces conditions présentées à des entreprises d'IA, avec un échantillon trié. La question n'est pas « que voulez-vous nous donner ? », mais : **« voici nos conditions, les acceptez-vous ? »**
+3. Les premières règles communes, écrites et votées par ces volontaires.
+4. Un échange avec des entreprises d'IA à partir de ces règles, avec un échantillon trié.
 
 Les règles de protection des données et le statut des tokens seront vérifiés par des juristes avant toute vente et avant toute émission de tokens.
 
-**Nous cherchons :**
+**Rassembler vient en premier. Nous cherchons :**
 
 - **des développeurs**, pour le script, le tri sur l'appareil et le token de vote ;
-- **des spécialistes de la sécurité et de la vie privée**, pour attaquer le script avant que d'autres ne le fassent ;
+- **des spécialistes de la sécurité et de la vie privée**, pour tester le script et en trouver les faiblesses ;
 - **des juristes et des chercheurs**, pour l'accord des personnes, les données et les tokens ;
 - **des fondations**, pour financer ce premier essai et en publier les résultats, bons ou mauvais.
 
 ## 9. Questions ouvertes
 
-1. Quelles conditions poser en premier, et lesquelles ne jamais négocier ?
+1. Quelles règles communes poser en premier ?
 2. Combien de tokens créer, et selon quelle grille les brûler ?
 3. Sous quelle forme et à quel moment les membres reçoivent-ils leur revenu ?
 4. Quelle part revient à celui qui fournit des données, et quelle part à tous ?

@@ -1,12 +1,12 @@
 # Call for Projects: Ætherial
 
-> **AI feeds on us. It is up to us to set our terms.**
+> **AI was born from humanity's knowledge. It should benefit everyone.**
 
 ## What we are building
 
 Ætherial is a **digital commons** that returns the value of artificial intelligence to every human being.
 
-AI was trained on everything humanity has produced, and a few companies capture the value. Ætherial turns the relationship around: humans stop being the product and become the actors again. A **script** lets each person keep control of their data. The community votes on **its terms**, and companies accept them or do without our data. **Two tokens** organise the system, and the burn is the central act of value creation.
+AI was trained on everything humanity has produced, and a few companies capture the value. We believe this revolution should benefit everyone. Our first goal is to **bring together a community** of people who want to build this new model together. A **script** lets each person keep control of their data. Members decide together how it may be used. **Two tokens** organise the system, and the burn is the central act of value creation.
 
 **The goal: $1,500 a year for every human being.** It is a goal over several decades, not a promise.
 
@@ -18,8 +18,8 @@ A small, verifiable trial:
 
 1. A script for computers, with public code.
 2. A few dozen volunteers and a single type of work.
-3. The first terms, written and voted by those volunteers.
-4. Those terms presented to AI companies: **"Here are our terms, do you accept them?"**
+3. The first shared rules, written and voted by those volunteers.
+4. A discussion with AI companies on the basis of those rules.
 
 ## Who we are looking for
 
@@ -32,7 +32,7 @@ A small, verifiable trial:
 Ætherial builds on an existing blockchain and existing tools.
 
 ### Security and privacy specialists
-Attack the script before others do. Check that passwords, banking data, health data and other people's information never leave the device.
+Test the script and look for its weaknesses. Check that passwords, banking data, health data and other people's information never leave the device.
 
 ### Lawyers, researchers and philosophers
 Work on consent, data, the status of the tokens and governance.
@@ -44,12 +44,12 @@ Build the burn grid with us, test the mechanism and challenge it. Here, money bu
 Fund this first trial and publish its results, good or bad. A foundation in Switzerland is planned to carry the project.
 
 ### Volunteers
-Try the script, and write and vote the first terms.
+Try the script, and write and vote the first shared rules.
 
 ## What you get
 
 - **A vote**, equal to everyone else's.
-- **A real influence** on the terms put to AI companies.
+- **A part in building** a model that benefits everyone.
 - **Public work**, in a commons that nobody can privatize.
 
 ## The steps
@@ -57,7 +57,7 @@ Try the script, and write and vote the first terms.
 | Step | What we build |
 |---|---|
 | **0. Vision** | The public repository and this call |
-| **1. First trial** | The script, the first volunteers, the first terms |
+| **1. First trial** | The script, the first volunteers, the first shared rules |
 | **2. Pilot** | The full journey, tested by a few thousand members |
 | **3. Foundation** | The Swiss foundation, the launch of the tokens |
 | **4. Growth** | A worldwide community |
@@ -67,7 +67,7 @@ Details in [the roadmap](roadmap.md).
 ## How to join
 
 1. Read [the whitepaper](whitepaper.md).
-2. Debate [the terms and the price grid](valuation-grid.md).
+2. Debate [the shared rules and the price grid](valuation-grid.md).
 3. Open an issue: propose, question, criticise.
 4. Contribute: code, security, law, research, outreach.
 

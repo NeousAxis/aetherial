@@ -5,33 +5,33 @@ Two paths move forward together: **what we build now**, step by step, and **the 
 ## What we build
 
 ### Step 0: the vision and the call (today)
-- The public repository: whitepaper, vision, tokenomics, terms and price grid.
+- The public repository: whitepaper, vision, tokenomics, shared rules and price grid.
 - The call for projects.
 - **Aim:** bring together the founding collective.
 
 ### Step 1: a first trial, small and verifiable
 - **A script for computers**, with public code, on-device filtering and consent before anything is sent.
 - **A few dozen volunteers** and a single type of work.
-- **The first terms**, written and voted by those volunteers.
-- Those terms presented to AI companies, with a filtered sample: **"Here are our terms, do you accept them?"**
+- **The first shared rules**, written and voted by those volunteers.
+- A discussion with AI companies on the basis of those rules, with a filtered sample.
 - In parallel: the **vote token** skeleton (see [the first task](first-task.md)) and the first work on the **burn grid**.
-- **Aim:** show that people can set their terms together, and publish the results, good or bad.
+- **Aim:** show that people can decide together about their data, and publish the results, good or bad.
 
 ### Step 2: the pilot
-- A few thousand members test the full journey: registration, vote token, script, vote on the terms, sale, burn.
+- A few thousand members test the full journey: registration, vote token, script, vote on the shared rules, sale, burn.
 - The **value token** is tested without being issued to the public.
 - **Aim:** measure whether the value created by the burn matches what we expect.
 
 ### Step 3: the foundation and the launch
 - A **foundation in Switzerland**, which carries the project.
 - The launch of both tokens, after review by lawyers.
-- The first sales on our terms, and the first income paid to members.
+- The first sales under the shared rules, and the first income paid to members.
 - **Aim:** move from a pilot to a working system.
 
 ### Step 4: growth
 - More members, more countries, and the script on phones within the limits each system allows.
 - Governance moves to the community.
-- **Aim:** become numerous enough to carry weight against AI companies.
+- **Aim:** become a worldwide community, able to make this model last.
 
 ## The goal: $1,500 a year for everyone
 
@@ -49,8 +49,8 @@ The table below is not a forecast. It shows **what would have to be paid out** e
 ## What the goal requires
 
 1. **AI must take a far larger place in the economy.** Otherwise the goal stays out of reach.
-2. **Everyone must receive a share of the wealth it creates.** The community will decide how to obtain that share once it is large enough to carry weight.
-3. **We must be numerous and united.** One human alone carries no weight. Millions deciding together do.
+2. **Everyone must receive a share of the wealth it creates.** The community will decide how to obtain that share as it grows.
+3. **We must be numerous.** What one person cannot do alone, millions can do together.
 4. **Payments must be calibrated**, because paying out such sums affects prices.
 
 There is a precedent for a shared resource that pays everyone: Alaska's oil dividend, described in the [whitepaper](whitepaper.md).

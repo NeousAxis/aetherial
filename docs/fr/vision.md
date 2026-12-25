@@ -1,6 +1,6 @@
 # La vision d'Ætherial
 
-> **L'IA se nourrit de nous. C'est à nous de poser nos conditions.**
+> **L'IA est née des connaissances de l'humanité. Elle doit profiter à chacun.**
 
 ## La valeur est collective à la source
 
@@ -16,7 +16,7 @@ L'IA a été entraînée sur **des milliards de résonances humaines**. Chaque t
 
 > **La valeur que l'IA génère ne vient pas des seules entreprises. Elle vient du monde.**
 
-Ætherial ne demande donc ni charité ni faveur. Sans nous, ces IA n'existeraient pas. Ce que tous ont produit doit rapporter à tous, et ceux qui l'ont produit doivent décider de son usage.
+Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité et, à terme, qu'elle apporte un revenu à chaque citoyen du monde.
 
 ## Ce qu'est la résonance
 
@@ -24,26 +24,26 @@ L'IA a été entraînée sur **des milliards de résonances humaines**. Chaque t
 
 Elle comprend tout ce qu'une personne apporte : les données qu'elle produit, la culture qu'elle diffuse, sa façon de travailler, l'œuvre qu'elle crée.
 
-## Redevenir les acteurs
+## Rassembler
 
-Aujourd'hui, les entreprises choisissent les personnes, fixent le prix et dictent les règles. Même quand elles paient, l'humain reste le produit.
+Aujourd'hui, quelques entreprises décident de la suite de cette révolution, et la plupart des gens la regardent passer.
 
-Ætherial refuse ce modèle. **C'est nous qui posons les conditions, et les entreprises qui les acceptent, ou qui se passent de nos données.**
+Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle. Le reste en découlera : plus nous serons nombreux, plus ce modèle pourra devenir réel.
 
 Trois principes en découlent :
 
 1. **L'appartenance.** Chaque être humain peut rejoindre le bien commun, par le seul fait d'exister.
 2. **La contribution.** Chaque membre peut contribuer. Sa contribution est reconnue, mais elle ne donne jamais plus de voix.
-3. **Le retour.** Ceux qui tirent de la valeur de notre matière commune le font à nos conditions, et en rendent une part au monde.
+3. **Le retour.** Ceux qui tirent de la valeur de notre matière commune en rendent une part au monde.
 
 ## Le cycle qu'Ætherial inverse
 
 | Aujourd'hui | Avec Ætherial |
 |---|---|
 | Le monde produit le savoir et la culture | Le monde produit le savoir et la culture |
-| Des entreprises les prennent sans demander | Chacun garde ses données sous son contrôle, grâce au script |
-| Elles fixent le prix et les règles | La communauté vote ses conditions |
-| Quelques-uns captent la valeur | Les entreprises acceptent et paient, ou n'obtiennent rien |
+| L'IA s'en nourrit, le plus souvent sans accord | Chacun garde ses données sous son contrôle, grâce au script |
+| Quelques entreprises décident | Les membres décident ensemble, une voix chacun |
+| Quelques-uns captent la valeur | La valeur est partagée |
 | Nous rachetons le résultat | Le brûlage crée la valeur, et les ventes soutiennent le bien commun |
 
 ## Les deux tokens
@@ -62,7 +62,7 @@ Cela suppose que l'IA prenne une place bien plus grande dans l'économie, et que
 ## Ce qu'Ætherial n'est pas
 
 - **Un produit à vendre.** C'est un bien commun que personne ne peut privatiser.
-- **Une plateforme qui paie des gens pour entraîner des IA.** Là-bas, les entreprises fixent les règles. Ici, c'est nous.
+- **Une plateforme qui paie des gens pour entraîner des IA.** C'est une communauté qui décide ensemble.
 - **Un outil de surveillance.** Le script est au service de la personne qui l'installe, et rien ne part sans son accord.
 - **Une élite déguisée.** Une personne, une voix.
 

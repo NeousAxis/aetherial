@@ -12,20 +12,21 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 
 1. One message, one precise request.
 2. Say where the project stands: it is at the design stage.
-3. Never promise an income.
-4. Write to the right person, and say why we are writing to them.
+3. Bring people together first. No confrontational wording.
+4. Never promise an income.
+5. Write to the right person, and say why we are writing to them.
 
 ## 1. Foundations (English)
 
-> Subject: Ætherial, a commons where people set their terms to AI companies
+> Subject: Ætherial, so that AI benefits every citizen of the world
 >
 > Hello,
 >
-> AI learned from what humanity has produced, and it now needs to see how people really work. Companies already buy this data, but they set the price and the rules.
+> Artificial intelligence was built on the knowledge of all humanity. We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world.
 >
-> Ætherial is a digital commons that turns this around. Each person collects their data with an open script, filtered on their own device. Together, members vote on their terms: price, permitted uses, refusals. AI companies accept them or do without the data. The rule is one person, one vote.
+> That is the purpose of Ætherial, a digital commons based on one person, one vote. Our first goal is to bring together a community of people who want to build this new model together.
 >
-> The project is at the design stage. We are looking for funding for a first trial: a public script, a few dozen volunteers, and the first terms put to AI companies. We will publish the results, good or bad.
+> The project is just beginning. We are looking for support for a first small trial with a few dozen volunteers. We will publish the results, good or bad.
 >
 > The whitepaper is four pages long: https://github.com/NeousAxis/aetherial/blob/main/docs/whitepaper.md
 >
@@ -36,15 +37,15 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 
 ## 2. Fondations (français)
 
-> Objet : Ætherial, un bien commun où les humains posent leurs conditions aux entreprises d'IA
+> Objet : Ætherial, pour que l'IA profite à chaque citoyen du monde
 >
 > Bonjour,
 >
-> L'IA a appris de ce que l'humanité a produit, et elle a maintenant besoin de voir comment les gens travaillent réellement. Des entreprises achètent déjà ces données, mais elles fixent le prix et les règles.
+> L'intelligence artificielle s'est construite sur les connaissances de toute l'humanité. Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde.
 >
-> Ætherial est un bien commun numérique qui renverse ce rapport. Chacun recueille ses données avec un script au code public, qui les trie sur son propre appareil. Ensemble, les membres votent leurs conditions : le prix, les usages permis, les refus. Les entreprises d'IA les acceptent, ou se passent de ces données. La règle : une personne, une voix.
+> C'est la raison d'être d'Ætherial, un bien commun numérique fondé sur une règle : une personne, une voix. Notre premier objectif est de rassembler une communauté de personnes qui veulent construire ensemble ce nouveau modèle.
 >
-> Le projet est au stade de la conception. Nous cherchons un financement pour un premier essai : un script public, quelques dizaines de volontaires et les premières conditions présentées à des entreprises d'IA. Nous publierons les résultats, bons ou mauvais.
+> Le projet commence tout juste. Nous cherchons un soutien pour un premier petit essai avec quelques dizaines de volontaires. Nous publierons les résultats, bons ou mauvais.
 >
 > Le livre blanc tient en quatre pages : https://github.com/NeousAxis/aetherial/blob/main/docs/fr/whitepaper.md
 >
@@ -55,31 +56,33 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 
 ## 3. Developers (English)
 
-> Subject: Two open tasks: a privacy-first script and a one person, one vote token
+> Subject: Help build a commons so that AI benefits everyone
 >
 > Hi,
 >
-> Ætherial is a digital commons where people set their terms to AI companies. It is at the design stage, and two pieces come first:
+> AI was built on the knowledge of all humanity. Ætherial brings together people who want it to benefit everyone, with one rule: one person, one vote.
+>
+> The project is just beginning, and two pieces come first:
 >
 > 1. A script for computers that records the steps of a task, filters sensitive data on the device and sends nothing without consent.
 > 2. A vote token: one verified unique person, one vote, impossible to buy or transfer.
 >
 > The first task is described here: https://github.com/NeousAxis/aetherial/issues/1
 >
-> Would you like to build one of them, or tell us what is wrong with the approach?
+> Would you like to join us, or tell us how you would improve the approach?
 >
 > Best,
 > [Name]
 
 ## 4. Juristes et chercheurs (français)
 
-> Objet : Données, consentement et IA : une question de recherche concrète
+> Objet : Ætherial, pour que l'IA profite à tous : une question de recherche
 >
 > Bonjour,
 >
-> Ætherial est un bien commun numérique où des personnes recueillent leurs données, puis votent ensemble les conditions auxquelles les entreprises d'IA peuvent y accéder.
+> L'intelligence artificielle s'est construite sur les connaissances de toute l'humanité. Ætherial rassemble des personnes qui veulent que cette révolution profite à chacun.
 >
-> Avant un premier essai avec quelques dizaines de volontaires, une question nous arrête : comment organiser un consentement valable quand une décision est prise en commun, et que devient une donnée déjà vendue si la personne retire son accord ?
+> Avant un premier essai avec quelques dizaines de volontaires, une question se pose : comment organiser un consentement valable quand des personnes décident ensemble de l'usage de leurs données, et que devient une donnée déjà transmise si l'une d'elles retire son accord ?
 >
 > Le livre blanc tient en quatre pages : https://github.com/NeousAxis/aetherial/blob/main/docs/fr/whitepaper.md
 >
@@ -90,12 +93,12 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 
 ## 5. Public post (English)
 
-> **AI feeds on us. It is up to us to set our terms.**
+> **AI was born from humanity's knowledge. It should benefit everyone.**
 >
-> Companies already pay people to record their work and train AI. They choose the people, set the price and dictate the rules.
+> This revolution was made possible by the knowledge of all humanity. We want it, in time, to provide an income to every citizen of the world.
 >
-> Ætherial is a digital commons that turns this around: an open script that keeps your data under your control, terms voted by the community, and one rule: one person, one vote.
+> Ætherial is a digital commons that is just beginning. Our first goal is to bring together people who want to build this new model: developers, researchers, lawyers, citizens. One person, one vote.
 >
-> We are at the very beginning. We are looking for developers, security specialists, lawyers and volunteers for a first small trial.
+> Join us.
 >
 > Whitepaper, four pages: https://github.com/NeousAxis/aetherial/blob/main/docs/whitepaper.md

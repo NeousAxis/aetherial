@@ -7,8 +7,8 @@
 1. La personne s'inscrit et reçoit son **token de vote**. Son inscription lui permet aussi de **brûler des tokens de valeur**.
 2. Elle installe **le script** et choisit ce qu'elle partage.
 3. Le script trie les données sur l'appareil, et la personne donne son accord.
-4. Les membres **votent les conditions** d'accès aux données réunies.
-5. Une entreprise accepte ces conditions et paie, ou n'obtient rien.
+4. Les membres **décident ensemble** à quoi les données réunies peuvent servir, et à quel prix.
+5. Les entreprises d'IA qui adhèrent à ces règles en achètent l'accès.
 6. Le produit de la vente soutient **la fondation**, qui porte le projet.
 
 ## Token 1 : le token de vote
@@ -38,16 +38,16 @@ Le système repose sur la création d'un très grand nombre de tokens, puis sur 
 
 **La grille de brûlage reste à construire.** Elle fixera le nombre de tokens à brûler selon la taille de la communauté. Ce travail se fera avec les développeurs et les personnes qui nous rejoindront.
 
-## La vente des données : à nos conditions
+## La vente des données : des règles communes
 
-Les entreprises ne fixent ni le prix ni les règles. **C'est la communauté qui les fixe.** Les membres votent le prix, les usages permis, la durée de l'accès et les refus. Les premières conditions à débattre sont dans le [livre blanc](whitepaper.md), et la proposition de prix dans la [grille des conditions et des prix](valuation-grid.md).
+**La communauté décide ensemble.** Les membres votent le prix, les usages permis et la durée de l'accès. Les premières règles à débattre sont dans le [livre blanc](whitepaper.md), et la proposition de prix dans la [grille des règles et des prix](valuation-grid.md).
 
 Le produit des ventes soutient la fondation. Ce n'est pas la source principale de valeur : la vraie valeur est dans le brûlage.
 
 ## Les décisions
 
 - **Au départ**, l'équipe fondatrice construit le projet et pose les premières règles. Cette phase est temporaire.
-- **Ensuite**, la communauté décide au sein de sa DAO, l'organisation où votent les membres : les conditions imposées aux entreprises, la grille de brûlage, le partage, la création de tokens et la politique monétaire.
+- **Ensuite**, la communauté décide au sein de sa DAO, l'organisation où votent les membres : les règles communes sur les données, la grille de brûlage, le partage, la création de tokens et la politique monétaire.
 - **Toujours**, les principes fondateurs restent hors de portée d'un vote : la mission, le bien commun, une personne une voix.
 
 Aucune entreprise, aucun État, aucune élite ne peut détenir une part disproportionnée du pouvoir.

@@ -8,7 +8,7 @@
 
 Ætherial is a digital commons that returns the value of artificial intelligence to every human being. AI was trained on the accumulated production of humanity. That raw material belongs to the world, yet its value is captured by a few companies. Ætherial reverses this cycle.
 
-**Humans set their terms, and companies accept them or do without our data.** Humans are the actors, never the product.
+Its first goal is to bring together a community that builds this new model together, so that this revolution benefits everyone. Humans are the actors, never the product.
 
 ---
 
@@ -34,10 +34,9 @@ The system rests on **creating a very large number of tokens and burning them to
 - Each person installs a script on their computer, and later on their phone.
 - It collects their data and keeps it under their control. Nothing leaves without consent.
 
-### The data sale, on our terms
+### The data sale, under shared rules
 
-- Data is sold to the organizations and companies that manage AI and train models, **on the terms set by the community**: the price, the permitted uses, the refusals.
-- A company accepts these terms and pays, or gets nothing.
+- Data is sold to the organizations and companies that manage AI and train models, **under rules decided by the community**: the price and the permitted uses.
 - This generates **revenue for the foundation**, which supports the project.
 - This revenue is **not** the primary source of value: it supports the structure. The true value is in the burn.
 
@@ -47,7 +46,7 @@ The system rests on **creating a very large number of tokens and burning them to
 
 - **1 person = 1 vote** (not 1 token = 1 vote).
 - **Bootstrap phase:** a central issuer (the founding team) builds the project and the organization. This phase is temporary.
-- **Transition to the DAO** as the community grows. The DAO decides collectively: the terms imposed on companies, the burn grid, data sales, distribution, emission rate, and the monetary policy.
+- **Transition to the DAO** as the community grows. The DAO decides collectively: the shared rules on data, the burn grid, data sales, distribution, emission rate, and the monetary policy.
 - All collective decisions must stay within the **constitutional framework fixed at the start.** This framework is the project's mission and cannot be changed by the DAO.
 
 ---

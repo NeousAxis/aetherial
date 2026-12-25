@@ -1,4 +1,4 @@
-# Our Terms and Our Price: Base Proposal
+# Shared Rules and Price: Base Proposal
 
 > **Status: PROPOSAL.** This grid is a starting point to open the discussion. Nothing is fixed. Members will debate it, change it and vote on it.
 
@@ -6,18 +6,16 @@
 
 ## The principle
 
-Today, companies set the price and dictate the rules. Here, **the community sets both**. A company accepts our terms and pays, or gets nothing.
+The people who provide data decide together how it may be used and at what price. A price alone is not enough: the rules come first, and they protect everyone.
 
-A price alone is not enough. Before the price come the terms.
+## 1. The shared rules
 
-## 1. The terms every company must accept
-
-1. **A price set by us**, not an offer to take or leave.
+1. **A fair price**, decided by the community.
 2. **Chosen uses.** The community says what its data may be used for, and what it will never be used for.
 3. **No resale** without fresh consent.
 4. **Transparency.** The company states publicly what it uses, and for what purpose.
 5. **Time-limited access**, renewed with our agreement.
-6. **The right to refuse.** A company that breaks the rules loses access to new data.
+6. **Respect for the rules.** Access to new data depends on it.
 
 ## 2. What is never sold
 
@@ -58,16 +56,16 @@ A wider use costs more. It never includes resale.
 
 ## 4. How the community decides
 
-1. Members vote on the terms, the base values and the multipliers.
+1. Members vote on the rules, the base values and the multipliers.
 2. They can add or remove types of contribution.
 3. After each sale, they see the result and can adjust the grid.
 4. Any change requires a minimum number of voters and time for reflection.
 
-Companies can say what they need. They do not vote.
+Companies can say what they need. The decision belongs to the members.
 
 ## 5. Open questions
 
-1. Which terms should never be negotiable?
+1. Which rules matter most?
 2. What is a resonance point worth in money?
 3. Who assesses quality and rarity, without surveillance or central control?
 4. Should the price be the same everywhere in the world?

@@ -6,7 +6,7 @@
 
 Design and draft the **smart contract skeleton** for the **vote token**, with the verification of unique humans at its core.
 
-Ætherial lets people set their terms to AI companies. Those terms are voted on, so the vote must be fair: **one person, one vote**. It must never be possible to buy votes.
+Ætherial brings together people who decide as equals. The vote must therefore be fair: **one person, one vote**. It must never be possible to buy votes.
 
 ## What the skeleton must do
 
@@ -31,7 +31,7 @@ Design and draft the **smart contract skeleton** for the **vote token**, with th
 
 ## Why this task
 
-Our terms only carry weight if everyone recognises the vote behind them. The other first piece of work is **the script** (recording, on-device filtering, consent), described in the [whitepaper](whitepaper.md). If you prefer to work on it, open an issue.
+A community holds together only if everyone trusts the vote. The other first piece of work is **the script** (recording, on-device filtering, consent), described in the [whitepaper](whitepaper.md). If you prefer to work on it, open an issue.
 
 ---
 

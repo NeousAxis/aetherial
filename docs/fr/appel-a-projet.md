@@ -1,12 +1,12 @@
 # Appel à projet : Ætherial
 
-> **L'IA se nourrit de nous. C'est à nous de poser nos conditions.**
+> **L'IA est née des connaissances de l'humanité. Elle doit profiter à chacun.**
 
 ## Ce que nous construisons
 
 Ætherial est un **bien commun numérique** qui rend la valeur de l'intelligence artificielle à chaque être humain.
 
-L'IA a été entraînée sur tout ce que l'humanité a produit, et quelques entreprises en captent la valeur. Ætherial renverse le rapport : les humains cessent d'être le produit et redeviennent les acteurs. Un **script** permet à chacun de garder ses données sous son contrôle. La communauté vote **ses conditions**, et les entreprises les acceptent, ou se passent de nos données. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
+L'IA a été entraînée sur tout ce que l'humanité a produit, et quelques entreprises en captent la valeur. Nous pensons que cette révolution doit profiter à tous. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle. Un **script** permet à chacun de garder ses données sous son contrôle. Les membres décident ensemble à quoi elles peuvent servir. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
 
 **Le cap : 1 500 $ par an pour chaque être humain.** C'est un cap sur plusieurs décennies, pas une promesse.
 
@@ -18,8 +18,8 @@ Un premier essai, petit et vérifiable :
 
 1. Un script pour ordinateur, au code public.
 2. Quelques dizaines de volontaires et un seul type de travail.
-3. Les premières conditions, écrites et votées par ces volontaires.
-4. Ces conditions présentées à des entreprises d'IA : **« Voici nos conditions, les acceptez-vous ? »**
+3. Les premières règles communes, écrites et votées par ces volontaires.
+4. Un échange avec des entreprises d'IA à partir de ces règles.
 
 ## Qui nous cherchons
 
@@ -32,7 +32,7 @@ Un premier essai, petit et vérifiable :
 Ætherial s'appuie sur une blockchain et des outils existants.
 
 ### Des spécialistes de la sécurité et de la vie privée
-Attaquer le script avant que d'autres ne le fassent. Vérifier que les mots de passe, les données bancaires, les données de santé et les informations d'autres personnes ne quittent jamais l'appareil.
+Tester le script et en chercher les faiblesses. Vérifier que les mots de passe, les données bancaires, les données de santé et les informations d'autres personnes ne quittent jamais l'appareil.
 
 ### Des juristes, des chercheurs et des philosophes
 Travailler sur l'accord des personnes, les données, le statut des tokens et la façon de décider ensemble.
@@ -44,12 +44,12 @@ Construire avec nous la grille de brûlage, tester le mécanisme et le contester
 Financer ce premier essai et en publier les résultats, bons ou mauvais. Une fondation en Suisse est prévue pour porter le projet.
 
 ### Des volontaires
-Essayer le script, puis écrire et voter les premières conditions.
+Essayer le script, puis écrire et voter les premières règles communes.
 
 ## Ce que vous y gagnez
 
 - **Une voix**, égale à celle de tous les autres.
-- **Un vrai poids** dans les conditions posées aux entreprises d'IA.
+- **Une part dans la construction** d'un modèle qui profite à tous.
 - **Un travail public**, dans un bien commun que personne ne peut privatiser.
 
 ## Les étapes
@@ -57,7 +57,7 @@ Essayer le script, puis écrire et voter les premières conditions.
 | Étape | Ce que nous construisons |
 |---|---|
 | **0. Vision** | Le dépôt public et cet appel |
-| **1. Premier essai** | Le script, les premiers volontaires, les premières conditions |
+| **1. Premier essai** | Le script, les premiers volontaires, les premières règles communes |
 | **2. Pilote** | Le parcours complet, testé par quelques milliers de membres |
 | **3. Fondation** | La fondation suisse, le lancement des tokens |
 | **4. Croissance** | Une communauté mondiale |
@@ -67,7 +67,7 @@ Les détails sont dans [la feuille de route](roadmap.md).
 ## Comment nous rejoindre
 
 1. Lire [le livre blanc](whitepaper.md).
-2. Débattre [des conditions et de la grille de prix](valuation-grid.md).
+2. Débattre [des règles communes et de la grille de prix](valuation-grid.md).
 3. Ouvrir une discussion sur GitHub : proposer, questionner, critiquer.
 4. Contribuer : code, sécurité, droit, recherche, diffusion.
 

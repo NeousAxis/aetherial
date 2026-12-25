@@ -2,18 +2,18 @@
 
 Whitepaper, version of 24 December 2026
 
-> **AI feeds on us. It is up to us to set our terms.**
+> **AI was born from humanity's knowledge. It should benefit everyone.**
 
 ## In short
 
 Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. A few companies capture the value, then sell the result back to us.
 
-Ætherial turns the relationship around. Humans stop being the product and become the actors again. **We set the terms, and companies accept them or do without our data.**
+We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
 
 This digital commons works as follows:
 
 1. Anyone can install **a script** on their computer, and later on their phone. The script serves them: it collects their data and keeps it under their control.
-2. Together, we set **our terms**: the price, the permitted uses, the refusals. Companies that train AI reach the data only by accepting them.
+2. Together, members set **shared rules**: how the data may be used, and at what price when it is sold to companies that train AI.
 3. **Two tokens** organise the system: one gives a vote, the other carries the value.
 4. One rule never changes: **one person, one vote**.
 
@@ -21,13 +21,13 @@ The goal: **$1,500 a year for every human being.**
 
 ## 1. The problem
 
-AI was trained on our collective knowledge, mostly without consent or compensation. To benefit from what it drew from that knowledge, we have to pay. The world supplies the raw material, then buys the finished product. Nobody asked us for our terms.
+AI was trained on our collective knowledge, mostly without consent or compensation. To benefit from what it drew from that knowledge, we have to pay. The world supplies the raw material, then buys the finished product. Most people have no say in how this revolution unfolds.
 
-Ætherial asks for neither charity nor favours. Without us, these AIs would not exist. What everyone produced should pay everyone, and those who produced it should decide how it is used.
+This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity.
 
 ## 2. The script
 
-Public text has already been widely used. AI is now learning to **operate a computer and carry a piece of work from start to finish**. To do so, it needs to see how people really work. We are the ones who hold this material. The script lets us keep it in our hands and decide who gets access.
+Public text has already been widely used. AI is now learning to **operate a computer and carry a piece of work from start to finish**. To do so, it needs to see how people really work. Each of us holds a part of this material. The script lets us keep it in our hands and decide who gets access.
 
 **What it does**
 
@@ -46,25 +46,25 @@ Filtering happens **on the device, before anything is sent**. The script's code 
 
 **Computers first.** The iPhone prevents an app from freely observing other apps. The first script is therefore planned for computers. Phones will follow, within the limits each system allows.
 
-## 3. Our terms
+## 3. Shared rules
 
-Platforms already offer $12 to $60 an hour to people who record their work to train AI. This proves that companies need us. But there, they choose the people, set the price and dictate the rules. **The human remains the product. Ætherial rejects that model.**
+Platforms already offer $12 to $60 an hour to people who record their work to train AI. This shows that human know-how has real value for AI. But each person is alone there, and the value created is not shared. **Ætherial proposes another way: deciding together, so that everyone benefits.**
 
 | | Today | With Ætherial |
 |---|---|---|
 | Who sets the price? | The company | The community |
 | Who decides the uses? | The company | The community |
-| Who can say no? | One person alone, with no weight | All members, together |
+| Who takes part in the decisions? | A few people | All members, one vote each |
 | Who benefits from the result? | A few companies | Everyone |
 
-**First terms, to be debated and voted on:**
+**First rules, to be debated and voted on:**
 
-1. **A price set by us**, not an offer to take or leave.
+1. **A fair price**, decided by the community.
 2. **Chosen uses.** The community says what its data may be used for, and what it will never be used for.
 3. **No resale** without fresh consent.
 4. **Transparency.** The company states publicly what it uses, and for what purpose.
 5. **Time-limited access**, renewed with our agreement.
-6. **The right to refuse.** A company that breaks the rules loses access to new data.
+6. **Respect for the rules.** Access to new data depends on it.
 
 ## 4. The two tokens
 
@@ -79,8 +79,8 @@ Registration gives the ability to burn a certain number of tokens. The number is
 1. The person registers and receives their vote token. Registration also lets them burn value tokens.
 2. They install the script and choose what they share.
 3. The script filters the data on the device, and the person gives consent.
-4. Members vote on the terms of access to the pooled data.
-5. A company accepts those terms and pays, or gets nothing.
+4. Members decide together how the pooled data may be used and at what price.
+5. AI companies that agree to these rules buy access to it.
 6. The proceeds support the foundation, which carries the project.
 
 ## 6. One person, one vote
@@ -88,20 +88,20 @@ Registration gives the ability to burn a certain number of tokens. The number is
 In many token-based organisations, whoever holds the most tokens decides. Here, money buys no votes.
 
 - **At first**, the founding team builds the project and sets the initial rules. This phase is temporary.
-- **Then** the community decides: the terms imposed on companies, the burn grid, sharing and token creation.
+- **Then** the community decides: the shared rules on data, the burn grid, sharing and token creation.
 - **Always**, the founding principles stay beyond the reach of any vote: the mission, the commons, one person one vote.
 
 Ætherial builds on an existing blockchain and existing tools. Verifying that a person is unique without exposing their private life is one of the hardest parts. Other projects are already working on it, and we will reuse what has proven itself.
 
 ## 7. The goal: $1,500 a year for everyone
 
-For 8 billion people, that is about **$12 trillion a year**. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. One human alone carries no weight against an AI company. Millions of humans deciding together do.
+For 8 billion people, that is about **$12 trillion a year**. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
 
 Going all the way requires two things: that AI takes a far larger place in the economy, and that everyone receives a share of the wealth it creates.
 
 **There is a precedent.** Alaska placed part of its oil revenue in a common fund. Since 1982, that fund has paid a yearly dividend to eligible residents: $1,702 in 2024, $1,000 in 2025, $1,200 in 2026. The oil of AI is human knowledge.
 
-How to obtain that share will be decided by the community, once it is large enough to carry weight. The $1,500 is **a goal over several decades, not a promise made to those who register**.
+How to obtain that share will be decided by the community, as it grows. The $1,500 is **a goal over several decades, not a promise made to those who register**.
 
 ## 8. What we are building now
 
@@ -109,21 +109,21 @@ How to obtain that share will be decided by the community, once it is large enou
 
 1. A script for computers, with public code.
 2. A few dozen volunteers and a single type of work.
-3. The first terms, written and voted by those volunteers.
-4. Those terms presented to AI companies, with a filtered sample. The question is not "what will you give us?" but **"here are our terms, do you accept them?"**
+3. The first shared rules, written and voted by those volunteers.
+4. A discussion with AI companies on the basis of those rules, with a filtered sample.
 
 Data protection rules and the status of the tokens will be reviewed by lawyers before any sale and before any token is issued.
 
-**We are looking for:**
+**Bringing people together comes first. We are looking for:**
 
 - **developers**, for the script, on-device filtering and the vote token;
-- **security and privacy specialists**, to attack the script before others do;
+- **security and privacy specialists**, to test the script and find its weaknesses;
 - **lawyers and researchers**, on consent, data and tokens;
 - **foundations**, to fund this first trial and publish its results, good or bad.
 
 ## 9. Open questions
 
-1. Which terms should come first, and which should never be negotiable?
+1. Which shared rules should come first?
 2. How many tokens should be created, and on what grid should they be burned?
 3. In what form, and when, do members receive their income?
 4. What share goes to the person who provides data, and what share to everyone?

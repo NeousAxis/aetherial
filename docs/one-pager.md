@@ -1,18 +1,18 @@
 # Ætherial Project: One-Pager
 
-> **AI feeds on us. It is up to us to set our terms.**
+> **AI was born from humanity's knowledge. It should benefit everyone.**
 
 ## The problem
 
-AI was trained on everything humanity produced, mostly without consent or compensation. A few companies capture the value, then sell us the result. Nobody asked us for our terms.
+AI was trained on everything humanity produced, mostly without consent or compensation. A few companies capture the value, then sell us the result.
 
 ## The solution
 
-Ætherial is a digital commons where humans stop being the product and become the actors again.
+Ætherial is a digital commons that brings together people who want this revolution to benefit everyone.
 
 1. **You register** and receive a **vote token**. It gives one vote, and only one. It is never burned, cannot be spent and cannot be bought.
 2. **You install a script** on your computer, and later on your phone. It filters your data on the device. Nothing leaves without your consent.
-3. **Together, we set our terms**: the price, the permitted uses, the refusals. An AI company accepts them and pays, or gets nothing.
+3. **Together, members decide** how their data may be used and at what price, including when it is sold to AI companies.
 4. **The burn creates value.** Registration lets you burn a certain number of value tokens. The number is large at the start, then decreases as the community grows.
 5. **The proceeds** of data sales support the foundation, which carries the project.
 
@@ -30,11 +30,11 @@ A goal over several decades, not a promise. The path is in the [roadmap](roadmap
 
 ## What we are building now
 
-A script for computers with public code, a few dozen volunteers, a single type of work, and the first terms, written and voted by those volunteers. Then we put them to AI companies: **"Here are our terms, do you accept them?"**
+A script for computers with public code, a few dozen volunteers, a single type of work, and the first shared rules, written and voted by those volunteers. Then we discuss them with AI companies and publish what we learn.
 
 ## Join us
 
-We are looking for developers, security and privacy specialists, lawyers, researchers and foundations.
+Bringing people together comes first. We are looking for developers, security and privacy specialists, lawyers, researchers and foundations.
 
 **Read the [whitepaper](whitepaper.md), join the discussion, [grab a task](first-task.md).**
 
