@@ -57,9 +57,9 @@ Les détails sont dans [la tokenomics](tokenomics.md).
 
 ## Le cap
 
-> **1 500 $ par an pour chaque être humain.**
+> **1 500 $ par mois pour chaque être humain.**
 
-Cela suppose que l'IA prenne une place bien plus grande dans l'économie, et que chacun reçoive une part de la richesse qu'elle crée. C'est un cap sur plusieurs décennies, pas une promesse. Le chemin est dans [la feuille de route](roadmap.md).
+Cela suppose que l'IA fasse fortement croître la richesse mondiale, et que chacun reçoive une part de la richesse qu'elle crée. C'est un cap sur plusieurs décennies, pas une promesse. Le chemin est dans [la feuille de route](roadmap.md).
 
 ## Ce qu'Ætherial n'est pas
 

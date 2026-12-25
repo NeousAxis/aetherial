@@ -73,6 +73,10 @@ At Cyrille's request, all other documents were aligned: README, constitution, on
 - The six rules and the price grid remain **proposals, to be debated and voted on**.
 - The outreach messages are rewritten and still **pending Cyrille's validation (D5)**.
 
+### D10: The goal is $1,500 a MONTH ✅ validated
+
+Corrected by Cyrille on 25 December. The previous roadmap wrongly counted $1,500 a year. All documents and calculations were corrected.
+
 ---
 
 ## Earlier decisions (carried from prior sessions)

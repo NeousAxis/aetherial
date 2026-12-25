@@ -28,7 +28,7 @@ Yet the value created is concentrated in a few companies. **Despite a few licens
 
 ## The goal
 
-> **$1,500 a year for every human being.**
+> **$1,500 a month for every human being.**
 
 A goal over several decades, not a promise. The path is in the [roadmap](roadmap.md).
 

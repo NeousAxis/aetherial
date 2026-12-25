@@ -17,7 +17,7 @@ This digital commons works as follows:
 3. **Two tokens** organise the system: one gives a vote, the other carries the value.
 4. One rule never changes: **one person, one vote**.
 
-The goal: **$1,500 a year for every human being.**
+The goal: **$1,500 a month for every human being.**
 
 ## 1. The problem
 
@@ -104,13 +104,13 @@ In many token-based organisations, whoever holds the most tokens decides. Here, 
 
 Ætherial builds on an existing blockchain and existing tools. Verifying that a person is unique without exposing their private life is one of the hardest parts. Other projects are already working on it, and we will reuse what has proven itself.
 
-## 7. The goal: $1,500 a year for everyone
+## 7. The goal: $1,500 a month for everyone
 
-For 8 billion people, that is about **$12 trillion a year**. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
+That is $18,000 a year per person. For 8 billion people, it comes to about **$144 trillion a year**, more than the entire world economy produces today. This is a change of scale: the goal assumes that AI multiplies the wealth created. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
 
-Going all the way requires two things: that AI takes a far larger place in the economy, and that everyone receives a share of the wealth it creates.
+Going all the way requires two things: that AI greatly increases the world's wealth, and that everyone receives a share of the wealth it creates.
 
-**There is a precedent.** Alaska placed part of its oil revenue in a common fund. Since 1982, that fund has paid a yearly dividend to eligible residents: $1,702 in 2024, $1,000 in 2025, $1,200 in 2026. The oil of AI is human knowledge.
+**There is a precedent.** Alaska placed part of its oil revenue in a common fund. Since 1982, that fund has paid a yearly dividend to eligible residents: $1,702 in 2024, $1,000 in 2025, $1,200 in 2026. The amounts are far smaller, but the principle is the same: a common resource that pays everyone. The oil of AI is human knowledge.
 
 How to obtain that share will be decided by the community, as it grows. The $1,500 is **a goal over several decades, not a promise made to those who register**.
 
@@ -146,3 +146,4 @@ Data protection rules and the status of the tokens will be reviewed by lawyers b
 
 - Platform rates: [HUMXN](https://humxn.io/get-paid-to-train-ai); [Origin Data Partners](https://origindatapartners.com/guides/get-paid-to-record-screen-ai-training), for Mercor. Rates advertised by players in this market, not independently checked.
 - Alaska: [Permanent Fund Dividend Division](https://pfd.alaska.gov/); [2024 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief); [2025 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount). The 2024 and 2026 amounts include energy relief.
+- World economy: about $128 trillion in 2026, according to IMF projections reported by [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).

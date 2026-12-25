@@ -1,6 +1,6 @@
 # The Ætherial Roadmap
 
-Two paths move forward together: **what we build now**, step by step, and **the goal**, $1,500 a year for every human being.
+Two paths move forward together: **what we build now**, step by step, and **the goal**, $1,500 a month for every human being.
 
 ## What we build
 
@@ -33,22 +33,24 @@ Two paths move forward together: **what we build now**, step by step, and **the 
 - Governance moves to the community.
 - **Aim:** become a worldwide community, able to make this model last.
 
-## The goal: $1,500 a year for everyone
+## The goal: $1,500 a month for everyone
 
-For 8 billion people, that is about **$12 trillion a year**. For 10 billion people, about $15 trillion. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value.
+That is $18,000 a year per person. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value.
 
-The table below is not a forecast. It shows **what would have to be paid out** each year at each stage.
+The table below is not a forecast. It shows **what would have to be paid out** depending on the number of people.
 
-| Stage | Possible horizon | People covered | Per person, per year | Total per year |
-|---|---|---|---|---|
-| **1. First wave** | after 2030 | 100 million | $1,000 | $100 billion |
-| **2. Extension** | 2035 to 2045 | 2 billion | $750 | $1.5 trillion |
-| **3. Almost everyone** | 2045 to 2055 | 7 billion | about $850 | $6 trillion |
-| **4. The goal** | 2055 to 2070 | 10 billion | **$1,500** | **$15 trillion** |
+| People covered | Total per month | Total per year |
+|---|---|---|
+| 1 million | $1.5 billion | $18 billion |
+| 100 million | $150 billion | $1.8 trillion |
+| 1 billion | $1.5 trillion | $18 trillion |
+| **8 billion** | **$12 trillion** | **$144 trillion** |
+
+The last line exceeds everything the world economy produces today. The goal therefore assumes that AI multiplies the wealth created. It is a path of several decades, to be taken step by step.
 
 ## What the goal requires
 
-1. **AI must take a far larger place in the economy.** Otherwise the goal stays out of reach.
+1. **AI must greatly increase the world's wealth.** Otherwise the goal stays out of reach.
 2. **Everyone must receive a share of the wealth it creates.** The community will decide how to obtain that share as it grows.
 3. **We must be numerous.** What one person cannot do alone, millions can do together.
 4. **Payments must be calibrated**, because paying out such sums affects prices.

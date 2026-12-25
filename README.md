@@ -46,7 +46,7 @@ Details in [docs/tokenomics.md](docs/tokenomics.md).
 
 ## The goal
 
-> **$1,500 a year for every human being.**
+> **$1,500 a month for every human being.**
 
 This is a goal over several decades, not a promise made to those who register. The path is described in [docs/roadmap.md](docs/roadmap.md).
 
@@ -63,7 +63,7 @@ The project is at the design stage. The script does not exist yet. The next step
 - [The vision](docs/vision.md): why value is collective at the source.
 - [The tokenomics](docs/tokenomics.md): the two tokens, the burn and the data sale.
 - [The shared rules and price grid](docs/valuation-grid.md): a first proposal, to be debated and voted on.
-- [The roadmap](docs/roadmap.md): the steps toward $1,500 a year.
+- [The roadmap](docs/roadmap.md): the steps toward $1,500 a month.
 - [The call for projects](docs/appel-a-projet.md): who we are looking for.
 - [The first task](docs/first-task.md): the vote token skeleton.
 

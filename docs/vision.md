@@ -57,9 +57,9 @@ Details in [the tokenomics](tokenomics.md).
 
 ## The goal
 
-> **$1,500 a year for every human being.**
+> **$1,500 a month for every human being.**
 
-This requires that AI takes a far larger place in the economy, and that everyone receives a share of the wealth it creates. It is a goal over several decades, not a promise. The path is in [the roadmap](roadmap.md).
+This requires that AI greatly increases the world's wealth, and that everyone receives a share of the wealth it creates. It is a goal over several decades, not a promise. The path is in [the roadmap](roadmap.md).
 
 ## What Ætherial is not
 

@@ -1,6 +1,6 @@
 # La feuille de route d'Ætherial
 
-Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape par étape, et **le cap**, 1 500 $ par an pour chaque être humain.
+Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape par étape, et **le cap**, 1 500 $ par mois pour chaque être humain.
 
 ## Ce que nous construisons
 
@@ -33,22 +33,24 @@ Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape
 - Les décisions passent à la communauté.
 - **But :** devenir une communauté mondiale, capable de faire durer ce modèle.
 
-## Le cap : 1 500 $ par an pour chacun
+## Le cap : 1 500 $ par mois pour chacun
 
-Pour 8 milliards de personnes, cela représente environ **12 000 milliards de dollars par an**. Pour 10 milliards de personnes, environ 15 000 milliards. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur.
+Soit 18 000 $ par an et par personne. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur.
 
-Le tableau suivant n'est pas une prévision. Il montre **ce qu'il faudrait verser** chaque année à chaque stade.
+Le tableau suivant n'est pas une prévision. Il montre **ce qu'il faudrait verser** selon le nombre de personnes.
 
-| Stade | Horizon possible | Personnes concernées | Par personne et par an | Total par an |
-|---|---|---|---|---|
-| **1. Première vague** | après 2030 | 100 millions | 1 000 $ | 100 milliards $ |
-| **2. Extension** | 2035 à 2045 | 2 milliards | 750 $ | 1 500 milliards $ |
-| **3. Presque tout le monde** | 2045 à 2055 | 7 milliards | environ 850 $ | 6 000 milliards $ |
-| **4. Le cap** | 2055 à 2070 | 10 milliards | **1 500 $** | **15 000 milliards $** |
+| Personnes concernées | Total par mois | Total par an |
+|---|---|---|
+| 1 million | 1,5 milliard $ | 18 milliards $ |
+| 100 millions | 150 milliards $ | 1 800 milliards $ |
+| 1 milliard | 1 500 milliards $ | 18 000 milliards $ |
+| **8 milliards** | **12 000 milliards $** | **144 000 milliards $** |
+
+La dernière ligne dépasse tout ce que produit l'économie mondiale aujourd'hui. Le cap suppose donc que l'IA multiplie la richesse créée. C'est un chemin de plusieurs décennies, à parcourir par étapes.
 
 ## Ce que le cap exige
 
-1. **Que l'IA prenne une place bien plus grande dans l'économie.** Sinon, le cap reste hors de portée.
+1. **Que l'IA fasse fortement croître la richesse mondiale.** Sinon, le cap reste hors de portée.
 2. **Que chacun reçoive une part de la richesse qu'elle crée.** La communauté décidera comment l'obtenir, à mesure qu'elle grandira.
 3. **Que nous soyons nombreux.** Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 4. **Que les versements soient bien dosés**, car distribuer de telles sommes a un effet sur les prix.

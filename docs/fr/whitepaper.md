@@ -17,7 +17,7 @@ Ce bien commun numérique fonctionne ainsi :
 3. **Deux tokens** organisent le système : l'un donne une voix, l'autre porte la valeur.
 4. Une règle ne change jamais : **une personne, une voix**.
 
-Le cap : **1 500 $ par an pour chaque être humain.**
+Le cap : **1 500 $ par mois pour chaque être humain.**
 
 ## 1. Le problème
 
@@ -104,13 +104,13 @@ Dans beaucoup d'organisations fondées sur des tokens, celui qui en possède le 
 
 Ætherial s'appuie sur une blockchain et des outils existants. Vérifier qu'une personne est unique sans exposer sa vie privée est l'un des chantiers les plus difficiles. D'autres projets y travaillent déjà, et nous réutiliserons ce qui a fait ses preuves.
 
-## 7. Le cap : 1 500 $ par an pour chacun
+## 7. Le cap : 1 500 $ par mois pour chacun
 
-Pour 8 milliards de personnes, cela représente environ **12 000 milliards de dollars par an**. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
+Soit 18 000 $ par an et par personne. Pour 8 milliards de personnes, cela représente environ **144 000 milliards de dollars par an**, plus que tout ce que produit l'économie mondiale aujourd'hui. C'est donc un changement d'échelle : le cap suppose que l'IA multiplie la richesse créée. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 
-Aller jusqu'au bout suppose deux choses : que l'IA prenne une place bien plus grande dans l'économie, et que chacun reçoive une part de la richesse qu'elle crée.
+Aller jusqu'au bout suppose deux choses : que l'IA fasse fortement croître la richesse mondiale, et que chacun reçoive une part de la richesse qu'elle crée.
 
-**Un exemple existe.** L'Alaska a placé une partie de ses revenus pétroliers dans un fonds commun. Depuis 1982, ce fonds verse chaque année un dividende aux habitants qui remplissent les conditions : 1 702 $ en 2024, 1 000 $ en 2025, 1 200 $ en 2026. Le pétrole de l'IA, c'est le savoir humain.
+**Un exemple existe.** L'Alaska a placé une partie de ses revenus pétroliers dans un fonds commun. Depuis 1982, ce fonds verse chaque année un dividende aux habitants qui remplissent les conditions : 1 702 $ en 2024, 1 000 $ en 2025, 1 200 $ en 2026. Les montants sont bien plus modestes, mais le principe est le même : une richesse commune qui rapporte à chacun. Le pétrole de l'IA, c'est le savoir humain.
 
 La façon d'obtenir cette part sera décidée par la communauté, à mesure qu'elle grandira. Les 1 500 $ sont **un cap sur plusieurs décennies, pas une promesse faite aux inscrits**.
 
@@ -146,3 +146,4 @@ Les règles de protection des données et le statut des tokens seront vérifiés
 
 - Tarifs des plateformes : [HUMXN](https://humxn.io/get-paid-to-train-ai) ; [Origin Data Partners](https://origindatapartners.com/guides/get-paid-to-record-screen-ai-training), pour Mercor. Tarifs annoncés par des acteurs de ce marché, sans contrôle indépendant.
 - Alaska : [Permanent Fund Dividend Division](https://pfd.alaska.gov/) ; [montant 2024](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief) ; [montant 2025](https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount). Les montants 2024 et 2026 comprennent une aide à l'énergie.
+- Économie mondiale : environ 128 000 milliards de dollars en 2026, d'après les prévisions du FMI rapportées par [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).
