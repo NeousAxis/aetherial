@@ -8,7 +8,7 @@
 
 L'IA s'est construite sur les connaissances de l'humanité, œuvre commune des créateurs et du public. Sans public, il n'y a pas de création. Or la valeur créée se concentre dans quelques entreprises. Malgré quelques accords de licence, l'immense majorité des créateurs ne touche rien pour l'usage de son travail. Le public non plus. Ætherial est né pour corriger ce déséquilibre. Nous pensons que cette révolution doit profiter à tous. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle. Un **script** permet à chacun de garder ses données sous son contrôle. Les membres décident ensemble à quoi elles peuvent servir. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
 
-**Le cap : 1 500 $ par mois pour chaque être humain.** C'est un cap sur plusieurs décennies, pas une promesse.
+**Le cap : un revenu universel de 1 500 $ par mois.** C'est un cap sur plusieurs décennies, pas une promesse.
 
 Ce n'est pas un produit à vendre. C'est un **collectif à construire**, sur le principe d'une personne, une voix.
 

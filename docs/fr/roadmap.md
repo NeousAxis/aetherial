@@ -1,6 +1,6 @@
 # La feuille de route d'Ætherial
 
-Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape par étape, et **le cap**, 1 500 $ par mois pour chaque être humain.
+Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape par étape, et **le cap**, un revenu universel de 1 500 $ par mois.
 
 ## Ce que nous construisons
 
@@ -33,7 +33,7 @@ Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape
 - Les décisions passent à la communauté.
 - **But :** devenir une communauté mondiale, capable de faire durer ce modèle.
 
-## Le cap : 1 500 $ par mois pour chacun
+## Le cap : un revenu universel de 1 500 $ par mois
 
 La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur.
 

@@ -22,7 +22,7 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 >
 > Hello,
 >
-> Artificial intelligence was built on the knowledge of all humanity. We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world.
+> Artificial intelligence was built on the knowledge of all humanity. We believe this revolution should benefit everyone and, in time, provide a universal income to every citizen of the world.
 >
 > That is the purpose of Ætherial, a digital commons based on one person, one vote. Our first goal is to bring together a community of people who want to build this new model together.
 >
@@ -41,7 +41,7 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 >
 > Bonjour,
 >
-> L'intelligence artificielle s'est construite sur les connaissances de toute l'humanité. Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde.
+> L'intelligence artificielle s'est construite sur les connaissances de toute l'humanité. Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu universel à chaque citoyen du monde.
 >
 > C'est la raison d'être d'Ætherial, un bien commun numérique fondé sur une règle : une personne, une voix. Notre premier objectif est de rassembler une communauté de personnes qui veulent construire ensemble ce nouveau modèle.
 >
@@ -95,7 +95,7 @@ Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoi
 
 > **AI was born from humanity's knowledge. It should benefit everyone.**
 >
-> This revolution was made possible by the knowledge of all humanity. We want it, in time, to provide an income to every citizen of the world.
+> This revolution was made possible by the knowledge of all humanity. We want it, in time, to provide a universal income to every citizen of the world.
 >
 > Ætherial is a digital commons that is just beginning. Our first goal is to bring together people who want to build this new model: developers, researchers, lawyers, citizens. One person, one vote.
 >

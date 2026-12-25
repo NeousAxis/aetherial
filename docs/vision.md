@@ -18,7 +18,7 @@ AI was trained on **billions of human resonances**. Every text, image, song and 
 
 Yet the value created is concentrated in a few companies. Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public. Ætherial was born to correct this imbalance.
 
-This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity, and in time provide an income to every citizen of the world.
+This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity, and in time provide a universal income to every citizen of the world.
 
 ## What resonance is
 
@@ -57,7 +57,7 @@ Details in [the tokenomics](tokenomics.md).
 
 ## The goal
 
-> **$1,500 a month for every human being.**
+> **A universal income of $1,500 a month, for every human being.**
 
 This requires that AI greatly increases the world's wealth, and that everyone receives a share of the wealth it creates. It is a goal over several decades, not a promise. The path is in [the roadmap](roadmap.md).
 

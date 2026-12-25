@@ -28,7 +28,7 @@ Or la valeur créée se concentre dans quelques entreprises. **Malgré quelques 
 
 ## Le cap
 
-> **1 500 $ par mois pour chaque être humain.**
+> **Un revenu universel de 1 500 $ par mois, pour chaque être humain.**
 
 Un cap sur plusieurs décennies, pas une promesse. Le chemin est dans la [feuille de route](roadmap.md).
 

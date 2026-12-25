@@ -1,6 +1,6 @@
 # The Ætherial Roadmap
 
-Two paths move forward together: **what we build now**, step by step, and **the goal**, $1,500 a month for every human being.
+Two paths move forward together: **what we build now**, step by step, and **the goal**, a universal income of $1,500 a month.
 
 ## What we build
 
@@ -33,7 +33,7 @@ Two paths move forward together: **what we build now**, step by step, and **the 
 - Governance moves to the community.
 - **Aim:** become a worldwide community, able to make this model last.
 
-## The goal: $1,500 a month for everyone
+## The goal: a universal income of $1,500 a month
 
 Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value.
 

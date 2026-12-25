@@ -18,7 +18,7 @@ L'IA a été entraînée sur **des milliards de résonances humaines**. Chaque t
 
 Or la valeur créée se concentre dans quelques entreprises. Malgré quelques accords de licence, l'immense majorité des créateurs ne touche rien pour l'usage de son travail. Le public non plus. Ætherial est né pour corriger ce déséquilibre.
 
-Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité et, à terme, qu'elle apporte un revenu à chaque citoyen du monde.
+Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité et, à terme, qu'elle apporte un revenu universel à chaque citoyen du monde.
 
 ## Ce qu'est la résonance
 
@@ -57,7 +57,7 @@ Les détails sont dans [la tokenomics](tokenomics.md).
 
 ## Le cap
 
-> **1 500 $ par mois pour chaque être humain.**
+> **Un revenu universel de 1 500 $ par mois, pour chaque être humain.**
 
 Cela suppose que l'IA fasse fortement croître la richesse mondiale, et que chacun reçoive une part de la richesse qu'elle crée. C'est un cap sur plusieurs décennies, pas une promesse. Le chemin est dans [la feuille de route](roadmap.md).
 

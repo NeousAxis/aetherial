@@ -8,7 +8,7 @@ Livre blanc, version du 24 décembre 2026
 
 L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. La valeur qu'elle crée se concentre pourtant dans quelques entreprises.
 
-Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle.
+Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu universel à chaque citoyen du monde. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle.
 
 Ce bien commun numérique fonctionne ainsi :
 
@@ -17,7 +17,7 @@ Ce bien commun numérique fonctionne ainsi :
 3. **Deux tokens** organisent le système : l'un donne une voix, l'autre porte la valeur.
 4. Une règle ne change jamais : **une personne, une voix**.
 
-Le cap : **1 500 $ par mois pour chaque être humain.**
+Le cap : **un revenu universel de 1 500 $ par mois.**
 
 ## 1. Le problème
 
@@ -104,7 +104,7 @@ Dans beaucoup d'organisations fondées sur des tokens, celui qui en possède le 
 
 Ætherial s'appuie sur une blockchain et des outils existants. Vérifier qu'une personne est unique sans exposer sa vie privée est l'un des chantiers les plus difficiles. D'autres projets y travaillent déjà, et nous réutiliserons ce qui a fait ses preuves.
 
-## 7. Le cap : 1 500 $ par mois pour chacun
+## 7. Le cap : un revenu universel de 1 500 $ par mois
 
 Pour 8 milliards de personnes, cela représente **12 000 milliards de dollars par mois**, plus que tout ce que produit l'économie mondiale aujourd'hui. C'est donc un changement d'échelle : le cap suppose que l'IA multiplie la richesse créée. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 

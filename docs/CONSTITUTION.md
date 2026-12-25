@@ -57,7 +57,7 @@ The system rests on **creating a very large number of tokens and burning them to
 - The vote token is **never burned** and is **not spendable.**
 - The burn is the **central act of value creation.**
 - The project is a **commons**, non-privatizable.
-- The goal: **$1,500 a month for every human being.**
+- The goal: **a universal income of $1,500 a month.**
 
 ---
 

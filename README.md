@@ -4,7 +4,7 @@
 
 Ætherial is a digital commons that returns the value of artificial intelligence to every human being. AI was trained on everything humanity has produced: knowledge, art, culture, data. Yet the value it creates is concentrated in a few companies.
 
-We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
+We believe this revolution should benefit everyone and, in time, provide a universal income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
 
 ---
 
@@ -46,7 +46,7 @@ Details in [docs/tokenomics.md](docs/tokenomics.md).
 
 ## The goal
 
-> **$1,500 a month for every human being.**
+> **A universal income of $1,500 a month, for every human being.**
 
 This is a goal over several decades, not a promise made to those who register. The path is described in [docs/roadmap.md](docs/roadmap.md).
 
@@ -63,7 +63,7 @@ The project is at the design stage. The script does not exist yet. The next step
 - [The vision](docs/vision.md): why value is collective at the source.
 - [The tokenomics](docs/tokenomics.md): the two tokens, the burn and the data sale.
 - [The shared rules and price grid](docs/valuation-grid.md): a first proposal, to be debated and voted on.
-- [The roadmap](docs/roadmap.md): the steps toward $1,500 a month.
+- [The roadmap](docs/roadmap.md): the steps toward a universal income.
 - [The call for projects](docs/appel-a-projet.md): who we are looking for.
 - [The first task](docs/first-task.md): the vote token skeleton.
 

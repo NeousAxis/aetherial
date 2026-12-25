@@ -8,7 +8,7 @@ Whitepaper, version of 24 December 2026
 
 Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. Yet the value it creates is concentrated in a few companies.
 
-We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
+We believe this revolution should benefit everyone and, in time, provide a universal income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
 
 This digital commons works as follows:
 
@@ -17,7 +17,7 @@ This digital commons works as follows:
 3. **Two tokens** organise the system: one gives a vote, the other carries the value.
 4. One rule never changes: **one person, one vote**.
 
-The goal: **$1,500 a month for every human being.**
+The goal: **a universal income of $1,500 a month.**
 
 ## 1. The problem
 
@@ -104,7 +104,7 @@ In many token-based organisations, whoever holds the most tokens decides. Here, 
 
 Ætherial builds on an existing blockchain and existing tools. Verifying that a person is unique without exposing their private life is one of the hardest parts. Other projects are already working on it, and we will reuse what has proven itself.
 
-## 7. The goal: $1,500 a month for everyone
+## 7. The goal: a universal income of $1,500 a month
 
 For 8 billion people, that is **$12 trillion a month**, more than the entire world economy produces today. This is a change of scale: the goal assumes that AI multiplies the wealth created. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
 
