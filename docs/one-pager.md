@@ -6,7 +6,7 @@
 
 AI owes its abilities to the knowledge of humanity: the works of creators, and everything the public said, explained and shared about them. It learned from both, mostly without consent or compensation.
 
-Yet the value created is concentrated in a few companies. **Little of it reaches creators, and none reaches the public.**
+Yet the value created is concentrated in a few companies. **Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public.**
 
 ## The solution
 

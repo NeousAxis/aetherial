@@ -30,7 +30,9 @@ Ce patrimoine a deux sources, indissociables :
 
 Les IA ont appris des deux : des œuvres elles-mêmes, et de tout ce que les gens en ont dit, expliqué et partagé.
 
-Or la valeur créée se concentre dans quelques entreprises. **Peu revient aux créateurs, et rien au public.** Ætherial est né pour corriger ce déséquilibre.
+Or la valeur créée se concentre dans quelques entreprises. **Malgré quelques accords de licence, l'immense majorité des créateurs ne touche rien pour l'usage de son travail. Le public non plus.** Des auteurs et des dessinateurs voient ainsi des IA produire des textes et des images à partir de ce qu'elles ont appris de leurs œuvres, sans recevoir un centime.
+
+Ætherial est né pour corriger ce déséquilibre.
 
 ## 2. Le script
 

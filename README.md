@@ -19,7 +19,9 @@ This heritage has two sources, which cannot be separated:
 
 AI learned from both: from the works themselves, and from everything people said, explained and shared about them.
 
-Yet the value created is concentrated in a few companies. **Little of it reaches creators, and none reaches the public.** Ætherial was born to correct this imbalance.
+Yet the value created is concentrated in a few companies. **Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public.** Authors and illustrators see AI produce texts and images from what it learned from their works, without receiving a cent.
+
+Ætherial was born to correct this imbalance.
 
 ## The solution
 

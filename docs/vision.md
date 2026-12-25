@@ -16,7 +16,7 @@ AI was trained on **billions of human resonances**. Every text, image, song and 
 
 > **The value AI generates does not come from companies alone. It comes from the world.**
 
-Yet the value created is concentrated in a few companies. Little of it reaches creators, and none reaches the public. Ætherial was born to correct this imbalance.
+Yet the value created is concentrated in a few companies. Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public. Ætherial was born to correct this imbalance.
 
 This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity, and in time provide an income to every citizen of the world.
 
