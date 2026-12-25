@@ -35,16 +35,16 @@ Two paths move forward together: **what we build now**, step by step, and **the 
 
 ## The goal: $1,500 a month for everyone
 
-That is $18,000 a year per person. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value.
+Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value.
 
 The table below is not a forecast. It shows **what would have to be paid out** depending on the number of people.
 
-| People covered | Total per month | Total per year |
-|---|---|---|
-| 1 million | $1.5 billion | $18 billion |
-| 100 million | $150 billion | $1.8 trillion |
-| 1 billion | $1.5 trillion | $18 trillion |
-| **8 billion** | **$12 trillion** | **$144 trillion** |
+| People covered | Total per month |
+|---|---|
+| 1 million | $1.5 billion |
+| 100 million | $150 billion |
+| 1 billion | $1.5 trillion |
+| **8 billion** | **$12 trillion** |
 
 The last line exceeds everything the world economy produces today. The goal therefore assumes that AI multiplies the wealth created. It is a path of several decades, to be taken step by step.
 

@@ -106,7 +106,7 @@ Dans beaucoup d'organisations fondées sur des tokens, celui qui en possède le 
 
 ## 7. Le cap : 1 500 $ par mois pour chacun
 
-Soit 18 000 $ par an et par personne. Pour 8 milliards de personnes, cela représente environ **144 000 milliards de dollars par an**, plus que tout ce que produit l'économie mondiale aujourd'hui. C'est donc un changement d'échelle : le cap suppose que l'IA multiplie la richesse créée. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
+Pour 8 milliards de personnes, cela représente **12 000 milliards de dollars par mois**, plus que tout ce que produit l'économie mondiale aujourd'hui. C'est donc un changement d'échelle : le cap suppose que l'IA multiplie la richesse créée. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur. Ce qu'une personne ne peut pas faire seule, des millions peuvent le faire ensemble.
 
 Aller jusqu'au bout suppose deux choses : que l'IA fasse fortement croître la richesse mondiale, et que chacun reçoive une part de la richesse qu'elle crée.
 
@@ -146,4 +146,4 @@ Les règles de protection des données et le statut des tokens seront vérifiés
 
 - Tarifs des plateformes : [HUMXN](https://humxn.io/get-paid-to-train-ai) ; [Origin Data Partners](https://origindatapartners.com/guides/get-paid-to-record-screen-ai-training), pour Mercor. Tarifs annoncés par des acteurs de ce marché, sans contrôle indépendant.
 - Alaska : [Permanent Fund Dividend Division](https://pfd.alaska.gov/) ; [montant 2024](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief) ; [montant 2025](https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount). Les montants 2024 et 2026 comprennent une aide à l'énergie.
-- Économie mondiale : environ 128 000 milliards de dollars en 2026, d'après les prévisions du FMI rapportées par [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).
+- Économie mondiale : environ 128 000 milliards de dollars en 2026, soit 10 700 milliards par mois, d'après les prévisions du FMI rapportées par [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).

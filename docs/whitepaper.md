@@ -106,7 +106,7 @@ In many token-based organisations, whoever holds the most tokens decides. Here, 
 
 ## 7. The goal: $1,500 a month for everyone
 
-That is $18,000 a year per person. For 8 billion people, it comes to about **$144 trillion a year**, more than the entire world economy produces today. This is a change of scale: the goal assumes that AI multiplies the wealth created. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
+For 8 billion people, that is **$12 trillion a month**, more than the entire world economy produces today. This is a change of scale: the goal assumes that AI multiplies the wealth created. Selling data will not be enough on its own. It starts the movement and brings together the people who produce the value. What one person cannot do alone, millions can do together.
 
 Going all the way requires two things: that AI greatly increases the world's wealth, and that everyone receives a share of the wealth it creates.
 
@@ -146,4 +146,4 @@ Data protection rules and the status of the tokens will be reviewed by lawyers b
 
 - Platform rates: [HUMXN](https://humxn.io/get-paid-to-train-ai); [Origin Data Partners](https://origindatapartners.com/guides/get-paid-to-record-screen-ai-training), for Mercor. Rates advertised by players in this market, not independently checked.
 - Alaska: [Permanent Fund Dividend Division](https://pfd.alaska.gov/); [2024 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2024/09/19/department-of-revenue-announces-2024-permanent-fund-dividend-amount-and-energy-relief); [2025 amount](https://dor.alaska.gov/department-of-revenue/news-detail/2025/09/22/department-of-revenue-announces-2025-permanent-fund-dividend-amount). The 2024 and 2026 amounts include energy relief.
-- World economy: about $128 trillion in 2026, according to IMF projections reported by [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).
+- World economy: about $128 trillion in 2026, or $10.7 trillion a month, according to IMF projections reported by [CEOWORLD](https://ceoworld.biz/2026/11/05/global-gdp-2026-every-major-economy-ranked-by-the-imf/).

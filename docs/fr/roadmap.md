@@ -35,16 +35,16 @@ Deux chemins avancent ensemble : **ce que nous construisons maintenant**, étape
 
 ## Le cap : 1 500 $ par mois pour chacun
 
-Soit 18 000 $ par an et par personne. La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur.
+La vente de données ne suffira pas à elle seule. Elle lance le mouvement et rassemble ceux qui produisent la valeur.
 
 Le tableau suivant n'est pas une prévision. Il montre **ce qu'il faudrait verser** selon le nombre de personnes.
 
-| Personnes concernées | Total par mois | Total par an |
-|---|---|---|
-| 1 million | 1,5 milliard $ | 18 milliards $ |
-| 100 millions | 150 milliards $ | 1 800 milliards $ |
-| 1 milliard | 1 500 milliards $ | 18 000 milliards $ |
-| **8 milliards** | **12 000 milliards $** | **144 000 milliards $** |
+| Personnes concernées | Total par mois |
+|---|---|
+| 1 million | 1,5 milliard $ |
+| 100 millions | 150 milliards $ |
+| 1 milliard | 1 500 milliards $ |
+| **8 milliards** | **12 000 milliards $** |
 
 La dernière ligne dépasse tout ce que produit l'économie mondiale aujourd'hui. Le cap suppose donc que l'IA multiplie la richesse créée. C'est un chemin de plusieurs décennies, à parcourir par étapes.
 
