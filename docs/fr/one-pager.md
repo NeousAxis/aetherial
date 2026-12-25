@@ -4,7 +4,9 @@
 
 ## Le problème
 
-L'intelligence artificielle doit ses capacités aux connaissances de l'humanité : aux œuvres des créateurs, et à tout ce que le public en a dit, expliqué et partagé. Elle a appris des deux, le plus souvent sans accord ni compensation.
+L'intelligence artificielle doit ses capacités aux connaissances de l'humanité. Ces connaissances sont l'œuvre commune des créateurs et du public. Une musique ne vit que si quelqu'un l'écoute, un livre que si quelqu'un le lit, une exposition que si quelqu'un la visite, une découverte que si d'autres s'en emparent. **Sans public, il n'y a pas de création.**
+
+L'IA s'est construite sur ce que les deux ont fait vivre ensemble, le plus souvent sans accord ni compensation.
 
 Or la valeur créée se concentre dans quelques entreprises. **Malgré quelques accords de licence, l'immense majorité des créateurs ne touche rien pour l'usage de son travail. Le public non plus.**
 

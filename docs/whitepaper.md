@@ -23,12 +23,14 @@ The goal: **$1,500 a year for every human being.**
 
 Artificial intelligence owes its abilities to the knowledge of humanity. The companies that develop it have drawn on this common heritage, mostly without consent or compensation.
 
-This heritage has two sources, which cannot be separated:
+This heritage is the shared work of two forces, each as essential as the other:
 
-- **The creators**: authors, musicians, artists, researchers.
-- **The public**: those who read, listen, visit, comment, teach and pass on. A work that nobody receives stays in a drawer. It is the public that turns it into a living culture.
+- **The creators**: authors, musicians, artists, researchers. They give birth to works and discoveries.
+- **The public**: those who read, listen, visit, study and pass on. They bring them to life.
 
-AI learned from both: from the works themselves, and from everything people said, explained and shared about them.
+Music only lives if someone listens to it, a book if someone reads it, an exhibition if someone visits it, a discovery if others take it up. **Without a public, there is no creation.**
+
+AI was built on what both brought to life together.
 
 Yet the value created is concentrated in a few companies. **Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public.** Authors and illustrators see AI produce texts and images from what it learned from their works, without receiving a cent.
 

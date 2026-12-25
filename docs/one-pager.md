@@ -4,7 +4,9 @@
 
 ## The problem
 
-AI owes its abilities to the knowledge of humanity: the works of creators, and everything the public said, explained and shared about them. It learned from both, mostly without consent or compensation.
+Artificial intelligence owes its abilities to the knowledge of humanity. This knowledge is the shared work of creators and the public. Music only lives if someone listens to it, a book if someone reads it, an exhibition if someone visits it, a discovery if others take it up. **Without a public, there is no creation.**
+
+AI was built on what both brought to life together, mostly without consent or compensation.
 
 Yet the value created is concentrated in a few companies. **Despite a few licensing deals, the vast majority of creators receive nothing for the use of their work. Neither does the public.**
 

@@ -23,12 +23,14 @@ Le cap : **1 500 $ par an pour chaque être humain.**
 
 L'intelligence artificielle doit ses capacités aux connaissances de l'humanité. Les entreprises qui la développent ont puisé dans ce patrimoine commun, le plus souvent sans accord ni compensation.
 
-Ce patrimoine a deux sources, indissociables :
+Ce patrimoine est l'œuvre commune de deux forces, aussi indispensables l'une que l'autre :
 
-- **Les créateurs** : auteurs, musiciens, artistes, chercheurs.
-- **Le public** : celles et ceux qui lisent, écoutent, visitent, commentent, enseignent et transmettent. Une œuvre que personne ne reçoit reste dans un tiroir. C'est le public qui en fait une culture vivante.
+- **Les créateurs** : auteurs, musiciens, artistes, chercheurs. Ils donnent naissance aux œuvres et aux découvertes.
+- **Le public** : celles et ceux qui lisent, écoutent, visitent, étudient et transmettent. Ils leur donnent vie.
 
-Les IA ont appris des deux : des œuvres elles-mêmes, et de tout ce que les gens en ont dit, expliqué et partagé.
+Une musique ne vit que si quelqu'un l'écoute, un livre que si quelqu'un le lit, une exposition que si quelqu'un la visite, une découverte que si d'autres s'en emparent. **Sans public, il n'y a pas de création.**
+
+L'IA s'est construite sur ce que les deux ont fait vivre ensemble.
 
 Or la valeur créée se concentre dans quelques entreprises. **Malgré quelques accords de licence, l'immense majorité des créateurs ne touche rien pour l'usage de son travail. Le public non plus.** Des auteurs et des dessinateurs voient ainsi des IA produire des textes et des images à partir de ce qu'elles ont appris de leurs œuvres, sans recevoir un centime.
 
