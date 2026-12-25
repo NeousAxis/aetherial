@@ -6,7 +6,7 @@ Livre blanc, version du 24 décembre 2026
 
 ## En bref
 
-L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. Quelques entreprises en captent la valeur, puis nous revendent le résultat.
+L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. Les revenus de cette révolution ne reviennent ni aux créateurs, ni au public qui a donné un écho à leurs œuvres.
 
 Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle.
 
@@ -21,9 +21,16 @@ Le cap : **1 500 $ par an pour chaque être humain.**
 
 ## 1. Le problème
 
-Les IA ont été entraînées sur notre savoir collectif, le plus souvent sans accord ni compensation. Et pour profiter de ce qu'elles en ont tiré, il faut payer. Le monde fournit la matière première, puis il achète le produit fini. La plupart des gens n'ont pas leur mot à dire sur la suite de cette révolution.
+Les entreprises qui développent et entraînent les IA sont en train de **piller les connaissances de l'humanité**.
 
-Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité.
+Pourtant, l'humanité fait partie intégrante de cette révolution :
+
+- **Les créateurs** : ceux qui ont écrit un livre, composé de la musique, créé de l'art ou mené des recherches.
+- **Le public** : ceux qui ont lu ces livres, écouté cette musique, visité des expositions, lu des essais scientifiques et les ont fait connaître. Ou simplement ceux que ces œuvres ont fait grandir, et qui en ont parlé autour d'eux.
+
+Chacun de nous, à son niveau, a donné **un écho** à toutes ces connaissances. Sans cet écho, elles seraient restées dans un tiroir.
+
+Aujourd'hui, les revenus de cette révolution ne reviennent **ni aux créateurs, ni au public qui leur a fait écho**. C'est ce déséquilibre que nous voulons corriger.
 
 ## 2. Le script
 

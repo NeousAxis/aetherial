@@ -6,7 +6,7 @@ Whitepaper, version of 24 December 2026
 
 ## In short
 
-Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. A few companies capture the value, then sell the result back to us.
+Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. The income from this revolution goes back neither to the creators nor to the public who gave their works an echo.
 
 We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
 
@@ -21,9 +21,16 @@ The goal: **$1,500 a year for every human being.**
 
 ## 1. The problem
 
-AI was trained on our collective knowledge, mostly without consent or compensation. To benefit from what it drew from that knowledge, we have to pay. The world supplies the raw material, then buys the finished product. Most people have no say in how this revolution unfolds.
+The companies that develop and train AI are **plundering the knowledge of humanity**.
 
-This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity.
+Yet humanity is an integral part of this revolution:
+
+- **The creators**: those who wrote a book, composed music, created art or did research.
+- **The public**: those who read those books, listened to that music, visited exhibitions, read scientific essays and shared them with others. Or simply those who grew through these works and talked about them.
+
+Each of us, at our own level, gave **an echo** to all this knowledge. Without that echo, it would have stayed in a drawer.
+
+Today, the income from this revolution goes back **neither to the creators nor to the public who gave them that echo**. This is the imbalance we want to correct.
 
 ## 2. The script
 

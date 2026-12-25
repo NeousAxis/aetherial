@@ -4,7 +4,9 @@
 
 ## The problem
 
-AI was trained on everything humanity produced, mostly without consent or compensation. A few companies capture the value, then sell us the result.
+The companies that develop and train AI are **plundering the knowledge of humanity**. Yet each of us is part of this revolution: the creators, and the public who read, listened, shared and gave their works an echo.
+
+Today, the income goes back **neither to the creators nor to the public**. This is the imbalance we want to correct.
 
 ## The solution
 

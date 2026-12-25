@@ -16,6 +16,8 @@ AI was trained on **billions of human resonances**. Every text, image, song and 
 
 > **The value AI generates does not come from companies alone. It comes from the world.**
 
+The companies that develop and train AI are plundering this knowledge. The income goes back neither to the creators nor to the public who gave them an echo. This is the imbalance we want to correct.
+
 This technological leap was made possible by the knowledge of all humanity. It is therefore right that it should benefit all of humanity, and in time provide an income to every citizen of the world.
 
 ## What resonance is
