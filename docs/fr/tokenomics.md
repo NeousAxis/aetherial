@@ -1,154 +1,74 @@
-# La tokenomics Ætherial
+# La tokenomics d'Ætherial
 
-Ætherial repose sur **deux tokens** aux rôles distincts : le **token de vote** (gouvernance) et le **token de valeur** (le burn). La vraie valeur du système réside dans le burn.
+Ætherial repose sur **deux tokens** aux rôles distincts : le **token de vote** (les décisions) et le **token de valeur** (le brûlage). La vraie valeur du système est dans le brûlage.
 
----
+## Le parcours complet
 
-## Vue d'ensemble
+1. La personne s'inscrit et reçoit son **token de vote**. Son inscription lui permet aussi de **brûler des tokens de valeur**.
+2. Elle installe **le script** et choisit ce qu'elle partage.
+3. Le script trie les données sur l'appareil, et la personne donne son accord.
+4. Les membres **votent les conditions** d'accès aux données réunies.
+5. Une entreprise accepte ces conditions et paie, ou n'obtient rien.
+6. Le produit de la vente soutient **la fondation**, qui porte le projet.
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│  LA PERSONNE                                                 │
-│  s'inscrit → obtient le token de vote (jamais brûlé)        │
-└──────────────────────────┬──────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  LE TOKEN DE VOTE  (gouvernance)                             │
-│  1 personne = 1 voix · jamais brûlé · non dépensable ·      │
-│  ancré sur l'humanité unique vérifiée                        │
-└──────────────────────────┬──────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  LE BURN  (l'acte central)                                   │
-│  l'inscription déclenche la possibilité de brûler ·         │
-│  grand au début, décroissant avec la communauté ·            │
-│  brûler, c'est créer la valeur                               │
-└──────────────────────────┬──────────────────────────────────┘
-                           ↓
-┌─────────────────────────────────────────────────────────────┐
-│  LA VENTE DES DONNÉES  (le revenu de la fondation)          │
-│  données vendues aux acteurs de l'IA → revenu pour la      │
-│  fondation → soutient le projet                              │
-└─────────────────────────────────────────────────────────────┘
-```
+## Token 1 : le token de vote
 
----
+Il donne à chacun sa place dans le bien commun.
 
-## Token 1 : le token de vote (gouvernance, jamais brûlé)
+- Il est **obtenu à l'inscription**, après vérification qu'il s'agit d'une personne unique.
+- Il donne **une voix, et une seule**.
+- Il n'est **jamais brûlé**.
+- Il **ne se dépense pas, ne s'achète pas et ne se transfère pas**. L'argent n'achète aucune voix.
 
-**Rôle.** Le token de vote est le token de **gouvernance**. Il matérialise le droit de cité de chaque personne dans le bien commun.
+## Token 2 : le token de valeur
 
-**Attributs :**
-- **Obtenu** à l'inscription.
-- **Jamais brûlé.**
-- **Donne le droit de vote** dans la DAO : **1 personne = 1 voix** (jamais 1 token = 1 voix, sinon les riches capturent le système).
-- **Non dépensable** : ce n'est pas une monnaie, c'est la part et le droit de cité de chacun.
-- **Ancré sur l'humanité unique vérifiée**, donc impossible à capturer par le capital. Les riches ne peuvent pas acheter plus de voix.
+Il porte la valeur du système.
 
----
+- Il est **créé, puis brûlé**, c'est-à-dire détruit pour toujours.
+- Le brûlage est l'**acte central de création de valeur**.
 
-## Token 2 : le token de valeur (VT) : créé et brûlé
+## Le brûlage
 
-**Rôle.** Le token de valeur est le token de **valeur**. Il porte la valeur du système.
+Le système repose sur la création d'un très grand nombre de tokens, puis sur leur brûlage pour en augmenter la valeur.
 
-**Attributs :**
-- **Créé, puis brûlé.**
-- **Porte la valeur.**
-- Le burn est l'acte central de création de valeur.
-
----
-
-## Le burn : l'acte central
-
-Le système repose sur la création d'un très grand nombre de tokens et leur brûlage pour augmenter la valeur.
-
-- L'inscription déclenche la possibilité de brûler un certain nombre de tokens.
-- Au début, la communauté est très petite, donc chaque personne qui s'inscrit peut brûler un **grand** nombre de tokens.
+- L'inscription donne la possibilité de brûler un certain nombre de tokens.
+- Au début, la communauté est petite : chacun peut donc brûler un **grand** nombre de tokens.
 - Ce nombre **diminue** à mesure que la communauté grandit.
-- Brûler réduit l'offre, ce qui (si la demande tient) augmente la valeur.
-- **La vraie valeur du système réside dans le burn.**
+- Le brûlage rend le token plus rare. Si la demande tient, sa valeur monte.
 
-### La grille de burn (à créer)
+**La grille de brûlage reste à construire.** Elle fixera le nombre de tokens à brûler selon la taille de la communauté. Ce travail se fera avec les développeurs et les personnes qui nous rejoindront.
 
-La grille qui détermine le nombre de tokens brûlables selon la taille de la communauté **n'existe pas encore**. Sa création est un travail à mener avec la communauté de développeurs et de personnes intéressées qui nous rejoindront.
+## La vente des données : à nos conditions
 
----
+Les entreprises ne fixent ni le prix ni les règles. **C'est la communauté qui les fixe.** Les membres votent le prix, les usages permis, la durée de l'accès et les refus. Les premières conditions à débattre sont dans le [livre blanc](whitepaper.md), et la proposition de prix dans la [grille des conditions et des prix](valuation-grid.md).
 
-## La vente des données : le revenu de la fondation
+Le produit des ventes soutient la fondation. Ce n'est pas la source principale de valeur : la vraie valeur est dans le brûlage.
 
-Les données sont vendues aux organisations et entreprises qui gèrent l'IA et entraînent des modèles. Cette vente génère un **revenu pour la fondation**, qui soutient le projet.
+## Les décisions
 
-Ce revenu n'est pas la source principale de valeur : il soutient la structure. La vraie valeur est dans le burn.
+- **Au départ**, l'équipe fondatrice construit le projet et pose les premières règles. Cette phase est temporaire.
+- **Ensuite**, la communauté décide au sein de sa DAO, l'organisation où votent les membres : les conditions imposées aux entreprises, la grille de brûlage, le partage, la création de tokens et la politique monétaire.
+- **Toujours**, les principes fondateurs restent hors de portée d'un vote : la mission, le bien commun, une personne une voix.
 
----
+Aucune entreprise, aucun État, aucune élite ne peut détenir une part disproportionnée du pouvoir.
 
-## La boucle complète
+**Une blockchain existante.** Ætherial s'appuie sur un réseau existant (par exemple Base) et sur des outils existants (OpenZeppelin, Gnosis Safe, Snapshot). Le plus difficile est de vérifier qu'une personne est unique sans exposer sa vie privée. D'autres projets y travaillent déjà, et nous réutiliserons ce qui a fait ses preuves.
 
-```
-1. La personne s'inscrit → obtient le token de vote (jamais brûlé)
-        ↓
-2. L'inscription déclenche la possibilité de brûler un certain nombre de tokens
-        ↓
-3. La personne brûle des tokens → crée de la valeur
-        ↓
-4. Les données sont vendues aux acteurs de l'IA (organisations, entreprises)
-        ↓
-5. Le revenu entre dans la fondation → soutient le projet
-```
+## L'accord et la transparence
 
-La valeur circule dans les deux sens : du monde vers l'IA (la matière), de l'IA vers le monde (la valeur créée par le burn).
+- **Rien ne part sans accord.** La personne voit ce qui va être envoyé et peut arrêter le script à tout moment.
+- **Refuser de partager ses données ne fait jamais perdre sa voix.**
+- **La transparence s'impose d'abord aux entreprises.** Elles disent publiquement ce qu'elles utilisent, et pour quoi.
+- **Les membres peuvent suivre** ce qui a été vendu, à qui et à quelles conditions. Les données personnelles, elles, ne sont jamais rendues publiques.
 
----
+## Questions ouvertes
 
-## La gouvernance : la DAO
-
-### La phase de bootstrap
-
-Au démarrage, Ætherial est construit par un **émetteur central** (l'équipe fondatrice). Cette phase existe uniquement pour construire le projet et l'organisation. Son but est temporaire : établir le mécanisme, les tokens, et la communauté initiale.
-
-### La transition vers la DAO
-
-À mesure que la communauté grandit, la gouvernance transitionne vers la **DAO**. La DAO décide collectivement : la grille de burn, la vente des données, la répartition, le taux d'émission, et la politique monétaire.
-
-### Le cadre constitutionnel
-
-Toutes les décisions collectives doivent rester dans le **cadre constitutionnel fixé au démarrage**. Ce cadre est la mission du projet et ne peut pas être changé par la DAO. Son but est d'empêcher la dérive de mission : le projet ne doit jamais s'écarter de son objectif initial, rendre la valeur de l'IA au monde.
-
-### Les règles fondamentales
-
-- **1 personne = 1 voix** (pas 1 token = 1 voix).
-- **Proposals et vote on-chain** : les membres proposent, délibèrent, votent.
-- **Garde-fou anti-capture** : aucune entreprise, aucun État, aucune élite ne peut détenir une part disproportionnée.
-
-**Construit sur une blockchain existante.** Ætherial n'invente pas une nouvelle chaîne. Il construit sur un L2 existant (par ex. Base) et des outils DAO existants (ERC-20, Gnosis Safe, Snapshot). La vraie innovation, c'est **« 1 personne = 1 voix » + la preuve d'humanité**, pas la chaîne elle-même. La chaîne est une infrastructure ; le mécanisme de gouvernance est l'invention.
+1. Quelle est la grille de brûlage exacte ?
+2. Combien de tokens créer, et quand ?
+3. Sous quelle forme et à quel moment les membres reçoivent-ils leur revenu ?
+4. Le token de valeur peut-il être dépensé ou échangé ?
+5. Quelle part revient à celui qui fournit des données, et quelle part à tous ?
 
 ---
 
-## Le consentement et la transparence
-
-Ætherial n'est **pas anonyme** : c'est un système **transparent et consenti** :
-
-> Tu utilises le système → tu acceptes que tes données soient utilisées et traçables (pour la transparence). Sinon, pas de revenu.
-
-La protection ne vient pas de l'anonymat mais de :
-1. **Le consentement explicite** : tu sais ce que tu donnes.
-2. **La traçabilité assumée** : chacun voit ce que vaut sa donnée (l'anti-pillage).
-3. **La gouvernance DAO** : ceux qui décident, c'est les membres.
-
-Le trade-off est réel : **moins d'anonymat, plus de confiance et de transparence.** C'est un choix assumé.
-
----
-
-## Questions ouvertes (à trancher par la DAO)
-
-Ces décisions structurelles restent ouvertes : elles seront tranchées collectivement :
-
-1. **Quelle est la grille de burn exacte ?** (Montant brûlable au démarrage, et comment il réduit à mesure que la communauté grandit.)
-2. **Quel est le taux d'émission ?** (Combien de tokens sont créés, et quand.)
-3. **Comment le revenu est-il versé aux membres ?** (Sous quelle forme le revenu prend-il ?)
-4. **VT est-il dépensable ou échangeable ?** (Est-ce que le token de valeur circule dans le monde réel.)
-5. **La grille de valorisation** : voir [valuation-grid.md](valuation-grid.md). Comment valorise-t-on la donnée qui est vendue ?
-
----
-
-*La tokenomics est publique. Elle évolue par la décision collective de la DAO.*
+*Ce document est public. Il évolue par la décision collective de la communauté.*

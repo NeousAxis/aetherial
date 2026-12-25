@@ -1,95 +1,76 @@
 # Appel à projet : Ætherial
 
-> **L'IA est nourrie du monde entier. Donc le monde entier en récolte le revenu.**
-> Ætherial est un appel à construire ce revenu, ensemble.
+> **L'IA se nourrit de nous. C'est à nous de poser nos conditions.**
 
----
-
-## Ce qu'on construit
+## Ce que nous construisons
 
 Ætherial est un **bien commun numérique** qui rend la valeur de l'intelligence artificielle à chaque être humain.
 
-L'IA a été entraînée sur tout ce que l'humanité a produit : connaissances, art, culture, données. Cette matière première **appartient au monde**, mais sa valeur est captée par quelques entreprises, puis nous est revendue. Ætherial renverse ce cycle : **la valeur de l'IA est rendue au monde, par le burn.**
+L'IA a été entraînée sur tout ce que l'humanité a produit, et quelques entreprises en captent la valeur. Ætherial renverse le rapport : les humains cessent d'être le produit et redeviennent les acteurs. Un **script** permet à chacun de garder ses données sous son contrôle. La communauté vote **ses conditions**, et les entreprises les acceptent, ou se passent de nos données. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
 
-**L'objectif : 1 500 $ par habitant sur Terre**, financés par la valeur que l'IA doit au monde.
+**Le cap : 1 500 $ par an pour chaque être humain.** C'est un cap sur plusieurs décennies, pas une promesse.
 
-Ce n'est pas un produit à vendre. C'est un **collectif à construire** : chaque étape est décidée par la DAO (1 personne = 1 voix).
+Ce n'est pas un produit à vendre. C'est un **collectif à construire**, sur le principe d'une personne, une voix.
 
----
+## Ce qu'il nous faut d'abord
 
-## À qui on s'adresse
+Un premier essai, petit et vérifiable :
 
-### aux fondations
-Vous avez une mission d'intérêt général, de justice, ou de développement. Ætherial vous offre :
-- Un **cadre juridique solide** (fondation de droit commun en Suisse).
-- Un **mécanisme transparent** et auditable.
-- Une mission alignée : rendre la valeur de l'IA au monde.
+1. Un script pour ordinateur, au code public.
+2. Quelques dizaines de volontaires et un seul type de travail.
+3. Les premières conditions, écrites et votées par ces volontaires.
+4. Ces conditions présentées à des entreprises d'IA : **« Voici nos conditions, les acceptez-vous ? »**
 
-**Ce qu'on cherche** : soutien financier, légal, et stratégique pour amorcer le projet.
+## Qui nous cherchons
 
-### aux développeurs (blockchain, crypto, sécurité)
-Il faut construire la boucle technique :
-- Le **logiciel de contribution** (capture de la donnée consentie, émission du token de vote).
-- Les **smart contracts** des deux tokens (le token de vote + le token de valeur).
-- Le **mécanisme de burn** (l'acte central de création de valeur).
-- Le **cadre DAO** (gouvernance 1 personne = 1 voix).
-- La **preuve à divulgation nulle** pour l'identité (humanité unique, sans exposer de données biométriques).
+### Des développeurs
+- **Le script** : enregistrer les étapes d'une tâche, seulement pour les applications et les moments choisis par la personne.
+- **Le tri sur l'appareil**, avant tout envoi.
+- **Le token de vote** : une personne unique, une voix. Voir [la première tâche](../first-task.md) (en anglais).
+- Ensuite, **le token de valeur** et **le brûlage**.
 
-**Ce qu'on cherche** : développeurs blockchain, ingénieurs crypto, spécialistes de la sécurité et de la vie privée.
+Ætherial s'appuie sur une blockchain et des outils existants.
 
-**Construit sur une blockchain existante.** Ætherial n'invente pas une nouvelle chaîne : il construit sur un L2 existant (par ex. Base) et des outils DAO existants. La vraie innovation, c'est **« 1 personne = 1 voix » + la preuve d'humanité**, pas la chaîne elle-même.
+### Des spécialistes de la sécurité et de la vie privée
+Attaquer le script avant que d'autres ne le fassent. Vérifier que les mots de passe, les données bancaires, les données de santé et les informations d'autres personnes ne quittent jamais l'appareil.
 
-### aux passionnés de crypto
-Vous croyez que la crypto peut être autre chose qu'un casino. Ætherial est :
-- Un **mécanisme où le burn crée la valeur**, pas une promesse.
-- Une **gouvernance démocratique** (1 personne = 1 voix).
-- Un **bien commun** non privatizable.
+### Des juristes, des chercheurs et des philosophes
+Travailler sur l'accord des personnes, les données, le statut des tokens et la façon de décider ensemble.
 
-**Ce qu'on cherche** : construire, tester, diffuser : contributeurs, testers, ambassadeurs.
+### Des passionnés de crypto
+Construire avec nous la grille de brûlage, tester le mécanisme et le contester. Ici, l'argent n'achète aucune voix.
 
-### aux juristes, chercheurs, philosophes
-Le mécanisme soulève des questions fondamentales (valorisation de la donnée, gouvernance, souveraineté, vie privée). Il faut y répondre.
+### Des fondations
+Financer ce premier essai et en publier les résultats, bons ou mauvais. Une fondation en Suisse est prévue pour porter le projet.
 
-**Ce qu'on cherche** : juristes (droit des données, droit financier), chercheurs, philosophes pour affiner la vision et les mécanismes.
+### Des volontaires
+Essayer le script, puis écrire et voter les premières conditions.
 
----
+## Ce que vous y gagnez
 
-## Ce qu'on offre en retour
+- **Une voix**, égale à celle de tous les autres.
+- **Un vrai poids** dans les conditions posées aux entreprises d'IA.
+- **Un travail public**, dans un bien commun que personne ne peut privatiser.
 
-- **Une voix** dans la DAO : votre contribution compte, et vous décidez.
-- **Une part** du bien commun : les membres reçoivent la valeur.
-- **Un projet porteur** : construire quelque chose qui rend de la valeur au monde, pas seulement aux actionnaires.
+## Les étapes
 
----
+| Étape | Ce que nous construisons |
+|---|---|
+| **0. Vision** | Le dépôt public et cet appel |
+| **1. Premier essai** | Le script, les premiers volontaires, les premières conditions |
+| **2. Pilote** | Le parcours complet, testé par quelques milliers de membres |
+| **3. Fondation** | La fondation suisse, le lancement des tokens |
+| **4. Croissance** | Une communauté mondiale |
 
-## Les grandes étapes
+Les détails sont dans [la feuille de route](roadmap.md).
 
-| Phase | Ce qu'on construit | Ce qu'on cherche |
-|---|---|---|
-| **0. Vision** | Le dépôt public, l'appel | Portée, fondations, adhésion |
-| **1. Prototype** | Logiciel de contribution, smart contracts, DAO | Développeurs blockchain, crypto |
-| **2. Pilote** | La boucle complète testée à petite échelle | Membres pilotes, testers, juristes |
-| **3. Fondation** | La fondation suisse, le lancement des tokens | Juristes, financiers, partenaires |
-| **4. Extension** | La croissance vers la cible | Communauté mondiale |
+## Comment nous rejoindre
 
-Détails dans [la roadmap](roadmap.md).
-
----
-
-## Comment rejoindre
-
-1. **Lire la vision** : [docs/vision.md](vision.md).
-2. **Comprendre la tokenomics** : [docs/tokenomics.md](tokenomics.md).
-3. **Débattre la grille de valorisation** : [docs/valuation-grid.md](valuation-grid.md).
-4. **Rejoindre la discussion** : ouvrir une issue, proposer, débattre.
-5. **Contribuer** : code, design, juridique, stratégie, diffusion.
+1. Lire [le livre blanc](whitepaper.md).
+2. Débattre [des conditions et de la grille de prix](valuation-grid.md).
+3. Ouvrir une discussion sur GitHub : proposer, questionner, critiquer.
+4. Contribuer : code, sécurité, droit, recherche, diffusion.
 
 ---
 
-## L'appel, en une phrase
-
-> **L'IA a été nourrie de notre monde. Ætherial existe pour que ce monde en récolte le revenu. Rejoignez le collectif qui le construit.**
-
----
-
-*Ætherial est ouvert. La vision, les mécanismes et les décisions sont publics. Rien ne se privatise.*
+*Ætherial est ouvert. La vision, les mécanismes et les décisions sont publics. Rien n'est privatisé.*

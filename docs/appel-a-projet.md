@@ -1,95 +1,76 @@
-# Call for Projects — Ætherial
+# Call for Projects: Ætherial
 
-> **AI is fed by the whole world. So the whole world harvests its income.**
-> Ætherial is a call to build this income — together.
-
----
+> **AI feeds on us. It is up to us to set our terms.**
 
 ## What we are building
 
 Ætherial is a **digital commons** that returns the value of artificial intelligence to every human being.
 
-AI was trained on everything humanity has produced — knowledge, art, culture, data. This raw material **belongs to the world**, yet its value is captured by a few companies, then sold back to us. Ætherial reverses this cycle: **the value of AI is returned to the world, through the burn.**
+AI was trained on everything humanity has produced, and a few companies capture the value. Ætherial turns the relationship around: humans stop being the product and become the actors again. A **script** lets each person keep control of their data. The community votes on **its terms**, and companies accept them or do without our data. **Two tokens** organise the system, and the burn is the central act of value creation.
 
-**The goal: $1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
+**The goal: $1,500 a year for every human being.** It is a goal over several decades, not a promise.
 
-This is not a product to sell. It is a **collective to build** — each step is decided by the DAO (1 person = 1 vote).
+This is not a product to sell. It is a **collective to build**, on the principle of one person, one vote.
 
----
+## What we need first
 
-## Who we address
+A small, verifiable trial:
 
-### To foundations
-You have a mission of public interest, justice, or development. Ætherial offers you:
-- A **solid legal framework** (common-law foundation in Switzerland).
-- A **transparent** and auditable mechanism.
-- An aligned mission: return AI's value to the world.
+1. A script for computers, with public code.
+2. A few dozen volunteers and a single type of work.
+3. The first terms, written and voted by those volunteers.
+4. Those terms presented to AI companies: **"Here are our terms, do you accept them?"**
 
-**What we seek**: financial, legal, and strategic support to kickstart the project.
+## Who we are looking for
 
-### To developers (blockchain, crypto, security)
-The technical loop must be built:
-- The **contribution software** (capture of consented data, issuance of the vote token).
-- The **smart contracts** for the two tokens (the vote token + the value token).
-- The **burn mechanism** (the central act of value creation).
-- The **DAO framework** (governance 1 person = 1 vote).
-- The **zero-knowledge proof** for identity (unique humanity, without exposing biometric data).
+### Developers
+- **The script**: recording the steps of a task, only for the applications and moments the person chooses.
+- **On-device filtering**, before anything is sent.
+- **The vote token**: one unique person, one vote. See [the first task](first-task.md).
+- Then **the value token** and **the burn**.
 
-**What we seek**: blockchain developers, crypto engineers, security and privacy specialists.
+Ætherial builds on an existing blockchain and existing tools.
 
-**Built on an existing blockchain.** Ætherial does not invent a new chain — it builds on an existing L2 (e.g. Base) and existing DAO tooling. The real innovation is **"1 person = 1 vote" + proof of humanity**, not the chain itself.
+### Security and privacy specialists
+Attack the script before others do. Check that passwords, banking data, health data and other people's information never leave the device.
 
-### To crypto enthusiasts
-You believe crypto can be more than a casino. Ætherial is:
-- A **mechanism where the burn creates value**, not a promise.
-- A **democratic governance** (1 person = 1 vote).
-- A **commons** that cannot be privatized.
+### Lawyers, researchers and philosophers
+Work on consent, data, the status of the tokens and governance.
 
-**What we seek**: build, test, spread — contributors, testers, ambassadors.
+### Crypto enthusiasts
+Build the burn grid with us, test the mechanism and challenge it. Here, money buys no votes.
 
-### To jurists, researchers, philosophers
-The mechanism raises fundamental questions (valuation of data, governance, sovereignty, privacy). They must be answered.
+### Foundations
+Fund this first trial and publish its results, good or bad. A foundation in Switzerland is planned to carry the project.
 
-**What we seek**: jurists (data law, financial law), researchers, philosophers to refine the vision and the mechanisms.
+### Volunteers
+Try the script, and write and vote the first terms.
 
----
+## What you get
 
-## What we offer in return
+- **A vote**, equal to everyone else's.
+- **A real influence** on the terms put to AI companies.
+- **Public work**, in a commons that nobody can privatize.
 
-- **A voice** in the DAO — your contribution counts, and you decide.
-- **A share** of the commons — members receive the value.
-- **A meaningful project** — build something that returns value to the world, not just to shareholders.
+## The steps
 
----
-
-## The big steps
-
-| Phase | What we build | What we seek |
-|---|---|---|
-| **0. Vision** | The public repository, the call | Reach, foundations, adherence |
-| **1. Prototype** | Contribution software, smart contracts, DAO | Blockchain, crypto developers |
-| **2. Pilot** | The complete loop tested at small scale | Pilot members, testers, jurists |
-| **3. Foundation** | The Swiss foundation, token launch | Jurists, financiers, partners |
-| **4. Extension** | Growth toward the target | Global community |
+| Step | What we build |
+|---|---|
+| **0. Vision** | The public repository and this call |
+| **1. First trial** | The script, the first volunteers, the first terms |
+| **2. Pilot** | The full journey, tested by a few thousand members |
+| **3. Foundation** | The Swiss foundation, the launch of the tokens |
+| **4. Growth** | A worldwide community |
 
 Details in [the roadmap](roadmap.md).
 
----
-
 ## How to join
 
-1. **Read the vision** — [docs/vision.md](vision.md).
-2. **Understand the tokenomics** — [docs/tokenomics.md](tokenomics.md).
-3. **Debate the valuation grid** — [docs/valuation-grid.md](valuation-grid.md).
-4. **Join the discussion** — open an issue, propose, debate.
-5. **Contribute** — code, design, legal, strategy, outreach.
+1. Read [the whitepaper](whitepaper.md).
+2. Debate [the terms and the price grid](valuation-grid.md).
+3. Open an issue: propose, question, criticise.
+4. Contribute: code, security, law, research, outreach.
 
 ---
 
-## The call, in one sentence
-
-> **AI was fed by our world. Ætherial exists so that this world harvests its income. Join the collective that builds it.**
-
----
-
-*Ætherial is open. The vision, the mechanisms, and the decisions are public. Nothing is privatized.*
+*Ætherial is open. The vision, the mechanisms and the decisions are public. Nothing is privatized.*

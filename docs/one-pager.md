@@ -1,43 +1,43 @@
-# Ætherial — One-Pager
+# Ætherial Project: One-Pager
 
-> **AI is fed by the whole world — so the whole world harvests its income.**
-
----
+> **AI feeds on us. It is up to us to set our terms.**
 
 ## The problem
 
-- AI was trained on everything humanity produced — knowledge, art, culture, data.
-- That raw material belongs to the world, yet its value is captured by a few companies.
-- We are then sold software built on our own data.
-
-**An immense technology, a concentrated income.**
+AI was trained on everything humanity produced, mostly without consent or compensation. A few companies capture the value, then sell us the result. Nobody asked us for our terms.
 
 ## The solution
 
-Ætherial is a digital commons that returns the value of AI to every human being. It rests on **two tokens** and **one central act**:
+Ætherial is a digital commons where humans stop being the product and become the actors again.
 
-1. **You register** → you obtain a **vote token** (never burned). It grants the right to vote: 1 person = 1 vote. It is not spendable.
-2. **The burn** — registration triggers the ability to burn a certain number of tokens. The burn is the central act of value creation. The number is large at the start (small community) and decreases as the community grows.
-3. **The data sale** — data is sold to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project.
+1. **You register** and receive a **vote token**. It gives one vote, and only one. It is never burned, cannot be spent and cannot be bought.
+2. **You install a script** on your computer, and later on your phone. It filters your data on the device. Nothing leaves without your consent.
+3. **Together, we set our terms**: the price, the permitted uses, the refusals. An AI company accepts them and pays, or gets nothing.
+4. **The burn creates value.** Registration lets you burn a certain number of value tokens. The number is large at the start, then decreases as the community grows.
+5. **The proceeds** of data sales support the foundation, which carries the project.
 
 **The true value is in the burn.**
 
 ## The governance
 
-**1 person = 1 vote.** Not 1 token = 1 vote. This is the core innovation that existing DAOs do not solve — it prevents the rich from capturing the system.
+**One person, one vote.** Not one token, one vote. Money buys no votes.
 
 ## The goal
 
-> **$1,500 per inhabitant on Earth**, financed by the value that AI owes the world.
+> **$1,500 a year for every human being.**
 
-A multi-decade trajectory. Honest calibration in the [roadmap](roadmap.md).
+A goal over several decades, not a promise. The path is in the [roadmap](roadmap.md).
 
-## Join
+## What we are building now
 
-Ætherial is built by a collective, not a company. Whether you are a developer, marketer, crypto enthusiast, jurist, or researcher — [the call for projects](appel-a-projet.md) opens the door.
+A script for computers with public code, a few dozen volunteers, a single type of work, and the first terms, written and voted by those volunteers. Then we put them to AI companies: **"Here are our terms, do you accept them?"**
 
-**Read the [whitepaper](whitepaper.md) → join the discussion → grab a task.**
+## Join us
+
+We are looking for developers, security and privacy specialists, lawyers, researchers and foundations.
+
+**Read the [whitepaper](whitepaper.md), join the discussion, [grab a task](first-task.md).**
 
 ---
 
-*Ætherial is open. The vision, the mechanisms, and the decisions are public. Nothing is privatized.*
+*Ætherial is open. The vision, the mechanisms and the decisions are public. Nothing is privatized.*

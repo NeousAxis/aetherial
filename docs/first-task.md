@@ -1,40 +1,38 @@
-# First Task — The Vote Token Skeleton
+# First Task: The Vote Token Skeleton
 
 > **This is the pinned task. Grab it, comment, build.**
 
----
-
 ## The task
 
-Design and draft the **smart contract skeleton** for the **vote token**, with the proof-of-humanity mechanism at its core.
+Design and draft the **smart contract skeleton** for the **vote token**, with the verification of unique humans at its core.
 
-This is the heart of Ætherial's innovation: **"1 person = 1 vote"** — a governance token that cannot be captured by capital, because the vote is anchored to verified unique humanity, not to holdings.
+Ætherial lets people set their terms to AI companies. Those terms are voted on, so the vote must be fair: **one person, one vote**. It must never be possible to buy votes.
 
 ## What the skeleton must do
 
-1. **Mint the vote token only upon proof of humanity** — a zero-knowledge proof that the registrant is one unique human, not already enrolled. No biometric data leaves the device.
-2. **Enforce 1 person = 1 vote** — each verified human gets exactly one vote, regardless of how much they hold or contribute.
-3. **Make the vote token non-spendable** — it is a citizenship token, not a currency. It cannot be transferred as payment.
-4. **Make it never burnable** — the vote token is never burned. Only the value token is burned.
-5. **Keep it traceable** — each registration is visible on-chain, under explicit consent.
+1. **Grant the vote token only to a verified unique person**, not already registered. No biometric data leaves the device.
+2. **Enforce one person, one vote**, whatever the person owns or contributes.
+3. **Make the vote token impossible to spend, sell or transfer.**
+4. **Make it impossible to burn.** Only the value token is burned.
+5. **Make votes verifiable without exposing people.** Anyone can check that a registration is valid and counted once, without learning who it belongs to.
 
 ## Constraints
 
-- **Build on an existing L2** (e.g. Base) — no new chain.
-- **Use existing tooling** where possible (ERC-20 base, OpenZeppelin, Gnosis Safe, Snapshot).
-- **The proof of humanity is the only novel part** — everything else should reuse proven patterns.
+- **Build on an existing network** (for example Base). No new chain.
+- **Use existing tools** where possible (OpenZeppelin, Gnosis Safe, Snapshot).
+- **Reuse an existing way to verify unique humans** if one has proven itself. Compare the options before writing anything new.
 
 ## How to grab this task
 
-1. Comment on this issue: "I'm taking this" + your background (dev / crypto / security / privacy).
-2. Propose your approach in a comment (which ZK proof system, which contract structure).
-3. Open a draft PR with the skeleton.
-4. The DAO reviews, debates, and merges.
+1. Comment on the issue: "I'm taking this", with your background.
+2. Propose your approach: which verification system, which contract structure.
+3. Open a draft pull request with the skeleton.
+4. The community reviews, debates and merges.
 
-## Why this first
+## Why this task
 
-Because everything else — the value token, the burn grid, the valuation grid, the income — depends on this one mechanism working. If "1 person = 1 vote" is solid, the rest can be built on top. If it's not, nothing else matters.
+Our terms only carry weight if everyone recognises the vote behind them. The other first piece of work is **the script** (recording, on-device filtering, consent), described in the [whitepaper](whitepaper.md). If you prefer to work on it, open an issue.
 
 ---
 
-*This task is public. It is decided collectively by the DAO.*
+*This task is public. It is decided collectively by the community.*

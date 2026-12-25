@@ -55,6 +55,25 @@ All documents (English and French) were aligned to the validated mechanism (D1) 
 
 ---
 
+## 2026-12-25
+
+### D8: Humans set the terms ✅ validated
+
+- Humans are the actors, not the product. **The community sets the terms and companies accept them or get nothing** (Cyrille, 24 December: "C'est nous qui devons poser nos conditions, et non l'inverse").
+- Data is collected by **a script** that each person installs, with consent (Cyrille, 24 December).
+- The new whitepaper (English and French) carries this principle.
+
+### D9: Alignment of all documents to the whitepaper ✅ done
+
+At Cyrille's request, all other documents were aligned: README, constitution, one-pager, vision, tokenomics, terms and price grid, roadmap, call for projects, first task, outreach.
+
+- D1 is unchanged: two tokens, the burn as the central act.
+- Removed: resale as a paid option, the sale of location and relationship data, "no data, no income", contribution giving more weight, and any remaining mention of a fund.
+- The six terms and the price grid remain **proposals, to be debated and voted on**.
+- The outreach messages are rewritten and still **pending Cyrille's validation (D5)**.
+
+---
+
 ## Earlier decisions (carried from prior sessions)
 
 - **E1** — Docs in English; French kept in `docs/fr/`.

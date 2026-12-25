@@ -1,215 +1,101 @@
-# Outreach — Ready-to-Send Messages
+# Outreach: Message Templates
 
-> Messages prêts à copier-coller et envoyer depuis `neousaxis@gmail.com`. Chaque message est adapté à sa cible. Les cibles concrètes sont listées avec leur angle d'approche.
->
-> **⚠️ RÈGLE (décision D5) : chaque template doit être validé par Cyrille avant tout envoi. Une fois validé, l'envoi peut être fait de manière autonome (jusqu'à 100 fondations). Aucun envoi sans validation explicite du template.**
+> **Rule (decision D5): Cyrille validates each template before it is sent. These templates have NOT been validated yet.**
 
----
+## Status
 
-## Status des envois
+Messages were sent on 23 and 24 December 2026 to the Ethereum Foundation, Gitcoin, ETHGlobal, Public Good Crypto, the Crypto Commons Association, CNRS (Centre Internet et Société) and IREDIC. They described an earlier version of the mechanism (a demographic profile being sold, income backed by gold), **which has been rejected (D3)**.
 
-**⚠️ Note importante (24 décembre 2026) :** les templates ci-dessous ont été **réécrits avec le nouveau mécanisme validé (D1)** : deux tokens (token de vote jamais brûlé + token de valeur brûlé), le burn comme acte central de création de valeur, la vente des données comme revenu de la fondation. Les emails envoyés en décembre 2026 utilisaient l'**ancien mécanisme** (identitaire/démographique, fonds adossé), désormais rejeté (D3). Ces templates ne doivent être envoyés qu'après validation de Cyrille.
+- **Gitcoin** replied on 23 and 25 December, and asked what kind of support we are looking for.
 
-**Emails envoyés (décembre 2026, ancien mécanisme) :**
-- ✓ Fondation Ethereum (`info@ethereum.org`)
-- ✓ Gitcoin (`support@gitcoin.co`)
-- ✓ ETHGlobal (`hello@ethglobal.com`)
-- ✓ Public Good Crypto (`info@publicgoodcrypto.org`)
-- ✓ Crypto Commons Association (`contact@crypto-commons.org`)
-- ✓ CNRS Centre Internet et Société (`cis@cnrs.fr`)
-- ✓ IREDIC (`danielle.bougrat@univ-amu.fr`)
+## Principles
 
-**Emails de précision envoyés (décembre 2026)** — redefinition correcte : données → valeur pour l'IA → revenu pour l'humain :
-- ✓ Fondation Ethereum, Gitcoin, ETHGlobal, Public Good Crypto, Crypto Commons (anglais)
-- ✓ CNRS, IREDIC (français)
+1. One message, one precise request.
+2. Say where the project stands: it is at the design stage.
+3. Never promise an income.
+4. Write to the right person, and say why we are writing to them.
 
-**Cibles non trouvées / defunctes :**
-- ✗ Nouvelle(A) / Fondation Internet de demain — aucune présence publique indexée
-- ✗ Fondation Chirac — defuncte, fusionnée avec Fondation OPALS
-- ✗ Fondation pour le droit numérique — non trouvée sous ce nom
-- ✗ The Optimistic Commons — aucune présence publique indexée
+## 1. Foundations (English)
 
----
-
-## 1. Aux fondations (interest general, justice, development)
-
-**Cibles concrètes :**
-- **Fondation Internet de demain / Nouvelle(A)** — soutiennent les communs numériques.
-- **Open Technology Fund** — finance les technologies pour l'intérêt public.
-- **Fondation de solidarité internationale** — mission de justice.
-- **Ethereum Foundation** — a déjà financé des projets de communs et de proof-of-humanity.
-- **Gitcoin GG** — financé des projets de biens publics.
-
-**Message type (anglais) :**
-
-> Subject: Ætherial: a commons that returns AI's value to the world
+> Subject: Ætherial, a commons where people set their terms to AI companies
 >
 > Hello,
 >
-> Ætherial is a digital commons that turns AI-generated value into income for every human being. AI was trained on everything humanity produced: knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies. Ætherial reverses this cycle.
+> AI learned from what humanity has produced, and it now needs to see how people really work. Companies already buy this data, but they set the price and the rules.
 >
-> The mechanism rests on two tokens and one central act:
-> 1. You register and obtain the **vote token**, never burned, not spendable: 1 person = 1 vote, anchored to verified unique humanity.
-> 2. Registration triggers the ability to **burn** a certain number of tokens. The burn is the central act of value creation. The number is large at the start (small community) and decreases as the community grows.
-> 3. **Data is sold** to the organizations and companies that manage AI and train models. This generates revenue for the foundation, which supports the project.
+> Ætherial is a digital commons that turns this around. Each person collects their data with an open script, filtered on their own device. Together, members vote on their terms: price, permitted uses, refusals. AI companies accept them or do without the data. The rule is one person, one vote.
 >
-> The true value is in the burn.
+> The project is at the design stage. We are looking for funding for a first trial: a public script, a few dozen volunteers, and the first terms put to AI companies. We will publish the results, good or bad.
 >
-> Governance is 1 person = 1 vote, the core innovation that existing DAOs do not solve.
+> The whitepaper is four pages long: https://github.com/NeousAxis/aetherial/blob/main/docs/whitepaper.md
 >
-> We are gathering an international collective: developers, marketers, ethical-crypto people, jurists. We would welcome your support: financial, legal, or strategic, to kickstart the project.
->
-> The vision is public: https://github.com/NeousAxis/aetherial
+> Does this fit one of your programmes, and if so, how should we apply?
 >
 > Best regards,
-> [Ton nom]
+> [Name]
 
-**Message type (français, pour les fondations FR) :**
+## 2. Fondations (français)
 
-> Objet : Ætherial, un commun qui rend la valeur de l'IA au monde
+> Objet : Ætherial, un bien commun où les humains posent leurs conditions aux entreprises d'IA
 >
 > Bonjour,
 >
-> Ætherial est un bien commun numérique qui transforme la valeur générée par l'IA en revenu pour chaque être humain. L'IA a été entraînée sur tout ce que l'humanité a produit : connaissances, art, culture. Cette matière première appartient au monde, mais sa valeur est captée par quelques entreprises. Ætherial renverse ce cycle.
+> L'IA a appris de ce que l'humanité a produit, et elle a maintenant besoin de voir comment les gens travaillent réellement. Des entreprises achètent déjà ces données, mais elles fixent le prix et les règles.
 >
-> Le mécanisme repose sur deux tokens et un acte central :
-> 1. Vous vous inscrivez et obtenez le **token de vote**, jamais brûlé, non dépensable : 1 personne = 1 voix, ancré sur l'humanité unique vérifiée.
-> 2. L'inscription déclenche la possibilité de **brûler** un certain nombre de tokens. Le burn est l'acte central de création de valeur. Ce nombre est grand au début (communauté petite) et diminue à mesure que la communauté grandit.
-> 3. Les **données sont vendues** aux organisations et entreprises qui gèrent l'IA et entraînent des modèles. Cela génère un revenu pour la fondation, qui soutient le projet.
+> Ætherial est un bien commun numérique qui renverse ce rapport. Chacun recueille ses données avec un script au code public, qui les trie sur son propre appareil. Ensemble, les membres votent leurs conditions : le prix, les usages permis, les refus. Les entreprises d'IA les acceptent, ou se passent de ces données. La règle : une personne, une voix.
 >
-> La vraie valeur est dans le burn.
+> Le projet est au stade de la conception. Nous cherchons un financement pour un premier essai : un script public, quelques dizaines de volontaires et les premières conditions présentées à des entreprises d'IA. Nous publierons les résultats, bons ou mauvais.
 >
-> La gouvernance est 1 personne = 1 voix, l'innovation centrale que les DAO existantes ne résolvent pas.
+> Le livre blanc tient en quatre pages : https://github.com/NeousAxis/aetherial/blob/main/docs/fr/whitepaper.md
 >
-> Nous réunissons un collectif international : développeurs, marketeurs, passionnés de crypto éthique, juristes. Nous serions honorés de votre soutien : financier, juridique ou stratégique, pour amorcer le projet.
->
-> La vision est publique : https://github.com/NeousAxis/aetherial
+> Ce projet correspond-il à l'un de vos programmes et, si oui, comment déposer une demande ?
 >
 > Cordialement,
-> [Ton nom]
+> [Nom]
 
----
+## 3. Developers (English)
 
-## 2. Aux développeurs (blockchain, crypto, security)
-
-**Cibles concrètes :**
-- **Ethereum Foundation** — grants pour les communs.
-- **Gitcoin** — hackathons et rounds de financement.
-- **ETHGlobal** — hackathons.
-- **Paradigm / a16z crypto** — investissements dans les communs.
-- **Discords de dev crypto** — Ethereum, Base, Optimism.
-
-**Message type (anglais) :**
-
-> Subject: Ætherial: build the "1 person = 1 vote" mechanism
+> Subject: Two open tasks: a privacy-first script and a one person, one vote token
 >
 > Hi,
 >
-> Ætherial needs one thing built first: the vote token skeleton with proof-of-humanity. This is the core innovation, "1 person = 1 vote", that existing DAOs do not solve.
+> Ætherial is a digital commons where people set their terms to AI companies. It is at the design stage, and two pieces come first:
 >
-> The task is pinned: https://github.com/NeousAxis/aetherial/issues/1
+> 1. A script for computers that records the steps of a task, filters sensitive data on the device and sends nothing without consent.
+> 2. A vote token: one verified unique person, one vote, impossible to buy or transfer.
 >
-> What the skeleton must do:
-> 1. Mint the vote token only upon proof of humanity (ZK proof, no biometric data leaves the device).
-> 2. Enforce 1 person = 1 vote.
-> 3. Make the vote token never burnable and non-spendable (citizenship token, not currency). Only the value token is burned.
-> 4. Keep the vote token traceable (transparency).
+> The first task is described here: https://github.com/NeousAxis/aetherial/issues/1
 >
-> Built on an existing L2 (e.g. Base), using existing tooling (OpenZeppelin, Gnosis Safe, Snapshot). The proof of humanity is the only novel part.
->
-> If you're a blockchain dev, crypto engineer, or security/privacy specialist, this is the task. Grab it, comment, build.
->
-> The vision is public: https://github.com/NeousAxis/aetherial
+> Would you like to build one of them, or tell us what is wrong with the approach?
 >
 > Best,
-> [Ton nom]
+> [Name]
 
----
+## 4. Juristes et chercheurs (français)
 
-## 3. Aux passionnés de crypto éthique
-
-**Cibles concrètes :**
-- **Gitcoin GG** — biens publics.
-- **The Optimistic Commons** — communs optimistes.
-- **Regenerative communities** — régénératif.
-- **Crypto for Good / Crypto for Public Goods** — communautés.
-
-**Message type (anglais) :**
-
-> Subject: Ætherial: crypto that returns value to the world, not to shareholders
->
-> Hi,
->
-> You believe crypto can be more than a casino. Ætherial is:
-> - A mechanism where the burn creates value, not a promise.
-> - A democratic governance (1 person = 1 vote).
-> - A commons that cannot be privatized.
->
-> The mechanism: each person registers (biometric ID) and gets the vote token, never burned, not spendable. Registration triggers the ability to burn a certain number of tokens: the burn is the central act of value creation. Data is sold to the organizations and companies that manage AI, generating revenue for the foundation. The true value is in the burn.
->
-> We're gathering an international collective: devs, marketers, ethical-crypto people, jurists. Join us.
->
-> The vision is public: https://github.com/NeousAxis/aetherial
->
-> Best,
-> [Ton nom]
-
----
-
-## 4. Aux juristes, chercheurs, philosophes
-
-**Cibles concrètes :**
-- **Fondation pour le droit numérique** — droit des données.
-- **Université / centres de recherche** — droit, philosophie, économie.
-- **CNRS / INSERT** — chercheurs en droit des données.
-
-**Message type (français) :**
-
-> Objet : Ætherial, des questions fondamentales à trancher
+> Objet : Données, consentement et IA : une question de recherche concrète
 >
 > Bonjour,
 >
-> Ætherial est un bien commun numérique qui transforme la valeur générée par l'IA en revenu pour chaque être humain. Le mécanisme repose sur deux tokens (le token de vote, jamais brûlé, et le token de valeur, créé puis brûlé) et sur un acte central : le burn, qui crée la valeur. Les données sont vendues aux organisations et entreprises qui gèrent l'IA, ce qui génère un revenu pour la fondation.
+> Ætherial est un bien commun numérique où des personnes recueillent leurs données, puis votent ensemble les conditions auxquelles les entreprises d'IA peuvent y accéder.
 >
-> Le mécanisme soulève des questions fondamentales : valorisation de la donnée, gouvernance (1 personne = 1 voix), souveraineté, vie privée, consentement.
+> Avant un premier essai avec quelques dizaines de volontaires, une question nous arrête : comment organiser un consentement valable quand une décision est prise en commun, et que devient une donnée déjà vendue si la personne retire son accord ?
 >
-> Nous réunissons un collectif international pour y répondre : juristes (droit des données, droit financier), chercheurs, philosophes.
+> Le livre blanc tient en quatre pages : https://github.com/NeousAxis/aetherial/blob/main/docs/fr/whitepaper.md
 >
-> La vision est publique : https://github.com/NeousAxis/aetherial
+> Accepteriez-vous de nous donner votre avis, ou de nous orienter vers la bonne personne ?
 >
 > Cordialement,
-> [Ton nom]
+> [Nom]
 
----
+## 5. Public post (English)
 
-## 5. Le post de lancement (réseaux / GitHub Discussions)
-
-**Pour GitHub Discussions / LinkedIn / Twitter :**
-
-> 🚀 **Ætherial is live.**
+> **AI feeds on us. It is up to us to set our terms.**
 >
-> AI was trained on everything humanity produced: knowledge, art, culture. That raw material belongs to the world, yet its value is captured by a few companies.
+> Companies already pay people to record their work and train AI. They choose the people, set the price and dictate the rules.
 >
-> Ætherial reverses this cycle: a digital commons that turns AI's value into income for every human being.
+> Ætherial is a digital commons that turns this around: an open script that keeps your data under your control, terms voted by the community, and one rule: one person, one vote.
 >
-> The mechanism:
-> 1. You register (biometric ID) and get the **vote token**: never burned, not spendable. Your identity is never sold.
-> 2. Registration triggers the ability to **burn** a certain number of tokens. The burn is the central act of value creation. The number is large at the start and decreases as the community grows.
-> 3. **Data is sold** to the organizations and companies that manage AI and train models. This generates revenue for the foundation.
+> We are at the very beginning. We are looking for developers, security specialists, lawyers and volunteers for a first small trial.
 >
-> The true value is in the burn.
->
-> Governance: **1 person = 1 vote.** Not 1 token = 1 vote. This is the core innovation.
->
-> The goal: **$1,500 per inhabitant on Earth.**
->
-> We're gathering an international collective: developers, marketers, ethical-crypto people, jurists.
->
-> 👉 The vision is public: https://github.com/NeousAxis/aetherial
-> 👉 The first task is pinned: https://github.com/NeousAxis/aetherial/issues/1
->
-> Join us. Nothing is privatized.
-
----
-
-*These messages are templates. Adapt the signature and the target before sending.*
+> Whitepaper, four pages: https://github.com/NeousAxis/aetherial/blob/main/docs/whitepaper.md
