@@ -6,7 +6,7 @@ Whitepaper, version of 24 December 2026
 
 ## In short
 
-Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. The income from this revolution goes back neither to the creators nor to the public who gave their works an echo.
+Artificial intelligence learned from what humanity has written, drawn, filmed, sung and discovered. Yet the value it creates is concentrated in a few companies.
 
 We believe this revolution should benefit everyone and, in time, provide an income to every citizen of the world. Our first goal is to **bring together a community** of people who want to build this new model together.
 
@@ -21,16 +21,16 @@ The goal: **$1,500 a year for every human being.**
 
 ## 1. The problem
 
-The companies that develop and train AI are **plundering the knowledge of humanity**.
+Artificial intelligence owes its abilities to the knowledge of humanity. The companies that develop it have drawn on this common heritage, mostly without consent or compensation.
 
-Yet humanity is an integral part of this revolution:
+This heritage has two sources, which cannot be separated:
 
-- **The creators**: those who wrote a book, composed music, created art or did research.
-- **The public**: those who read those books, listened to that music, visited exhibitions, read scientific essays and shared them with others. Or simply those who grew through these works and talked about them.
+- **The creators**: authors, musicians, artists, researchers.
+- **The public**: those who read, listen, visit, comment, teach and pass on. A work that nobody receives stays in a drawer. It is the public that turns it into a living culture.
 
-Each of us, at our own level, gave **an echo** to all this knowledge. Without that echo, it would have stayed in a drawer.
+AI learned from both: from the works themselves, and from everything people said, explained and shared about them.
 
-Today, the income from this revolution goes back **neither to the creators nor to the public who gave them that echo**. This is the imbalance we want to correct.
+Yet the value created is concentrated in a few companies. **Little of it reaches creators, and none reaches the public.** Ætherial was born to correct this imbalance.
 
 ## 2. The script
 

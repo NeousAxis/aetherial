@@ -4,9 +4,9 @@
 
 ## The problem
 
-The companies that develop and train AI are **plundering the knowledge of humanity**. Yet each of us is part of this revolution: the creators, and the public who read, listened, shared and gave their works an echo.
+AI owes its abilities to the knowledge of humanity: the works of creators, and everything the public said, explained and shared about them. It learned from both, mostly without consent or compensation.
 
-Today, the income goes back **neither to the creators nor to the public**. This is the imbalance we want to correct.
+Yet the value created is concentrated in a few companies. **Little of it reaches creators, and none reaches the public.**
 
 ## The solution
 

@@ -6,7 +6,7 @@ Livre blanc, version du 24 décembre 2026
 
 ## En bref
 
-L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. Les revenus de cette révolution ne reviennent ni aux créateurs, ni au public qui a donné un écho à leurs œuvres.
+L'intelligence artificielle a appris de ce que l'humanité a écrit, dessiné, filmé, chanté et découvert. La valeur qu'elle crée se concentre pourtant dans quelques entreprises.
 
 Nous pensons que cette révolution doit profiter à tous et, à terme, apporter un revenu à chaque citoyen du monde. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle.
 
@@ -21,16 +21,16 @@ Le cap : **1 500 $ par an pour chaque être humain.**
 
 ## 1. Le problème
 
-Les entreprises qui développent et entraînent les IA sont en train de **piller les connaissances de l'humanité**.
+L'intelligence artificielle doit ses capacités aux connaissances de l'humanité. Les entreprises qui la développent ont puisé dans ce patrimoine commun, le plus souvent sans accord ni compensation.
 
-Pourtant, l'humanité fait partie intégrante de cette révolution :
+Ce patrimoine a deux sources, indissociables :
 
-- **Les créateurs** : ceux qui ont écrit un livre, composé de la musique, créé de l'art ou mené des recherches.
-- **Le public** : ceux qui ont lu ces livres, écouté cette musique, visité des expositions, lu des essais scientifiques et les ont fait connaître. Ou simplement ceux que ces œuvres ont fait grandir, et qui en ont parlé autour d'eux.
+- **Les créateurs** : auteurs, musiciens, artistes, chercheurs.
+- **Le public** : celles et ceux qui lisent, écoutent, visitent, commentent, enseignent et transmettent. Une œuvre que personne ne reçoit reste dans un tiroir. C'est le public qui en fait une culture vivante.
 
-Chacun de nous, à son niveau, a donné **un écho** à toutes ces connaissances. Sans cet écho, elles seraient restées dans un tiroir.
+Les IA ont appris des deux : des œuvres elles-mêmes, et de tout ce que les gens en ont dit, expliqué et partagé.
 
-Aujourd'hui, les revenus de cette révolution ne reviennent **ni aux créateurs, ni au public qui leur a fait écho**. C'est ce déséquilibre que nous voulons corriger.
+Or la valeur créée se concentre dans quelques entreprises. **Peu revient aux créateurs, et rien au public.** Ætherial est né pour corriger ce déséquilibre.
 
 ## 2. Le script
 

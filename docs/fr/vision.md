@@ -16,7 +16,7 @@ L'IA a été entraînée sur **des milliards de résonances humaines**. Chaque t
 
 > **La valeur que l'IA génère ne vient pas des seules entreprises. Elle vient du monde.**
 
-Les entreprises qui développent et entraînent les IA sont en train de piller ces connaissances. Les revenus ne reviennent ni aux créateurs, ni au public qui leur a fait écho. C'est ce déséquilibre que nous voulons corriger.
+Or la valeur créée se concentre dans quelques entreprises. Peu revient aux créateurs, et rien au public. Ætherial est né pour corriger ce déséquilibre.
 
 Cette avancée technologique s'est faite sur les connaissances de toute l'humanité. Il est donc juste qu'elle profite à toute l'humanité et, à terme, qu'elle apporte un revenu à chaque citoyen du monde.
 

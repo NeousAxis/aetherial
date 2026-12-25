@@ -6,7 +6,7 @@
 
 Ætherial is a **digital commons** that returns the value of artificial intelligence to every human being.
 
-The companies that develop and train AI are plundering the knowledge of humanity. The income goes back neither to the creators nor to the public who gave them an echo. This is the imbalance we want to correct. We believe this revolution should benefit everyone. Our first goal is to **bring together a community** of people who want to build this new model together. A **script** lets each person keep control of their data. Members decide together how it may be used. **Two tokens** organise the system, and the burn is the central act of value creation.
+AI learned from the works of creators and from everything the public said, explained and shared about them. Yet the value created is concentrated in a few companies: little reaches creators, and none reaches the public. Ætherial was born to correct this imbalance. We believe this revolution should benefit everyone. Our first goal is to **bring together a community** of people who want to build this new model together. A **script** lets each person keep control of their data. Members decide together how it may be used. **Two tokens** organise the system, and the burn is the central act of value creation.
 
 **The goal: $1,500 a year for every human being.** It is a goal over several decades, not a promise.
 

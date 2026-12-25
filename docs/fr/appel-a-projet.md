@@ -6,7 +6,7 @@
 
 Ætherial est un **bien commun numérique** qui rend la valeur de l'intelligence artificielle à chaque être humain.
 
-Les entreprises qui développent et entraînent les IA sont en train de piller les connaissances de l'humanité. Les revenus ne reviennent ni aux créateurs, ni au public qui leur a fait écho. C'est ce déséquilibre que nous voulons corriger. Nous pensons que cette révolution doit profiter à tous. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle. Un **script** permet à chacun de garder ses données sous son contrôle. Les membres décident ensemble à quoi elles peuvent servir. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
+L'IA a appris des œuvres des créateurs et de tout ce que le public en a dit, expliqué et partagé. Or la valeur créée se concentre dans quelques entreprises : peu revient aux créateurs, et rien au public. Ætherial est né pour corriger ce déséquilibre. Nous pensons que cette révolution doit profiter à tous. Notre premier objectif est de **rassembler une communauté** de personnes qui veulent construire ensemble ce nouveau modèle. Un **script** permet à chacun de garder ses données sous son contrôle. Les membres décident ensemble à quoi elles peuvent servir. **Deux tokens** organisent le système, et le brûlage est l'acte central de création de valeur.
 
 **Le cap : 1 500 $ par an pour chaque être humain.** C'est un cap sur plusieurs décennies, pas une promesse.
 
